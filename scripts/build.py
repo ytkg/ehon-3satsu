@@ -1,11 +1,12 @@
 """Build a fully static reading guide with no runtime dependencies."""
-import json, shutil, html, os, re
+import json, shutil, html, os, re, hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs"
 BOOKS = json.loads((ROOT / "data/books.json").read_text())
 SETS = json.loads((ROOT / "data/collections.json").read_text())
+RIGHTS = json.loads((ROOT / "data/cover-policy.json").read_text())
 BOOK = {b["id"]: b for b in BOOKS}
 NAME = "その子に、3冊。"
 SITE = os.getenv("SITE_URL", "https://ehon.3satsu.com").rstrip("/")
@@ -17,6 +18,11 @@ def validate():
     assert len(BOOK) == len(BOOKS)
     assert len({s["id"] for s in SETS}) == len(SETS)
     assert all(re.fullmatch(r"[a-z0-9-]+", b["id"]) and b["source"].startswith("https://") and all(b.get(k) for k in ("title","credit","publisher")) for b in BOOKS)
+    for b in BOOKS:
+        assert b["publisher"] in RIGHTS and b["cover_rights"] == RIGHTS[b["publisher"]]["url"]
+        assert b["cover_source"].startswith("https://") and b["cover_checked"] and b["cover_width"] > 0 and b["cover_height"] > 0
+        cover = ROOT / "assets" / b["cover"]
+        assert cover.is_file() and hashlib.sha256(cover.read_bytes()).hexdigest() == b["cover_sha256"], b["id"]
     for s in SETS:
         assert re.fullmatch(r"[a-z0-9-]+",s["id"])
         assert s["category"] in CATS and set(s["ages"]) <= set(AGES) and s["color"] in COLORS
@@ -49,9 +55,13 @@ def page(title, description, path, body, depth=0):
 def write(path, doc):
     p=OUT/path/"index.html";p.parent.mkdir(parents=True,exist_ok=True);p.write_text(doc)
 def tags(s): return "".join(f'<span class="tag">{e(a)}</span>' for a in s["ages"])
+def cover(b, prefix, cls=""):
+    return f'<img class="{cls} book-cover" src="{prefix}assets/{e(b["cover"])}" width="{b["cover_width"]}" height="{b["cover_height"]}" alt="{e(b["title"])}の表紙" loading="lazy">'
+def mini_book(b, prefix):
+    return f'<figure>{cover(b,prefix)}<figcaption><b>{e(b["title"])}</b><small>{e(b["credit"])}<br>{e(b["publisher"])}</small></figcaption></figure>'
 def card(s, prefix="./"):
     terms=" ".join([s["title"],s["theme"],s["category"],s["intro"]]+[BOOK[x[0]]["title"]+" "+BOOK[x[0]]["credit"] for x in s["books"]])
-    return f'''<article class="collection {s["color"]}" data-ages="{e("|".join(s["ages"]))}" data-category="{e(s["category"])}" data-search="{e(terms)}"><a href="{prefix}sets/{s["id"]}/" class="collection-link"><div class="card-top"><span class="theme">{e(s["theme"])}</span>{icon(s["icon"])}</div><h3>{e(s["title"])}</h3><div class="tags">{tags(s)}</div><div class="mini-books" aria-label="選んだ3冊">{''.join(f'<span>{e(BOOK[x[0]]["title"])}</span>' for x in s["books"])}</div><span class="card-action">この3冊を見る <span aria-hidden="true">→</span></span></a></article>'''
+    return f'''<article class="collection {s["color"]}" data-ages="{e("|".join(s["ages"]))}" data-category="{e(s["category"])}" data-search="{e(terms)}"><a href="{prefix}sets/{s["id"]}/" class="collection-link"><div class="card-top"><span class="theme">{e(s["theme"])}</span>{icon(s["icon"])}</div><h3>{e(s["title"])}</h3><div class="tags">{tags(s)}</div><div class="mini-books" aria-label="選んだ3冊">{''.join(mini_book(BOOK[x[0]],prefix) for x in s["books"])}</div><span class="card-action">この3冊を見る <span aria-hidden="true">→</span></span></a></article>'''
 def book_link(b,prefix):
     return f'<a href="{prefix}books/{b["id"]}/">{e(b["title"])}</a>'
 def main():
@@ -67,17 +77,17 @@ def main():
         rows=""
         for i,(id,role,why) in enumerate(s["books"],1):
             b=BOOK[id]
-            rows+=f'''<article class="pick"><span class="pick-number" aria-label="{i}冊目">0{i}</span><div class="pick-body"><span class="pick-role">{e(role)}</span><h2>{book_link(b,prefix)}</h2><p class="credit">{e(b["credit"])} ／ {e(b["publisher"])}</p><p>{e(why)}</p><a class="source-link" href="{e(b["source"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a></div></article>'''
+            rows+=f'''<article class="pick"><div class="pick-cover"><span class="pick-number" aria-label="{i}冊目">0{i}</span>{cover(b,prefix)}</div><div class="pick-body"><span class="pick-role">{e(role)}</span><h2>{book_link(b,prefix)}</h2><p class="credit">{e(b["credit"])} ／ {e(b["publisher"])}</p><p>{e(why)}</p><a class="source-link" href="{e(b["source"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a></div></article>'''
         related=[t for t in SETS if t!=s and (t["category"]==s["category"] or set(t["ages"])&set(s["ages"]))][:3]
         body=f'''<div class="wrap detail"><a class="back" href="../../#find">← 選書一覧へ</a><div class="detail-header {s["color"]}"><div><span class="eyebrow">{e(s["theme"])}の絵本</span><h1>{e(s["title"])}</h1><div class="tags">{tags(s)}</div><p>{e(s["intro"])}</p></div>{icon(s["icon"])}</div><section aria-label="選んだ3冊" class="picks">{rows}</section><div class="note">年齢はこの選書の目安です。子どもの好みや読書経験に合わせて楽しんでください。</div><h2 class="related-heading">こんな3冊も</h2><div class="collections">{''.join(card(t,prefix) for t in related)}</div></div>'''
         write("sets/"+s["id"],page(s["title"]+"に読む絵本3冊",s["intro"],"sets/"+s["id"]+"/",body,2))
-    index_rows="".join(f'<li><a href="./{b["id"]}/"><b>{e(b["title"])}</b><span>{e(b["credit"])} ／ {e(b["publisher"])}</span><span aria-hidden="true">→</span></a></li>' for b in BOOKS)
+    index_rows="".join(f'<li><a href="./{b["id"]}/">{cover(b,"../")}<div><b>{e(b["title"])}</b><small>{e(b["credit"])} ／ {e(b["publisher"])}</small></div><span aria-hidden="true">→</span></a></li>' for b in BOOKS)
     write("books",page("本の一覧","紹介した絵本を本の名前から探す。","books/",f'<div class="wrap detail"><a class="back" href="../#find">← 選書一覧へ</a><h1>絵本の一覧</h1><p>紹介した{len(BOOKS)}冊から、選書を逆引きできます。</p><ul class="book-index">{index_rows}</ul></div>',1))
     for b in BOOKS:
         related=[s for s in SETS if any(x[0]==b["id"] for x in s["books"])]
-        body=f'''<div class="wrap detail"><a class="back" href="../">← 本の一覧</a><div class="detail-header mint"><div><span class="eyebrow">絵本</span><h1>{e(b["title"])}</h1><p>{e(b["credit"])}<br>{e(b["publisher"])}</p><a class="primary" href="{e(b["source"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a></div><span class="book-art" aria-hidden="true">本</span></div><h2 class="related-heading">この絵本を選んだ3冊</h2><div class="collections">{''.join(card(s,"../../") for s in related)}</div></div>'''
+        body=f'''<div class="wrap detail"><a class="back" href="../">← 本の一覧</a><div class="detail-header mint"><div><span class="eyebrow">絵本</span><h1>{e(b["title"])}</h1><p>{e(b["credit"])}<br>{e(b["publisher"])}</p><a class="primary" href="{e(b["source"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a></div>{cover(b,"../../","detail-cover")}</div><h2 class="related-heading">この絵本を選んだ3冊</h2><div class="collections">{''.join(card(s,"../../") for s in related)}</div></div>'''
         write("books/"+b["id"],page(b["title"],f'{b["title"]}（{b["credit"]}・{b["publisher"]}）を選んだ3冊の絵本特集。',"books/"+b["id"]+"/",body,2))
-    write("about",page("このサイトについて","絵本を3冊ずつ選ぶ小さな選書室。","about/",'<div class="wrap detail prose"><h1>このサイトについて</h1><p>「その子に、3冊。」は、毎日の小さな場面や好きなもの、気持ちを入口に、絵本を3冊ずつ選ぶ個人運営のサイトです。</p><h2>選書について</h2><p>3冊は順位ではなく、それぞれ違う楽しみ方ができるように組み合わせています。年齢表示は選書の目安であり、すべての子どもに同じ本が合うという意味ではありません。書名・著者・出版社は各出版社の公開情報を確認しています。</p><h2>書影について</h2><p>掲載しているイラストはサイト独自のイメージです。作品の表紙・本文は出版社の公式リンクから確認できます。</p><h2>姉妹サイト</h2><p><a href="https://3satsu.com/">その問いに、3冊。</a></p></div>',1))
+    write("about",page("このサイトについて","絵本を3冊ずつ選ぶ小さな選書室。","about/",'<div class="wrap detail prose"><h1>このサイトについて</h1><p>「その子に、3冊。」は、毎日の小さな場面や好きなもの、気持ちを入口に、絵本を3冊ずつ選ぶ個人運営のサイトです。</p><h2>選書について</h2><p>3冊は順位ではなく、それぞれ違う楽しみ方ができるように組み合わせています。年齢表示は選書の目安であり、すべての子どもに同じ本が合うという意味ではありません。書名・著者・出版社は各出版社の公開情報を確認しています。</p><h2>書影について</h2><p>各作品の書影は、表紙の紹介掲載を認めている出版社の公式ページから取得し、書名・著者・出版社を併記して無加工で掲載しています。書影は各出版社・著作権者に帰属します。表紙以外のイラスト・本文は転載していません。サイトの装飾イラストは独自のものです。</p><h2>姉妹サイト</h2><p><a href="https://3satsu.com/">その問いに、3冊。</a></p></div>',1))
     paths=["","books/","about/"]+[f"sets/{s['id']}/" for s in SETS]+[f"books/{b['id']}/" for b in BOOKS]
     (OUT/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{e(SITE+"/"+p)}</loc></url>' for p in paths)+'</urlset>\n')
     (OUT/"robots.txt").write_text(f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n')
