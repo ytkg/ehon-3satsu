@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://ytkg.github.io/ehon-3satsu/sitemap.xml
+Sitemap: https://ehon.3satsu.com/sitemap.xml

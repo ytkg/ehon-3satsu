@@ -8,7 +8,7 @@ BOOKS = json.loads((ROOT / "data/books.json").read_text())
 SETS = json.loads((ROOT / "data/collections.json").read_text())
 BOOK = {b["id"]: b for b in BOOKS}
 NAME = "その子に、3冊。"
-SITE = os.getenv("SITE_URL", "https://ytkg.github.io/ehon-3satsu").rstrip("/")
+SITE = os.getenv("SITE_URL", "https://ehon.3satsu.com").rstrip("/")
 AGES = ["0〜1歳", "2〜3歳", "4〜6歳"]
 CATS = ["暮らし", "遊び", "気持ち", "好きなもの", "贈りもの"]
 COLORS = {"lilac", "yellow", "peach", "mint", "sky"}
@@ -82,5 +82,6 @@ def main():
     (OUT/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{e(SITE+"/"+p)}</loc></url>' for p in paths)+'</urlset>\n')
     (OUT/"robots.txt").write_text(f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n')
     (OUT/".nojekyll").touch()
+    (OUT/"CNAME").write_text("ehon.3satsu.com\n")
     print(f"{len(SETS)} collections / {len(BOOKS)} books / {len(paths)} pages")
 if __name__=="__main__": main()
