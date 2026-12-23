@@ -1,0 +1,30 @@
+from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urlsplit, unquote
+import json, xml.etree.ElementTree as ET
+
+root=Path(__file__).resolve().parents[1]
+dist=root/'docs'
+books=json.loads((root/'data/books.json').read_text())
+sets=json.loads((root/'data/collections.json').read_text())
+class Parser(HTMLParser):
+    def __init__(self): super().__init__(); self.links=[];self.h1=0
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='h1':self.h1+=1
+        for name in ('href','src'):
+            if name in a:self.links.append(a[name])
+pages=list(dist.rglob('index.html'))
+assert len(pages)==len(sets)+len(books)+3
+for p in pages:
+    parser=Parser(); parser.feed(p.read_text());assert parser.h1==1,p
+    for link in parser.links:
+        u=urlsplit(link)
+        if u.scheme or u.netloc or not u.path:continue
+        target=p.parent/unquote(u.path)
+        if target.is_dir():target=target/'index.html'
+        assert target.is_file(),(p,link)
+for s in sets:
+    assert (dist/'sets'/s['id']/'index.html').read_text().count('class="pick"')==3,s['id']
+assert len(ET.parse(dist/'sitemap.xml').getroot())==len(pages)
+print(f"Verified {len(pages)} pages, internal links, sitemap, exactly three books per collection.")
