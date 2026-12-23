@@ -27,3 +27,4 @@
 @media(max-width:560px){.mini-books .book-cover{height:112px}.mini-books figcaption b{font-size:12px}.mini-books figcaption small{font-size:10px}.pick-cover{width:96px;gap:7px}.pick-cover .book-cover{max-height:130px}.pick-cover .pick-number{width:28px;height:28px;line-height:28px;font-size:13px}.detail-header .detail-cover{width:108px;max-height:155px}.pick h2{font-size:19px}}
 .detail-header h1,.collection h3{text-wrap:balance}
 @media(max-width:560px){.detail-header:has(>svg){position:relative}.detail-header:has(>svg)>div{width:100%}.detail-header:has(>svg)>svg{position:absolute;right:17px;top:17px;width:35px;height:32px}.detail-header:has(>svg) .eyebrow{padding-right:45px}}
+@media(max-width:560px){.hero-text>.primary{display:flex;width:fit-content;margin-inline:auto}}
