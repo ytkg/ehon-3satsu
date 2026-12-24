@@ -44,6 +44,7 @@ count=0
 assert len(pages)==len(sets)+len(books)+3
 for p in pages:
     parser=Parser(); text=p.read_text();parser.feed(text);assert parser.h1==1,p
+    assert '<header class="header mast">' in text and 'assets/mast-scroll.js"></script>' in text,p
     footer=text.split('<footer class="site-footer">',1)[1].split('</footer>',1)[0]
     assert footer.count('class="footer-top"')==1 and footer.count('class="footer-bottom"')==1,p
     assert footer.count('href="https://3satsu.com/"')==1 and footer.count('href="https://nayami.3satsu.com/"')==1,p
