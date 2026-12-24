@@ -14,7 +14,9 @@
     "cover_sha256": "5bd191fe8feefb442a39a22d6f26ed0d7ee7b900e0f90a0a50e3768a25353996",
     "price_yen": 935,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094834",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "kuttsuita",
@@ -31,7 +33,9 @@
     "cover_sha256": "b03ecbcb0b8467a2365bee025d05a5b7fec409bc34cbda160f9fb14773ab0172",
     "price_yen": 880,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101783",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "daruma",
@@ -48,7 +52,9 @@
     "cover_sha256": "2be55622aabadabd7f0137b361d9507cfee63b269562e1c721958210b3c5e313",
     "price_yen": 935,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094315",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "nugenai",
@@ -65,7 +71,9 @@
     "cover_sha256": "bbfc170bba17023dbde5bb1dd696c8ed5836687eafbf4243f82ee977c8481678",
     "price_yen": 1078,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096098",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "pants",
@@ -82,7 +90,9 @@
     "cover_sha256": "1ba1349a86c529eb62f3d7bb742597ae2b5bc850b57c0b4f4cfa0381c93499c1",
     "price_yen": 1760,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095473",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "heart",
@@ -99,7 +109,9 @@
     "cover_sha256": "6e39b60207161e4dd7c6896be8b69ff072ea63075b78b52c25dce7a5c07102a8",
     "price_yen": 880,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095794",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "hotcake",
@@ -116,7 +128,9 @@
     "cover_sha256": "767f922e9df9e9466d90ca668d1673d56621a67117c9290b63eb90d9f19c2cc5",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100311",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "ringo",
@@ -133,7 +147,9 @@
     "cover_sha256": "0c7d51a6bada8f8897bc0f82efb2b4da86edd30fe63987a4b058d1d79fefcf46",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095626",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "inai",
@@ -150,7 +166,9 @@
     "cover_sha256": "9974f59844326339f900e178e89df56b45e1776e47ccae40603c89af99019051",
     "price_yen": 880,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001019",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "nenne",
@@ -167,7 +185,9 @@
     "cover_sha256": "9c972111a66c4d4465a980b16d3d783e4310b26a125c169abd88238943982825",
     "price_yen": 880,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001033",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon",
@@ -184,7 +204,9 @@
     "cover_sha256": "29339a18bc3c93800848ba1110439d1732dec1dbd3dd37d43818d1c525075441",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001361",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "saru",
@@ -201,7 +223,9 @@
     "cover_sha256": "26739be592377c94edf096b6043ee384868e22e69455349478d50cd4f1c1bd84",
     "price_yen": 880,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871100229",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "wanpiece",
@@ -218,7 +242,9 @@
     "cover_sha256": "c5c3f6746707f34f5466b4cb5a4b47bbcf75b44974e822cc1d8b1a3407c245fc",
     "price_yen": 1210,
     "pages": 44,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100182",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "nezumi",
@@ -235,7 +261,9 @@
     "cover_sha256": "df3dd459099e3abc12f2da2a9c40baea1193af12c305928b835187df8f587611",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097101",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "udon",
@@ -252,7 +280,9 @@
     "cover_sha256": "73b9a06a8fb557c14d20a4ca855e6eec4ee94b67519164d6f8cdf9c79983c743",
     "price_yen": 1078,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095503",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "chikuwa",
@@ -269,7 +299,9 @@
     "cover_sha256": "2ad462517c267c4cfdf05cf87075fe8eb99319586b28bb3b2515bf55f0af6805",
     "price_yen": 1078,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095282",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "konete",
@@ -286,7 +318,9 @@
     "cover_sha256": "136f613f6545c70bc8d17f9db90918481cc3106f6a6d32bb1695fa0f88560750",
     "price_yen": 1078,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096371",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "oshiire",
@@ -303,7 +337,9 @@
     "cover_sha256": "e8c13e94885beaa7abe3e638be5d42c303af730d6d5b1a7816ed000999ea5b23",
     "price_yen": 1540,
     "pages": 80,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494006069",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "neko",
@@ -320,7 +356,9 @@
     "cover_sha256": "e932d801c1c95c82b0d2f83257394c57fecb5fd7fe3d77f01404728106fc1ad8",
     "price_yen": 1320,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100045",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "tomo",
@@ -337,7 +375,9 @@
     "cover_sha256": "8d8f849591cc00b1f7510f2070cfe6851e4f32eabac5794b89db2d6e47151715",
     "price_yen": 1870,
     "pages": 56,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096623",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "norimono",
@@ -354,7 +394,9 @@
     "cover_sha256": "6b8ef107ed3ea60ab53b406215f9fb181a634e83ea4c0c7290465ac0cac54050",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101660",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "bus",
@@ -371,7 +413,9 @@
     "cover_sha256": "65c098efb0c868c83492cc5184deb9f6919f98ba8551ce2d8b47b6029bc92ff0",
     "price_yen": 935,
     "pages": 26,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093332",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "gatagoto",
@@ -388,7 +432,9 @@
     "cover_sha256": "ce9590c56f27491dc74dfa88184f118f92a6fe27d44c7907fead6dd6a0c219b7",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494008872",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "panda",
@@ -405,7 +451,9 @@
     "cover_sha256": "ad6f92a5a7b2723fbf2592d8600473148edfb15dece9b4c0e2a4bb11926aee33",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871100861",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "daruma-no",
@@ -422,7 +470,9 @@
     "cover_sha256": "d5a4d0a0f0aad64ca146cd50ae5dacd4e95343230e2db00c731599ddac8f5e62",
     "price_yen": 935,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094476",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "daruma-to",
@@ -439,58 +489,9 @@
     "cover_sha256": "6887038fc87a58e099788b377caa016ccb516945bc5f6b0d05016f3b3341282c",
     "price_yen": 935,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
-  },
-  {
-    "id": "umasou",
-    "title": "おまえ うまそうだな",
-    "credit": "宮西達也 作・絵",
-    "publisher": "ポプラ社",
-    "source": "https://www.poplar.co.jp/book/search/result/archive/2670023.html",
-    "cover": "covers/umasou.jpg",
-    "cover_source": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-07643-9.jpg",
-    "cover_rights": "https://www.poplar.co.jp/copyright/",
-    "cover_checked": "2026-12-24",
-    "cover_width": 820,
-    "cover_height": 1000,
-    "cover_sha256": "00b8c4c99f2024c7b3f9b60c50b230e3b7055caf69ef1a27ff01ea9e1369f199",
-    "price_yen": 1540,
-    "pages": 40,
-    "metadata_checked": "2026-12-24"
-  },
-  {
-    "id": "tenpura",
-    "title": "おばけのてんぷら",
-    "credit": "せなけいこ 作・絵",
-    "publisher": "ポプラ社",
-    "source": "https://www.poplar.co.jp/book/search/result/archive/3090029.html",
-    "cover": "covers/tenpura.jpg",
-    "cover_source": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-00489-0.jpg",
-    "cover_rights": "https://www.poplar.co.jp/copyright/",
-    "cover_checked": "2026-12-24",
-    "cover_width": 255,
-    "cover_height": 300,
-    "cover_sha256": "ef42327891fee82e97bbaa3e123213701b1d302eb65f0550026730df789ca374",
-    "price_yen": 1430,
-    "pages": 32,
-    "metadata_checked": "2026-12-24"
-  },
-  {
-    "id": "masudakun",
-    "title": "となりのせきのますだくん",
-    "credit": "武田美穂 作・絵",
-    "publisher": "ポプラ社",
-    "source": "https://www.poplar.co.jp/book/search/result/archive/3450012.html",
-    "cover": "covers/masudakun.jpg",
-    "cover_source": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-03942-7.jpg",
-    "cover_rights": "https://www.poplar.co.jp/copyright/",
-    "cover_checked": "2026-12-24",
-    "cover_width": 1000,
-    "cover_height": 999,
-    "cover_sha256": "34cb76919bff8bfac2ef723408e93743ac57cc5dddb1a0ad96597a1639df7911",
-    "price_yen": 1540,
-    "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094520",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "buranko",
@@ -508,7 +509,9 @@
     "published": "2026年11月",
     "price_yen": 1760,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105446",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "makkakka",
@@ -526,7 +529,9 @@
     "published": "2026年10月",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105439",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "fruit",
@@ -544,7 +549,9 @@
     "published": "2026年9月",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105422",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "mole",
@@ -562,7 +569,9 @@
     "published": "2026年10月26日",
     "price_yen": 1760,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494023608",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "baby",
@@ -580,7 +589,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1320,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096166",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "pitatto",
@@ -598,7 +609,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 880,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095367",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "babykiss",
@@ -616,7 +629,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 880,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094780",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "spoon",
@@ -634,7 +649,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 935,
     "pages": 26,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093004",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "cup",
@@ -652,7 +669,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 935,
     "pages": 26,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093011",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "socks",
@@ -670,7 +689,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 935,
     "pages": 26,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093028",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "oshikura",
@@ -688,7 +709,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1078,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094704",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "firstmeet",
@@ -706,7 +729,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094841",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "apple-roll",
@@ -724,7 +749,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 935,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094544",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "oshaberi",
@@ -742,7 +769,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1320,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095039",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "round",
@@ -760,7 +789,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1320,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093585",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "animal-match",
@@ -778,7 +809,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095886",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "linedup",
@@ -796,7 +829,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095701",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "pileup",
@@ -814,7 +849,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097057",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "rabbit-jump",
@@ -832,7 +869,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 935,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096852",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "rabbit-sleep",
@@ -850,7 +889,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 935,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096845",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "holdme",
@@ -868,7 +909,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1210,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097361",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "bath",
@@ -886,7 +929,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097385",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "wait",
@@ -904,7 +949,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097415",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "nap-hair",
@@ -922,7 +969,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1078,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096753",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "angry",
@@ -940,7 +989,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096609",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "fake",
@@ -958,7 +1009,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095916",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "after",
@@ -976,7 +1029,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096173",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "sorry",
@@ -994,7 +1049,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1650,
     "pages": 26,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095046",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "friends",
@@ -1012,7 +1069,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 847,
     "pages": 18,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093547",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "treasure",
@@ -1030,7 +1089,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096593",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "candy",
@@ -1048,7 +1109,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1760,
     "pages": 48,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096487",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "whale",
@@ -1066,7 +1129,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 26,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095770",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "life-rabbit",
@@ -1084,7 +1149,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1650,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094087",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "spring-sound",
@@ -1102,7 +1169,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095985",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "spring-dress",
@@ -1120,7 +1189,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096418",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "summer-match",
@@ -1138,7 +1209,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097354",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "autumn-sweater",
@@ -1156,7 +1229,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096630",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "winter-coat",
@@ -1174,7 +1249,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097118",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "snow",
@@ -1192,7 +1269,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095749",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "leaf-market",
@@ -1210,7 +1289,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095251",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "clover",
@@ -1228,7 +1309,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097293",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "seeds",
@@ -1246,7 +1329,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097477",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "winterbuds",
@@ -1264,7 +1349,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1760,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097590",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "garden",
@@ -1282,7 +1369,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094889",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "treehouse",
@@ -1300,7 +1389,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096449",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "bear-winter",
@@ -1318,7 +1409,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1760,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097460",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "sweetpotato",
@@ -1336,7 +1429,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1078,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097002",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "riceball",
@@ -1354,7 +1449,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1320,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096678",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "misosoup",
@@ -1372,7 +1469,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1320,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096784",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "kombu",
@@ -1390,7 +1489,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1078,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095619",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "ketchup",
@@ -1408,7 +1509,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1078,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096104",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "mayo",
@@ -1426,7 +1529,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1210,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097576",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "birthday-cake",
@@ -1444,7 +1549,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096302",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "sushi",
@@ -1462,7 +1569,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095350",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "bear-school",
@@ -1480,7 +1589,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893092632",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "jackie-birthday",
@@ -1498,7 +1609,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093646",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "jackie-bread",
@@ -1516,7 +1629,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893092823",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "jackie-tomato",
@@ -1534,7 +1649,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094353",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "jackie-sister",
@@ -1552,7 +1669,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094100",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "jackie-sports",
@@ -1570,7 +1689,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094001",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "jackie-wash",
@@ -1588,7 +1709,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093165",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "jackie-xmas",
@@ -1606,7 +1729,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095510",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "penguin-train",
@@ -1624,7 +1749,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094131",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "penguin-ship",
@@ -1642,7 +1769,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095220",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "penguin-plane",
@@ -1660,7 +1789,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095527",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "penguin-bus",
@@ -1678,7 +1809,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095947",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "ship",
@@ -1696,7 +1829,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 935,
     "pages": 26,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093349",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "jobs",
@@ -1714,7 +1849,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1870,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094612",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "ninja",
@@ -1732,7 +1869,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094339",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "book-dance",
@@ -1750,7 +1889,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096876",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "doctor",
@@ -1768,7 +1909,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1760,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097514",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "animal-zoo",
@@ -1786,7 +1929,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1320,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097491",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "watermelon-seed",
@@ -1804,7 +1949,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097446",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "ant-sister",
@@ -1822,7 +1969,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097545",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "cat-museum",
@@ -1840,7 +1989,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 2640,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097323",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "egg",
@@ -1858,7 +2009,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 48,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096838",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "egg-new",
@@ -1876,7 +2029,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 48,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097552",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "drum",
@@ -1894,7 +2049,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097392",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "my-hair",
@@ -1912,7 +2069,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096920",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "alike",
@@ -1930,7 +2089,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096821",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "hello",
@@ -1948,7 +2109,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094926",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "k-begin",
@@ -1966,7 +2129,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100205",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "k-ball",
@@ -1984,7 +2149,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100212",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "k-zoo",
@@ -2002,7 +2169,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100229",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "k-driver",
@@ -2020,7 +2189,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100267",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "k-hurt",
@@ -2038,7 +2209,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100281",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "k-thanks",
@@ -2056,7 +2229,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100328",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "k-balloon",
@@ -2074,7 +2249,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100304",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "k-mud",
@@ -2092,7 +2269,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100359",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "k-bread",
@@ -2110,7 +2289,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100366",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "k-sleep",
@@ -2128,7 +2309,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100373",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "triangle",
@@ -2146,7 +2329,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100526",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "face",
@@ -2164,7 +2349,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 880,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100908",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "sunlaugh",
@@ -2182,7 +2369,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 880,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100953",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "lined",
@@ -2200,7 +2389,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 880,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101820",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "mine",
@@ -2218,7 +2409,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 880,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101899",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "vegetable",
@@ -2236,7 +2429,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101721",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "butterfly",
@@ -2254,7 +2449,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101905",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "crying",
@@ -2272,7 +2469,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1320,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101325",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "piggyback",
@@ -2290,7 +2489,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1320,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101943",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "gorilladad",
@@ -2308,7 +2509,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102285",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "bulldozer",
@@ -2326,7 +2529,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1320,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102049",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "beetle",
@@ -2344,7 +2549,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1430,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101530",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "mantis",
@@ -2362,7 +2569,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1540,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101639",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "neko-bird",
@@ -2380,7 +2589,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1320,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100335",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "neko-pig",
@@ -2398,7 +2609,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1320,
     "pages": 44,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100489",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "neko-bag",
@@ -2416,7 +2629,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1320,
     "pages": 44,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100717",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "neko-stranger",
@@ -2434,7 +2649,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1320,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100984",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "neko-mud",
@@ -2452,7 +2669,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1320,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101394",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "same",
@@ -2470,7 +2689,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1320,
     "pages": 30,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100090",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "share",
@@ -2488,7 +2709,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1210,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102490",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "longbread",
@@ -2506,7 +2729,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101561",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "shopping",
@@ -2524,7 +2749,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101998",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "compare",
@@ -2542,7 +2769,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102346",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "crocodile",
@@ -2560,7 +2789,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1320,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100496",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "button-land",
@@ -2578,7 +2809,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1650,
     "pages": 42,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100052",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "birthday-mako",
@@ -2596,7 +2829,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1430,
     "pages": 30,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100120",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "goldfish",
@@ -2614,7 +2849,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1540,
     "pages": 30,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100199",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "abc",
@@ -2632,7 +2869,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101677",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "daycare",
@@ -2650,7 +2889,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1320,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102674",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "blackcat",
@@ -2668,7 +2909,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102773",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "santa-song",
@@ -2686,7 +2929,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1540,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102766",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "oscar",
@@ -2704,7 +2949,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1430,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102759",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "grandma-cat",
@@ -2722,7 +2969,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102735",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "flipfrog",
@@ -2740,7 +2989,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102711",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "potato",
@@ -2758,7 +3009,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102698",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "crossing",
@@ -2776,7 +3029,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102704",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "toothbrush",
@@ -2794,7 +3049,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494022625",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "yokai",
@@ -2813,7 +3070,9 @@
     "price_yen": 1760,
     "pages": 32,
     "pages_source": "https://www.hanmoto.com/bd/isbn/9784494023554",
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494023554",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "christmas-present",
@@ -2831,7 +3090,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1320,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494022656",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "veggie-grow",
@@ -2849,7 +3110,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1210,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494022618",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "noodles",
@@ -2867,7 +3130,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494022670",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "castella",
@@ -2885,7 +3150,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494023615",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "inari",
@@ -2903,7 +3170,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1650,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494022649",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "newfriend",
@@ -2921,7 +3190,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 2090,
     "pages": 29,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494023585",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "sleepover",
@@ -2940,7 +3211,9 @@
     "price_yen": 1870,
     "pages": 32,
     "pages_source": "https://www.kinokuniya.co.jp/f/dsg-01-9784494023417",
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494023417",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "grass-mail",
@@ -2958,7 +3231,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494023516",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "cicada",
@@ -2976,7 +3251,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105385",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "wordplay",
@@ -2994,7 +3271,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105361",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "queen-ant",
@@ -3012,7 +3291,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1540,
     "pages": 29,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494014712",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "animals-oh",
@@ -3030,7 +3311,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105293",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-roll",
@@ -3048,7 +3331,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494023271",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "noisy-elephant",
@@ -3066,7 +3351,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105378",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "play-sounds",
@@ -3084,7 +3371,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105262",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "sumo",
@@ -3102,7 +3391,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105309",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "todoland",
@@ -3120,7 +3411,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105279",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "carrots",
@@ -3138,7 +3431,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105248",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "palindrome",
@@ -3156,7 +3451,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871104838",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "crayons-new",
@@ -3174,7 +3471,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494023509",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "sports-yokai",
@@ -3192,7 +3491,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871104685",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "hamburger",
@@ -3210,7 +3511,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105187",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "trampoline",
@@ -3228,7 +3531,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105170",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "riddles",
@@ -3246,7 +3551,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1650,
     "pages": 64,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871104661",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "remove-ko",
@@ -3264,7 +3571,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871104630",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "yokai-town",
@@ -3282,7 +3591,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1650,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105286",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "gorilla",
@@ -3300,7 +3611,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871104821",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "amelia",
@@ -3318,7 +3631,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 2970,
     "pages": 120,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097439",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "lindbergh",
@@ -3336,7 +3651,9 @@
     "cover_rights": "https://www.bronze.co.jp/copyright/",
     "price_yen": 2420,
     "pages": 96,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096005",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "dino-scroll",
@@ -3354,7 +3671,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 2970,
     "page_format": "アコーディオン式・全長2.8m",
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101912",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "crayon-vehicles",
@@ -3372,7 +3691,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494009473",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "crayon-classic",
@@ -3390,7 +3711,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494008926",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "dog-walk",
@@ -3408,7 +3731,9 @@
     "cover_rights": "https://ehonkan.co.jp/company/copyright/",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871105330",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "k-water",
@@ -3426,61 +3751,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
-  },
-  {
-    "id": "pop-pyon",
-    "title": "ぴょーん",
-    "credit": "まつおかたつひで 作・絵",
-    "publisher": "ポプラ社",
-    "source": "https://www.poplar.co.jp/book/search/result/archive/2600001.html",
-    "cover": "covers/pop-pyon.jpg",
-    "cover_source": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-06476-4.jpg",
-    "cover_checked": "2026-12-24",
-    "cover_width": 1000,
-    "cover_height": 984,
-    "cover_sha256": "06f92d3d0a9dfc5eefb41b0f1372ac652b586ec515f285bfdc0080a39cb086ca",
-    "published": "2000年6月",
-    "cover_rights": "https://www.poplar.co.jp/copyright/",
-    "price_yen": 858,
-    "pages": 36,
-    "metadata_checked": "2026-12-24"
-  },
-  {
-    "id": "pop-animal-hide",
-    "title": "どうぶついろいろかくれんぼ",
-    "credit": "いしかわこうじ 作・絵",
-    "publisher": "ポプラ社",
-    "source": "https://www.poplar.co.jp/book/search/result/archive/3048001.html",
-    "cover": "covers/pop-animal-hide.jpg",
-    "cover_source": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-09237-8.jpg",
-    "cover_checked": "2026-12-24",
-    "cover_width": 1000,
-    "cover_height": 1000,
-    "cover_sha256": "eb2205f0d732d97774e1c8420bef4912c267417f6aa6edebdc6419607e58bc15",
-    "published": "2006年",
-    "cover_rights": "https://www.poplar.co.jp/copyright/",
-    "price_yen": 1210,
-    "pages": 32,
-    "metadata_checked": "2026-12-24"
-  },
-  {
-    "id": "pop-vest",
-    "title": "ねずみくんのチョッキ",
-    "credit": "なかえよしを 作／上野紀子 絵",
-    "publisher": "ポプラ社",
-    "source": "https://www.poplar.co.jp/book/search/result/archive/2380001.html",
-    "cover": "covers/pop-vest.jpg",
-    "cover_source": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-00465-4.jpg",
-    "cover_checked": "2026-12-24",
-    "cover_width": 873,
-    "cover_height": 1000,
-    "cover_sha256": "4b4a50069254fa5a351b957c827a8566ccceac4a5ce38c73086f758a6a25bf6a",
-    "published": "1974年8月",
-    "cover_rights": "https://www.poplar.co.jp/copyright/",
-    "price_yen": 1430,
-    "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100274",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "baby-song",
@@ -3498,7 +3771,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 880,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001095",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "bath-splash",
@@ -3516,7 +3791,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 880,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001088",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "birthday-bear",
@@ -3534,7 +3811,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100502",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "board-animal",
@@ -3552,7 +3831,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 605,
     "pages": 12,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101257",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "board-car",
@@ -3570,7 +3851,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 605,
     "pages": 12,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101264",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "board-day",
@@ -3588,7 +3871,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 605,
     "pages": 12,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101240",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "curl-lines",
@@ -3606,7 +3891,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1320,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494022595",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "dream-smile",
@@ -3624,7 +3911,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101455",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "egg-pocket",
@@ -3642,7 +3931,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 1210,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494022663",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "elephant",
@@ -3660,7 +3951,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102322",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "good-face",
@@ -3678,7 +3971,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 880,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001026",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "home-friends",
@@ -3696,7 +3991,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101806",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "little-spoon",
@@ -3714,7 +4011,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 880,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001057",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-back",
@@ -3732,7 +4031,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015627",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-bath",
@@ -3750,7 +4051,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001415",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-cry",
@@ -3768,7 +4071,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001422",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-eat",
@@ -3786,7 +4091,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001446",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-flap",
@@ -3804,7 +4111,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001491",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-hide",
@@ -3822,7 +4131,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001408",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-knock",
@@ -3840,7 +4151,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015948",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-pat",
@@ -3858,7 +4171,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015375",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-puff",
@@ -3876,7 +4191,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494023264",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-suri",
@@ -3894,7 +4211,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001385",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-sway",
@@ -3912,7 +4231,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001453",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-tickle",
@@ -3930,7 +4251,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001477",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "momon-train",
@@ -3948,7 +4271,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001439",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "murmurs",
@@ -3966,7 +4291,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101974",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "opens",
@@ -3984,7 +4311,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772100519",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "please-hug",
@@ -4002,109 +4331,9 @@
     "cover_rights": "https://www.kogumasha.co.jp/copyright",
     "price_yen": 1320,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
-  },
-  {
-    "id": "pop-baby-hi",
-    "title": "あかちゃん はーい",
-    "credit": "いしかわこうじ 作・絵",
-    "publisher": "ポプラ社",
-    "source": "https://www.poplar.co.jp/book/search/result/archive/2153002.html",
-    "cover": "covers/pop-baby-hi.jpg",
-    "cover_source": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-18423-3.jpg",
-    "cover_checked": "2026-12-24",
-    "cover_width": 986,
-    "cover_height": 1000,
-    "cover_sha256": "29afb7edd8180c5cd9d575f8c04a2da8e359b50c39d8b1d69cb569756c6d112d",
-    "cover_rights": "https://www.poplar.co.jp/copyright/",
-    "price_yen": 1078,
-    "pages": 22,
-    "metadata_checked": "2026-12-24"
-  },
-  {
-    "id": "pop-baby-smile",
-    "title": "あかちゃん にこにこ",
-    "credit": "いしかわこうじ 作・絵",
-    "publisher": "ポプラ社",
-    "source": "https://www.poplar.co.jp/book/search/result/archive/2153001.html",
-    "cover": "covers/pop-baby-smile.jpg",
-    "cover_source": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-18422-6.jpg",
-    "cover_checked": "2026-12-24",
-    "cover_width": 979,
-    "cover_height": 1000,
-    "cover_sha256": "9a560157af81191449648e4ddbfbf757635739276cd932fd71ab73bbf312e4d9",
-    "cover_rights": "https://www.poplar.co.jp/copyright/",
-    "price_yen": 1078,
-    "pages": 22,
-    "metadata_checked": "2026-12-24"
-  },
-  {
-    "id": "pop-car-hide",
-    "title": "のりものいろいろかくれんぼ",
-    "credit": "いしかわこうじ 作・絵",
-    "publisher": "ポプラ社",
-    "source": "https://www.poplar.co.jp/book/search/result/archive/3048002.html",
-    "cover": "covers/pop-car-hide.jpg",
-    "cover_source": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-09238-5.jpg",
-    "cover_checked": "2026-12-24",
-    "cover_width": 300,
-    "cover_height": 300,
-    "cover_sha256": "b7f8ececa5a7a086312af2d0a09aaea21746a87d277f3e04f280e42488d986da",
-    "cover_rights": "https://www.poplar.co.jp/copyright/",
-    "price_yen": 1210,
-    "pages": 32,
-    "metadata_checked": "2026-12-24"
-  },
-  {
-    "id": "pop-dog-hide",
-    "title": "いぬいろいろかくれんぼ",
-    "credit": "いしかわこうじ 作・絵",
-    "publisher": "ポプラ社",
-    "source": "https://www.poplar.co.jp/book/search/result/archive/3048013.html",
-    "cover": "covers/pop-dog-hide.jpg",
-    "cover_source": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-17443-2.jpg",
-    "cover_checked": "2026-12-24",
-    "cover_width": 1000,
-    "cover_height": 1000,
-    "cover_sha256": "a2adc7d10d1db2ce39d287dec9553c56728471ec37708f7aa4504ca5e0fc8967",
-    "cover_rights": "https://www.poplar.co.jp/copyright/",
-    "price_yen": 1210,
-    "pages": 32,
-    "metadata_checked": "2026-12-24"
-  },
-  {
-    "id": "pop-fruit-hide",
-    "title": "くだものいろいろかくれんぼ",
-    "credit": "いしかわこうじ 作・絵",
-    "publisher": "ポプラ社",
-    "source": "https://www.poplar.co.jp/book/search/result/archive/3048005.html",
-    "cover": "covers/pop-fruit-hide.jpg",
-    "cover_source": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-10404-0.jpg",
-    "cover_checked": "2026-12-24",
-    "cover_width": 997,
-    "cover_height": 1000,
-    "cover_sha256": "f30d1885225fe496faec7bdb597c84d5ee067a7df685caf743052daae1db880f",
-    "cover_rights": "https://www.poplar.co.jp/copyright/",
-    "price_yen": 1210,
-    "pages": 32,
-    "metadata_checked": "2026-12-24"
-  },
-  {
-    "id": "pop-shape-hide",
-    "title": "いろんなかたちかくれんぼ",
-    "credit": "いしかわこうじ 作・絵",
-    "publisher": "ポプラ社",
-    "source": "https://www.poplar.co.jp/book/search/result/archive/3048014.html",
-    "cover": "covers/pop-shape-hide.jpg",
-    "cover_source": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-18215-4.jpg",
-    "cover_checked": "2026-12-24",
-    "cover_width": 1000,
-    "cover_height": 996,
-    "cover_sha256": "183d92421c3db6b2d818cb1ad270d74119137ebe931c41c33338741ed18d0f1d",
-    "cover_rights": "https://www.poplar.co.jp/copyright/",
-    "price_yen": 1210,
-    "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772101301",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "ride-on",
@@ -4122,7 +4351,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 880,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001064",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "telephone",
@@ -4140,7 +4371,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 880,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001071",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "who-are-you",
@@ -4158,7 +4391,9 @@
     "cover_rights": "https://www.doshinsha.co.jp/copyright/",
     "price_yen": 880,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001040",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d008377",
@@ -4175,7 +4410,9 @@
     "cover_sha256": "d40bc513170cc3bc8baf650e21c88140532dab060460fd795be050f84c942f8d",
     "price_yen": 1100,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494008377",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d008445",
@@ -4192,7 +4429,9 @@
     "cover_sha256": "de04cb8a23c34460bc6376091f3596f8f757f86a06fb1bb83df3a6f06d6f94a3",
     "price_yen": 1100,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494008445",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b94551",
@@ -4209,7 +4448,9 @@
     "cover_sha256": "7408e42d8fd0825f7d14eae4b14847b185da1bfba526355582d2a0ef5bf4b6f1",
     "price_yen": 935,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094551",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d003457",
@@ -4226,7 +4467,9 @@
     "cover_sha256": "f568c3860ee70fa4fada24f07e8bdabd9f624a42e1acb93c2925c16359328047",
     "price_yen": 990,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494003457",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d007875",
@@ -4243,7 +4486,9 @@
     "cover_sha256": "b0e4f2e71383dc99309e76f713e15d06ac463e5967af8f5612708ce8492bb5ee",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494007875",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d014293",
@@ -4260,7 +4505,9 @@
     "cover_sha256": "78f9dd1226d68707164a445394c8c80210e4cae216e5aef25cccee953d0714f6",
     "price_yen": 1320,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494014293",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b93318",
@@ -4277,7 +4524,9 @@
     "cover_sha256": "cb3af62e4f66b4612efdfc6cd35b27e22c9a71e762f5a81033d94f197d12bb36",
     "price_yen": 847,
     "pages": 18,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093318",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d008391",
@@ -4294,7 +4543,9 @@
     "cover_sha256": "07ebe1e14ad696350e1c90fba5e066024447a5c1674e1fe3c3a9022446979c41",
     "price_yen": 1100,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494008391",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b95077",
@@ -4311,7 +4562,9 @@
     "cover_sha256": "ef68972f537b4c40133175efe261d4c0cdff9f41459d4d66b879a39bba4f1a2d",
     "price_yen": 1870,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095077",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d022601",
@@ -4329,7 +4582,9 @@
     "price_yen": 1430,
     "pages": 21,
     "metadata_checked": "2026-12-24",
-    "published": "2026年3月2日"
+    "published": "2026年3月2日",
+    "isbn13": "9784494022601",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b93882",
@@ -4346,7 +4601,9 @@
     "cover_sha256": "1899e83324cc1f07682365cc82b6b7d0eb58c30c912aebbb1d1edcfe85c0c99b",
     "price_yen": 935,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093882",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001507",
@@ -4363,7 +4620,9 @@
     "cover_sha256": "98dd63dbb4622ec4744619625a6e96b06bafe191db06412eda03e4cd5a709fa0",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001507",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d003440",
@@ -4380,7 +4639,9 @@
     "cover_sha256": "237785e881c32340df408fbaca0256519d86ee249875f8ec12323b1b8252ff77",
     "price_yen": 990,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494003440",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d007516",
@@ -4397,7 +4658,9 @@
     "cover_sha256": "1ffadb6560aceaea68e58270d3e2742285fa0eeb2baae07dcf33ae301d0a0d26",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494007516",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b95909",
@@ -4414,7 +4677,9 @@
     "cover_sha256": "6905c0df329c601cb2738c7fbff9d41d187fa2fcfb17b402c082203ba90f3b4c",
     "price_yen": 1540,
     "pages": 48,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095909",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e361",
@@ -4431,7 +4696,9 @@
     "cover_sha256": "7849d33536c746669b4cbbb834c72f7744246800f4499118ce63d67abb8c4afe",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871103619",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d007554",
@@ -4448,7 +4715,9 @@
     "cover_sha256": "0e969e41683d57922bb5d22168800b54fb88c7667cac4048ce2ef171f2d8257f",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494007554",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001767",
@@ -4465,7 +4734,9 @@
     "cover_sha256": "768476941cb919b0737e2eb17aee15f9eb631a213cd286278eec99a26efee3da",
     "price_yen": 990,
     "pages": 20,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001767",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d002382",
@@ -4482,7 +4753,9 @@
     "cover_sha256": "87484e1c6081ce07f3ba35c65055bd10f95b9f224cbe58bfafbc887c42a110c1",
     "price_yen": 1210,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494002382",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001460",
@@ -4499,7 +4772,9 @@
     "cover_sha256": "3196434be24a94a22d175d55e203e143d6d81ef89536198044e4341ac350746a",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001460",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d008438",
@@ -4516,7 +4791,9 @@
     "cover_sha256": "398cbb736a3e55d40497fea111f38f4d2bb92aa9eb463b62d1652baacfa92ad0",
     "price_yen": 1100,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494008438",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d015573",
@@ -4534,7 +4811,9 @@
     "price_yen": 990,
     "pages": 24,
     "metadata_checked": "2026-12-24",
-    "pages_source": "https://www.kinokuniya.co.jp/f/dsg-01-9784494015573"
+    "pages_source": "https://www.kinokuniya.co.jp/f/dsg-01-9784494015573",
+    "isbn13": "9784494015573",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d007868",
@@ -4551,7 +4830,9 @@
     "cover_sha256": "13113e6c68e57f200439d94f61cf7a1b94fc18698c5b06c9b2e4736ec2c3f0a7",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494007868",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b93288",
@@ -4568,7 +4849,9 @@
     "cover_sha256": "f9369437b0f6f69e39ec5d21146b1cec2259c4650898ea8046d949abb64a8401",
     "price_yen": 935,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093288",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b93301",
@@ -4585,7 +4868,9 @@
     "cover_sha256": "c72e8de544371b21f0cffb70e4cb4ce44ffd0f553eada68bda5ead86b477d30d",
     "price_yen": 847,
     "pages": 18,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093301",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e397",
@@ -4602,7 +4887,9 @@
     "cover_sha256": "3a6c85e1a4c85f9b2258f9ae4c60ceff74eb037a5e1662bfd9e40d4b63c170d0",
     "price_yen": 935,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871103978",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d008414",
@@ -4619,7 +4906,9 @@
     "cover_sha256": "4e3ebb314b8e23369ef0d516753b42ab5433a4ab5271cff7b99caf7c9030ed2a",
     "price_yen": 1100,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494008414",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d007851",
@@ -4636,7 +4925,9 @@
     "cover_sha256": "df9676346184bfea26b4e39ef13ae869d2fc8ce3f3de62dd5fafadb492621780",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494007851",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d007707",
@@ -4653,7 +4944,9 @@
     "cover_sha256": "7b480f0d271b728116b9644980c95db81a3cbafcb6ea9a5dc9c5e6b5dc35582e",
     "price_yen": 880,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494007707",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b97507",
@@ -4671,7 +4964,9 @@
     "price_yen": 1210,
     "pages": 22,
     "metadata_checked": "2026-12-24",
-    "published": "2026/2"
+    "published": "2026/2",
+    "isbn13": "9784893097507",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b93554",
@@ -4688,7 +4983,9 @@
     "cover_sha256": "eda435ad7e0460cfa59fdaf7cb2ee642ea66e3a9777a32e5e5e6040933af4816",
     "price_yen": 847,
     "pages": 18,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093554",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b93325",
@@ -4705,7 +5002,9 @@
     "cover_sha256": "2baa8e4ccbaa456717f8446d64eb2bc0779f02194a13e317ba8c18dc35fbbe99",
     "price_yen": 935,
     "pages": 26,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093325",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b93295",
@@ -4722,7 +5021,9 @@
     "cover_sha256": "d7870daf840d3be2454227c20c5b1095eae6e63cd58ced1bedb641c91eceb6e3",
     "price_yen": 847,
     "pages": 18,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093295",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96074",
@@ -4739,7 +5040,9 @@
     "cover_sha256": "25ea0d694e68ff42099504ef67fdb2e9aacd0088a52655e2379edc9c764ef1eb",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096074",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001774",
@@ -4756,7 +5059,9 @@
     "cover_sha256": "519846c3becdc7b1cd649bb8529915f7a6db32138550d95461e74249f1567d96",
     "price_yen": 1045,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001774",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d008360",
@@ -4773,7 +5078,9 @@
     "cover_sha256": "6b3fe7495e7d0b92e495aac9db3dc6fbdee4a50afcbc85d037e24e89ab7e1e7f",
     "price_yen": 1100,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494008360",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b97019",
@@ -4790,7 +5097,9 @@
     "cover_sha256": "1c439b4e0b118a9a395547a95a14c6e8ddf8b433d4a012240bdf460f691be769",
     "price_yen": 1100,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097019",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001484",
@@ -4807,7 +5116,9 @@
     "cover_sha256": "4fbaf129cadfcf5b5e58fda202c51cd5d5a5656188f2c0214f251072e5528db7",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001484",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b95695",
@@ -4824,7 +5135,9 @@
     "cover_sha256": "f887b34287302c6a23a94c550874c3e1d22abe565c196e589b53becf88cf451d",
     "price_yen": 990,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095695",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e093",
@@ -4841,7 +5154,9 @@
     "cover_sha256": "6e2afbca665652a1b8d3a250bb894bb37fbcf6cf505eee8668dc414c5c022e2a",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871100939",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e012",
@@ -4858,7 +5173,9 @@
     "cover_sha256": "4e57aed35f90c36c5b04aa40acc892a1732849a94e04bbe97b8d4e283905e555",
     "price_yen": 1650,
     "pages": 48,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871100120",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96616",
@@ -4875,7 +5192,9 @@
     "cover_sha256": "d86f81322f56a5d6ecdbf5a303aea0f8b3c4c9a818510f7808613b9c4ed49936",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096616",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d007585",
@@ -4892,7 +5211,9 @@
     "cover_sha256": "f72171034d48e654838ee64b5d577f06438a8c454e65bf94e0959be3a44f7869",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494007585",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d015412",
@@ -4909,7 +5230,9 @@
     "cover_sha256": "3ef8a746563c0c7b0788db41543016436b1472962cef7fb485390b2d7f7a08b2",
     "price_yen": 1320,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015412",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d014590",
@@ -4926,7 +5249,9 @@
     "cover_sha256": "ae82b3f9dab465fa5d4226cf1938b8a3bd9a7904a379381bf48a8d98597e0973",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494014590",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d014576",
@@ -4943,7 +5268,9 @@
     "cover_sha256": "61b68f97d0ac75f6d22dafcc6c744b5b7dd9eb532d0ef36ae0fc89878ae867d1",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494014576",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e182",
@@ -4960,7 +5287,9 @@
     "cover_sha256": "c0e71fd072470aed7d54a2bf3ac807ea98634bfd812877b1546dc0de9e8851f4",
     "price_yen": 1320,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101820",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001651",
@@ -4977,7 +5306,9 @@
     "cover_sha256": "d47dbb2894513c9376044c1c49d6a699b5684721ee4a15f304f5606dfb9816da",
     "price_yen": 1320,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001651",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001620",
@@ -4994,7 +5325,9 @@
     "cover_sha256": "4120c58e9f2f7af7bf11ac99ece6b24c4df2d03826f3424eeecbf362c809408c",
     "price_yen": 1320,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001620",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001897",
@@ -5011,7 +5344,9 @@
     "cover_sha256": "56c5baa0d3b75c752d2f08cc1531e176441467beda247cf5037106c41b68bbe6",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001897",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001873",
@@ -5028,7 +5363,9 @@
     "cover_sha256": "ef752b40936edd19211f1cbada7cbe843f209ba4c3698437efecbdf0d7642943",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001873",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d003778",
@@ -5045,7 +5382,9 @@
     "cover_sha256": "dd8ac03cc04b16431c780453f6d0597cb55bca3ff364b992b2dfd97370379877",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494003778",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001880",
@@ -5062,7 +5401,9 @@
     "cover_sha256": "213e13d93e2a5c1c65bc31343615ffab1805681bac58a78db66f0f2bd8bd80f6",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001880",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001682",
@@ -5079,7 +5420,9 @@
     "cover_sha256": "0f8632167fc68b826d95d5c837b13933ed7133574cb571e757ba9085dc9e778d",
     "price_yen": 1320,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001682",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001859",
@@ -5096,7 +5439,9 @@
     "cover_sha256": "d0f9d15ae0cc43b9680c849c4414502cef987c38392afe6fb7524580ad7fb49e",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001859",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001842",
@@ -5113,7 +5458,9 @@
     "cover_sha256": "6545cf4a9dcaef554c39b22215b1ec8c79afa84d9741bb27b6669d43d7ce523c",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001842",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d003761",
@@ -5130,7 +5477,9 @@
     "cover_sha256": "f6038aab3ed49c482b9275a7b75138ae47fe81720961543f8ecea77612da8362",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494003761",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001668",
@@ -5147,7 +5496,9 @@
     "cover_sha256": "66d5b1ea16a41fa19f47cd80cbe61291614c65e0ef6830a07c59c1567a4a1b2e",
     "price_yen": 1320,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001668",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001866",
@@ -5164,7 +5515,9 @@
     "cover_sha256": "620217aad880c18136e952166930571413d2cd7a28ecfbfd2e4d33ecb01bf38d",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001866",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e188",
@@ -5181,7 +5534,9 @@
     "cover_sha256": "14b51e432fed584682e2c61ddf4ca40c96ec11d59c16c909ce1dd38de3609fd3",
     "price_yen": 1320,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101882",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b94636",
@@ -5198,7 +5553,9 @@
     "cover_sha256": "4f18c88ee90ddc34de172fd7eb9078bddfe3d1201c4203d25981b99c7bb9dcb4",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094636",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d015320",
@@ -5215,7 +5572,9 @@
     "cover_sha256": "88b63a87fc6a0b758de65a89611c75b47044e4e5ea26c4ab4de3af9d815a7ab7",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015320",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d015313",
@@ -5232,7 +5591,9 @@
     "cover_sha256": "1298eacb2043e4f8b5c3a77d3ece2723816102e2b7b9d2bfe002d2e386f023e0",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015313",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d003907",
@@ -5249,7 +5610,9 @@
     "cover_sha256": "1f947fe4d6249af8d233bbae6824b1125e294d0df39d23b3172d51ed331919e7",
     "price_yen": 990,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494003907",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d025442",
@@ -5266,7 +5629,9 @@
     "cover_sha256": "8f20a3b9cd0276e96865f83ffad1940ceb24367c6b8b82fec57c38e42e8e4bfc",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494025442",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d002672",
@@ -5283,7 +5648,9 @@
     "cover_sha256": "8eccc4efdab357ef8c46e8d23443a287e5aef65f195b0c77effcca5f4022bc93",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494002672",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e091",
@@ -5300,7 +5667,9 @@
     "cover_sha256": "abbfd9149b1d244207cba3942d300487f0a2f8ceecebd5611b03d4ed93596f19",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871100915",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b97538",
@@ -5318,7 +5687,9 @@
     "price_yen": 1320,
     "pages": 34,
     "metadata_checked": "2026-12-24",
-    "published": "2026/4"
+    "published": "2026/4",
+    "isbn13": "9784893097538",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001965",
@@ -5335,7 +5706,9 @@
     "cover_sha256": "29216cbac8e7e1281ff5165d8c49a9d0d9dca71c840eb41ba4d41f8b4fc3626f",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001965",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001972",
@@ -5352,7 +5725,9 @@
     "cover_sha256": "d2aef9956d0107310b3dfd2bf395e7a9b7ae675f98c5ab630cf0c71f0397a4e2",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001972",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d001958",
@@ -5369,7 +5744,9 @@
     "cover_sha256": "90ef84be436ff811508c28932379ff600cb4b44e09aff80bcd81afa6257a17df",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494001958",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d015528",
@@ -5386,7 +5763,9 @@
     "cover_sha256": "90b3f315f5b9482951e7d61276b4e55e6757cf58c3887390cf75e2a1b766350c",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015528",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b95398",
@@ -5403,7 +5782,9 @@
     "cover_sha256": "6912857873facedac71a04809a2ea761e0e42432ec9beca3e3ed14cb96d34974",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095398",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e064",
@@ -5420,7 +5801,9 @@
     "cover_sha256": "88b744b7bc6add7222e9cf67d1131a14a1b9cd26d22be0666b54a9aa47f400a9",
     "price_yen": 1320,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871100649",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b95732",
@@ -5437,7 +5820,9 @@
     "cover_sha256": "3e5278fa117da83264c819955fb5174f07ec9379c41a78ce8c9d4babb8c0450f",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095732",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d015498",
@@ -5454,7 +5839,9 @@
     "cover_sha256": "36e63e80f0fcd9cc9908d1d91c256d4d11380a2e05326140baaa98088867cd5a",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015498",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e157",
@@ -5471,7 +5858,9 @@
     "cover_sha256": "952122ef0a7ad1620da00fd612071f25148c3e69d5d8b7e3ad11c4547fc6c73c",
     "price_yen": 1320,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101578",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96395",
@@ -5488,7 +5877,9 @@
     "cover_sha256": "89b34fcea8d3be1cf31264943dde3560016aa2c64d048c43c51b8217eea277ad",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096395",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b97316",
@@ -5505,7 +5896,9 @@
     "cover_sha256": "6ec02613e39343b7a10b9bf059f74a9702dc912fb2ab29de2f420122a1018cf5",
     "price_yen": 1650,
     "pages": 48,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097316",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e156",
@@ -5522,7 +5915,9 @@
     "cover_sha256": "5b6ffa0ebd63f303c8d68eaaacf41e1a0c6b1fc243f7e4d3e702202fcb2318f9",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101561",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b97347",
@@ -5539,7 +5934,9 @@
     "cover_sha256": "6aa75b65d122a1120cb9dd38a3f021dd072903769d2ab3baa20b61fab63f0c61",
     "price_yen": 1540,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097347",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b97583",
@@ -5557,7 +5954,9 @@
     "price_yen": 1540,
     "pages": 22,
     "metadata_checked": "2026-12-24",
-    "published": "2026/9"
+    "published": "2026/9",
+    "isbn13": "9784893097583",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b93806",
@@ -5574,7 +5973,9 @@
     "cover_sha256": "45c1236df673dcb60eb689467908766e2604c89df8eeca065f7772a03e799e3b",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093806",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b93875",
@@ -5591,7 +5992,9 @@
     "cover_sha256": "1277d64823d281346f682effa3c7464711409dfec41a8348a3e24edb3bfecb3b",
     "price_yen": 935,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893093875",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96906",
@@ -5608,7 +6011,9 @@
     "cover_sha256": "59767e60cfd83f2384813bd11d81fb6950f97a57c0fa893ebf9ed6f98acb3596",
     "price_yen": 1650,
     "pages": 29,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096906",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d015603",
@@ -5625,7 +6030,9 @@
     "cover_sha256": "32affa9e97984786ce1e881af17990da0351415df86bcae90fc37bd4974a27f5",
     "price_yen": 1540,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015603",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e539",
@@ -5643,7 +6050,9 @@
     "price_yen": 1760,
     "pages": 32,
     "metadata_checked": "2026-12-24",
-    "published": "2026年8月"
+    "published": "2026年8月",
+    "isbn13": "9784871105392",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e069",
@@ -5660,7 +6069,9 @@
     "cover_sha256": "d6a9a2b362539e9ac1a8f56c22447b582db8c68f3bc4fe8073605b7b001b7107",
     "price_yen": 1320,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871100694",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b90904",
@@ -5677,7 +6088,9 @@
     "cover_sha256": "c6c184ec7fe5a90a68b4507595f360189ebb83b02e419c634f7480a7d00b0b31",
     "price_yen": 1815,
     "pages": 34,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893090904",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d015382",
@@ -5694,7 +6107,9 @@
     "cover_sha256": "bc86d10ba7b5cc3bcfad5a6018013e71fb0c32d11b9f0f75e761335d2b385da4",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015382",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d007523",
@@ -5711,7 +6126,9 @@
     "cover_sha256": "8fd380ba5d3f32e60336dc3112db71ad4223d99f61114f58f970066ed3c673d4",
     "price_yen": 1540,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494007523",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96937",
@@ -5728,7 +6145,9 @@
     "cover_sha256": "ab87ccbb87be8d17f5b9e2ba579dee215ba5eb97d16c1efcf15126c18822d2e3",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096937",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b94384",
@@ -5745,7 +6164,9 @@
     "cover_sha256": "5320999bd774efc39462ad12ace5d9ae5805ee6b3bc10fdf4fce8e3ed2cb6e4e",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094384",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e121",
@@ -5762,7 +6183,9 @@
     "cover_sha256": "faea92fc7058eaa4397b6763a96bbc21e9e6932ad8573eebe37a4cc4ec0a5ef1",
     "price_yen": 1320,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101219",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e120",
@@ -5779,7 +6202,9 @@
     "cover_sha256": "960981d1b3ed5e9d5e1c506596761f9ab6f646b87cade6bde2edcefaa9a2dced",
     "price_yen": 1100,
     "pages": 52,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101202",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e068",
@@ -5796,7 +6221,9 @@
     "cover_sha256": "501caee64fb726e16eaeae7c95527ad7fa56789e3ba973b9a2e035142f06b15f",
     "price_yen": 1320,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871100687",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e160",
@@ -5813,7 +6240,9 @@
     "cover_sha256": "3cce9cfad6c19585e5cbf53d309359dbdfcfe351f5b42b0939f44336b96d9017",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101608",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b92977",
@@ -5830,7 +6259,9 @@
     "cover_sha256": "3b9b56daf2e65a415c55b2adafdccbd385664c836286a692b23f8be182a64395",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893092977",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b95589",
@@ -5847,7 +6278,9 @@
     "cover_sha256": "f97c2453c08e7be0e7138db2fd3ec6d4a3171e59f15535cbbb61abdd522e2363",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095589",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e177",
@@ -5864,7 +6297,9 @@
     "cover_sha256": "13cfacba3a4d8fdeda4115aeb4edfe934b569fe2f31728263ca56d7d93f2359c",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101776",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e484",
@@ -5881,7 +6316,9 @@
     "cover_sha256": "db6c5a6090bc98ba13784e8e58df0b3cb5aa21e209ade287b3d6a459cf14fc4c",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871104845",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e426",
@@ -5898,7 +6335,9 @@
     "cover_sha256": "f28ba6fb0e3567e165eed5702ecb01ac82a171cc80118a64ce43371588722744",
     "price_yen": 1430,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871104265",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e122",
@@ -5915,7 +6354,9 @@
     "cover_sha256": "066eb18ab6c7ec74a0a7cfc967af4344cc4d3f585e717c42c8bc34bf2365dd9d",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101226",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e145",
@@ -5932,7 +6373,9 @@
     "cover_sha256": "e94c5ae30690e5c12b35b2db4b909f95236ca52871a273bf1a9e45e6dfcef338",
     "price_yen": 1320,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101455",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d007141",
@@ -5949,7 +6392,9 @@
     "cover_sha256": "e357efb2fda8c548890b8c03bcd468931c3dcd05f65f7c761474cb2bced03433",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494007141",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e059",
@@ -5966,7 +6411,9 @@
     "cover_sha256": "66d5730d45f9b2ffbac08a4e96729258311d2cd8c8f500ded7f1ac59f4b229f4",
     "price_yen": 1320,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871100595",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e144",
@@ -5983,7 +6430,9 @@
     "cover_sha256": "643b5ce1ccc99ce0cdf7d41b876b785465bd2954494e397b86c5680c1d60061f",
     "price_yen": 1100,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101448",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d015597",
@@ -6000,7 +6449,9 @@
     "cover_sha256": "1cb192eadd972aaea52c61542c30b5a40ed98e69136e120e65dd1f7fe66f292d",
     "price_yen": 1540,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015597",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e161",
@@ -6017,7 +6468,9 @@
     "cover_sha256": "b5aaf760f8dd33dbd73b1b91714d03d4c9155c064d35d5b6431c1e9d079cd528",
     "price_yen": 1540,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101615",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e142",
@@ -6034,7 +6487,9 @@
     "cover_sha256": "9ee56d38b47e39e19820430936b10ed5630f1ada585c1ca4b2d71ffebadd95a6",
     "price_yen": 1540,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101424",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b95992",
@@ -6051,7 +6506,9 @@
     "cover_sha256": "1fa628ae73d5579ba2f51106a8c0756d30779f93f8103a00a1078cf3b6692d34",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095992",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b92663",
@@ -6068,7 +6525,9 @@
     "cover_sha256": "423811651c31b47f20c9081fdb0121c183d67c067f1ed0ebefc9ae3da59ddbfb",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893092663",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d014620",
@@ -6085,7 +6544,9 @@
     "cover_sha256": "5a4fe6d1151ce2fcb7284c309d0c01449e3e1d75682d369d6f6b2727edce1418",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494014620",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d014606",
@@ -6102,7 +6563,9 @@
     "cover_sha256": "311bfd5b687d747110892f39a036f1c915aaee58e805d2b4e2fb5c0a65def348",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494014606",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e135",
@@ -6119,7 +6582,9 @@
     "cover_sha256": "c318c86aae3b0f3cb5ae7113d80d7eb882f1f979e0359befb37169900306dde0",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101356",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d007783",
@@ -6136,7 +6601,9 @@
     "cover_sha256": "4d8c647eb27667f4a6422406eb620f3ae4ebc0917c10e4bd7478160d59cf3e2f",
     "price_yen": 1540,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494007783",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d002467",
@@ -6153,7 +6620,9 @@
     "cover_sha256": "7c5e7976762439b75dc4a488e579dbeb241bb99b55c8c11437a43ced783d8ea6",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494002467",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b94902",
@@ -6170,7 +6639,9 @@
     "cover_sha256": "839f21f2d56de1e084013bcd31845f1be88cc68f265fc2a92ca0487ea2ccccb5",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094902",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96760",
@@ -6187,7 +6658,9 @@
     "cover_sha256": "f0f54064c7a3169fd6584979e176bf51a1cbf2afda56a98d0dbe43faa96d5501",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096760",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e051",
@@ -6204,7 +6677,9 @@
     "cover_sha256": "c34e08601b16cba27b2871e6652ebd751f4a20776983a566dc6d2ce9117f0f36",
     "price_yen": 1650,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871100519",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96289",
@@ -6221,7 +6696,9 @@
     "cover_sha256": "d4cedf555f00c3183d7a1e5f2051e8d49be163a7b5a070cb60bbd4f869328600",
     "price_yen": 2750,
     "pages": 117,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096289",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96067",
@@ -6238,7 +6715,9 @@
     "cover_sha256": "1f9d5e9b0ef8a110d13b10fbee63bd468e70deb85242d4199a9f849ba2d7e46b",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096067",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b97163",
@@ -6255,7 +6734,9 @@
     "cover_sha256": "303477f41e197922a9c2acad46d8f7bb7e8acd764350677d3db27fbde14d8fb4",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097163",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b95817",
@@ -6272,7 +6753,9 @@
     "cover_sha256": "d411534716a483b5a41a53a7e62710ea72c0ca034ebea0080c0e2e4965d47143",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095817",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96586",
@@ -6289,7 +6772,9 @@
     "cover_sha256": "da7a287135b6d154bb1114124c00e42c25aadbe156903a2d625c1b0e6cc37101",
     "price_yen": 2640,
     "pages": 103,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096586",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d012435",
@@ -6306,7 +6791,9 @@
     "cover_sha256": "f5e58874fbd051294f8f3554f55fc3446f33340c2034b6e394449470804fddaa",
     "price_yen": 1650,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494012435",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d010004",
@@ -6323,7 +6810,9 @@
     "cover_sha256": "0e9a74baecec10efceffae4e8316f6fe1c9815c19897ddab76a1cc387004d030",
     "price_yen": 1650,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494010004",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b94407",
@@ -6340,7 +6829,9 @@
     "cover_sha256": "b2ea7521c7df624a245d43bb8d049863ecc617e878ef9d521f46991de98ae4cc",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094407",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d014255",
@@ -6357,7 +6848,9 @@
     "cover_sha256": "bdfa2ae11bdafeef874ad4aff10a505d2a724ba0a829562adfea7cd5d2cbb897",
     "price_yen": 2420,
     "pages": 35,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494014255",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d014262",
@@ -6374,7 +6867,9 @@
     "cover_sha256": "ec11cef5aff7f703ef18a0c8a30a3762bcfa49318165c09a0ddccceeea27e2cb",
     "price_yen": 2420,
     "pages": 35,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494014262",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d014286",
@@ -6391,7 +6886,9 @@
     "cover_sha256": "1ef5cbcbf522d093d998b1e8e51556ed61014ad21e15790f9c9a4cf3f0b1c6e5",
     "price_yen": 2420,
     "pages": 31,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494014286",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d002689",
@@ -6408,7 +6905,9 @@
     "cover_sha256": "5b28d2969c767392885b411bfcdb7b1c72b61f8e3c7e24d738b628e553d1b281",
     "price_yen": 1466,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494002689",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d025572",
@@ -6425,7 +6924,9 @@
     "cover_sha256": "4df663d2e228025129f605c438f22861d53537630006d6ca6ab095fb328209ba",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494025572",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96708",
@@ -6442,7 +6943,9 @@
     "cover_sha256": "a8829bad7318b42a117c4c08c603deb8676925b4df99011b4aec577160f346af",
     "price_yen": 1870,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096708",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b94896",
@@ -6459,7 +6962,9 @@
     "cover_sha256": "eb072378adb7b5c58047e05427edf87a9bae197880f19a57b78c999d1e6b16f3",
     "price_yen": 1870,
     "pages": 40,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094896",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96463",
@@ -6476,7 +6981,9 @@
     "cover_sha256": "d989f6c8185047a744ec674b19e34d0da9372504deb5bc686607f1f65e96dcba",
     "price_yen": 1320,
     "pages": 22,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096463",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e358",
@@ -6493,7 +7000,9 @@
     "cover_sha256": "acd5b9df984870bd3f715c5c41fed2aa7fcb504985e71696bf49e6676eef80bc",
     "price_yen": 1430,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871103589",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96715",
@@ -6510,7 +7019,9 @@
     "cover_sha256": "b7009b06ba804531797a087952f4d0cf38df55243029cdf86317ffe27165abe5",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096715",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d003754",
@@ -6527,7 +7038,9 @@
     "cover_sha256": "ef4e2441f7fe3508a44f1d23b0e372e2b2624220cbd42131ab4f9fe68493e662",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494003754",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d007998",
@@ -6544,7 +7057,9 @@
     "cover_sha256": "6752ed73fdc8e6c6fc3ee9f65564c0913567cbdd9ba26dd782ec835da5592bf7",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494007998",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d015559",
@@ -6561,7 +7076,9 @@
     "cover_sha256": "56e3e020b6fac891d7976170f2297870869d5707bb19ed0645e3332aece38181",
     "price_yen": 1430,
     "pages": 24,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015559",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b94919",
@@ -6578,7 +7095,9 @@
     "cover_sha256": "859f9fc0c0e7d380279e61797bd7835290f7147dea58a23ab959be1cd8311997",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893094919",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d023547",
@@ -6596,7 +7115,9 @@
     "price_yen": 1980,
     "pages": 29,
     "metadata_checked": "2026-12-24",
-    "published": "2026年3月26日"
+    "published": "2026年3月26日",
+    "isbn13": "9784494023547",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d016259",
@@ -6613,7 +7134,9 @@
     "cover_sha256": "d25b0146efd5e975e3c335eacf85374d9a221a49349010be3c5e65240fb14b77",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494016259",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d016242",
@@ -6630,7 +7153,9 @@
     "cover_sha256": "3f48d2f3d88a1a5f333110ecf1d2b4280b72df0716080928c70913be160f9f48",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494016242",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d016266",
@@ -6647,7 +7172,9 @@
     "cover_sha256": "08d3f3436db087967dff63b1cf693685f58ac58de2e2dd122bbba5622ef7f42c",
     "price_yen": 1430,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494016266",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d016280",
@@ -6664,7 +7191,9 @@
     "cover_sha256": "78151f0b02b1efc6f5a1c8797a0cd4d009af6416a60ad0ae6b72aaf21e8f8f82",
     "price_yen": 1430,
     "pages": 28,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494016280",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96890",
@@ -6681,7 +7210,9 @@
     "cover_sha256": "874fe4a91ea2fbf179a85cd34678adcb3b2e1cb74a97e9768cf01dba65b96be8",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096890",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d015542",
@@ -6698,7 +7229,9 @@
     "cover_sha256": "9917ab15c56d960bb6a1de2ba1b55e27053e43ec1dec534e5d73fb2239416593",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015542",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96579",
@@ -6715,7 +7248,9 @@
     "cover_sha256": "a5df0bb7ab7c1d69fbf5f3cb76a97db297d7e332cb43b1c437a9ec1f30b889e7",
     "price_yen": 1320,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096579",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b95879",
@@ -6732,7 +7267,9 @@
     "cover_sha256": "1aa2b925414cc126731c6cd9514716afcd7938e80e96a17107280632846e5178",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095879",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b95756",
@@ -6749,7 +7286,9 @@
     "cover_sha256": "ea0858d319a8beeb46b7a9d9f8122f76266ddef5a11b8a01e09b0fb80af8bbef",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095756",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b97422",
@@ -6766,7 +7305,9 @@
     "cover_sha256": "55ab1fdf485e9d114f06a235375cdd048cbdfa0a4b942ddbf688bb720647f931",
     "price_yen": 1760,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097422",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e351",
@@ -6783,7 +7324,9 @@
     "cover_sha256": "3ae35f5b93dd9fbb4347a5630f361fe1358963e81a1ad23c72f860fb8ab5f4df",
     "price_yen": 1650,
     "pages": 64,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871103510",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e312",
@@ -6800,7 +7343,9 @@
     "cover_sha256": "6b3b3e1e66ff76778b096d368cd0bd805a4218ec308edce1f9222646ceab634e",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871103121",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e422",
@@ -6817,7 +7362,9 @@
     "cover_sha256": "ffb14b9123a5b07f6593abf0595230a6fd6161583570d5d01318701e3c5cfae0",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871104227",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96036",
@@ -6834,7 +7381,9 @@
     "cover_sha256": "4fa3427559ed7c787c96abfac0553bc554928d2190597489127b1570e7d52226",
     "price_yen": 1078,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096036",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e133",
@@ -6851,7 +7400,9 @@
     "cover_sha256": "46bf582b06e1f8e7437740a91fa4f28ba3cfc06a80739694707e28e267e877e7",
     "price_yen": 1540,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871101332",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e451",
@@ -6868,7 +7419,9 @@
     "cover_sha256": "5125df1485150055399dd2fc4e9c2500db8892acca3ceb74d8443fedce48c42d",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871104517",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b95244",
@@ -6885,7 +7438,9 @@
     "cover_sha256": "71e4ef61344e0cad3c408f9534d8c64938e357ab992d295291d6800d9e4ebc35",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095244",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d015429",
@@ -6902,7 +7457,9 @@
     "cover_sha256": "95bb9badab43d194928c7c75aa19c1c31eccfb0b3ce4c90ae5e98ad7dda9826e",
     "price_yen": 1430,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494015429",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b95381",
@@ -6919,7 +7476,9 @@
     "cover_sha256": "ff285c851b96a844ca3faa179366793812000120de2d2cbc8dbb6d1003779c80",
     "price_yen": 1540,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893095381",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96470",
@@ -6936,7 +7495,9 @@
     "cover_sha256": "acc1ef2c7cca0cd5493dde42cbdbe852995713bc598fb4a1d084a07d75ad0c43",
     "price_yen": 1870,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096470",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d022632",
@@ -6954,7 +7515,9 @@
     "price_yen": 1870,
     "pages": 28,
     "metadata_checked": "2026-12-24",
-    "published": "2026年8月20日"
+    "published": "2026年8月20日",
+    "isbn13": "9784494022632",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b97064",
@@ -6971,7 +7534,9 @@
     "cover_sha256": "7e41d0553667cf06682fa907ad256c0a68b011a7d509d9389958c95fc25036f2",
     "price_yen": 1760,
     "pages": 36,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893097064",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d002474",
@@ -6988,7 +7553,9 @@
     "cover_sha256": "25abe6d0b19e9e05d57150a3e82a678aeb9f4e67475c7afadc1f8e6eb2798cae",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494002474",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "e066",
@@ -7005,7 +7572,9 @@
     "cover_sha256": "912f649892d9ff6e2bbc3b9c88ad5729f820caf8b10e98dea60bd116d52d4946",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784871100663",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "d002450",
@@ -7022,7 +7591,9 @@
     "cover_sha256": "879dc42fff8c3970b6f41bfc0618dae40b5150b00364d4631664421aae72d370",
     "price_yen": 1650,
     "pages": 32,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784494002450",
+    "isbn_checked": "2026-12-24"
   },
   {
     "id": "b96883",
@@ -7039,6 +7610,27 @@
     "cover_sha256": "82440c13864da50cbc265a57989631cc51207e18cb7edb768bb66f9b0d584a29",
     "price_yen": 2750,
     "pages": 119,
-    "metadata_checked": "2026-12-24"
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784893096883",
+    "isbn_checked": "2026-12-24"
+  },
+  {
+    "id": "k-dino-valley",
+    "title": "恐竜の谷 小さな恐竜親子の物語（改訂第３版）",
+    "credit": "黒川みつひろ 作 小畠郁生 協力",
+    "publisher": "こぐま社",
+    "source": "https://www.kogumasha.co.jp/product/74/",
+    "cover": "covers/k-dino-valley.jpg",
+    "cover_source": "https://www.kogumasha.co.jp/uploads/media/1398.jpg",
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "cover_checked": "2026-12-24",
+    "cover_width": 800,
+    "cover_height": 588,
+    "cover_sha256": "2d6a4b1b66808bd6affa9e11e25e04b63683bb51a07c45ce6212b8baa27e5787",
+    "price_yen": 2530,
+    "pages": 48,
+    "metadata_checked": "2026-12-24",
+    "isbn13": "9784772102087",
+    "isbn_checked": "2026-12-24"
   }
 ]
