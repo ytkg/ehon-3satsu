@@ -9,6 +9,11 @@
   const subChips = document.querySelector('#subcategory-chips');
   let age = 'すべて', cat = 'すべて', sub = 'すべて';
   const normalize = value => value.normalize('NFKC').toLowerCase().replace(/\s+/g, '');
+  buttons.forEach(button => {
+    const count = document.createElement('span');
+    count.className = 'chip-count';
+    button.append(' ', count);
+  });
   function renderSubcategories() {
     if (!subGroup || !subChips) return;
     subChips.replaceChildren();
@@ -33,16 +38,23 @@
   }
   function filter() {
     const query = normalize(input.value);
-    const matches = cards.filter(card =>
-      (age === 'すべて' || card.dataset.ages.split('|').includes(age)) &&
-      (cat === 'すべて' || card.dataset.category === cat) &&
-      normalize(card.dataset.search).includes(query));
+    const queried = cards.filter(card => normalize(card.dataset.search).includes(query));
+    const matchesAge = (card, value) => value === 'すべて' || card.dataset.ages.split('|').includes(value);
+    const matchesCat = (card, value) => value === 'すべて' || card.dataset.category === value;
+    const matchesSub = card => sub === 'すべて' || card.dataset.subcategory === sub;
+    const matches = queried.filter(card => matchesAge(card, age) && matchesCat(card, cat));
+    buttons.forEach(button => {
+      const count = button.hasAttribute('data-age')
+        ? queried.filter(card => matchesAge(card, button.dataset.age) && matchesCat(card, cat) && matchesSub(card)).length
+        : queried.filter(card => matchesAge(card, age) && matchesCat(card, button.dataset.cat)).length;
+      button.querySelector('.chip-count').textContent = count;
+    });
     const counts = new Map();
     matches.forEach(card => {
       const name = card.dataset.subcategory;
       counts.set(name, (counts.get(name) || 0) + 1);
     });
-    const visible = new Set(matches.filter(card => sub === 'すべて' || card.dataset.subcategory === sub));
+    const visible = new Set(matches.filter(matchesSub));
     cards.forEach(card => { card.hidden = !visible.has(card); });
     subChips?.querySelectorAll('button').forEach(button => {
       const name = button.dataset.sub;

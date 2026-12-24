@@ -39,3 +39,5 @@
 .chip-count{font-size:11px;font-variant-numeric:tabular-nums;color:var(--muted);margin-left:2px}
 .chips button[aria-pressed="true"] .chip-count{color:#e0eee4}
 @media(max-width:560px){.subcategory-group{padding-left:9px;margin-top:-3px}.subcategory-chips{width:100%;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-inline:contain;padding:5px 5px 8px;scrollbar-width:thin}.subcategory-chips button{flex:none;min-height:40px}}
+
+@media(max-width:560px){.chips button[data-age],.chips button[data-cat]{white-space:nowrap;padding-inline:8px}.chips button[data-age] .chip-count,.chips button[data-cat] .chip-count{font-size:10px;margin-left:0}}
