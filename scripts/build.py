@@ -28,6 +28,7 @@ def validate():
     for s in SETS:
         assert re.fullmatch(r"[a-z0-9-]+",s["id"])
         assert s["category"] in CATS and set(s["ages"]) <= set(AGES) and s["color"] in COLORS
+        assert isinstance(s.get("subcategory"), str) and s["subcategory"].strip(), s["id"]
         assert len(s["books"]) == 3 and len({x[0] for x in s["books"]}) == 3
         assert all(len(item)==3 and item[0] in BOOK and item[1] and item[2] for item in s["books"])
     assert {x[0] for s in SETS for x in s["books"]} == set(BOOK)
@@ -63,7 +64,9 @@ def mini_book(b, prefix):
     return f'<figure>{cover(b,prefix)}<figcaption><b>{e(b["title"])}</b><small>{e(b["credit"])}<br>{e(b["publisher"])}</small></figcaption></figure>'
 def card(s, prefix="./"):
     terms=" ".join([s["title"],s["theme"],s["category"],s["intro"]]+[BOOK[x[0]]["title"]+" "+BOOK[x[0]]["credit"] for x in s["books"]])
-    return f'''<article class="collection {s["color"]}" data-ages="{e("|".join(s["ages"]))}" data-category="{e(s["category"])}" data-search="{e(terms)}"><a href="{prefix}sets/{s["id"]}/" class="collection-link"><div class="card-top"><span class="theme">{e(s["theme"])}</span>{icon(s["icon"])}</div><h3>{e(s["title"])}</h3><div class="tags">{tags(s)}</div><div class="mini-books" aria-label="選んだ3冊">{''.join(mini_book(BOOK[x[0]],prefix) for x in s["books"])}</div><span class="card-action">この3冊を見る <span aria-hidden="true">→</span></span></a></article>'''
+    sub = f' data-subcategory="{e(s["subcategory"])}"' if prefix == "./" else ""
+    if sub: terms += " " + s["subcategory"]
+    return f'''<article class="collection {s["color"]}"{sub} data-ages="{e("|".join(s["ages"]))}" data-category="{e(s["category"])}" data-search="{e(terms)}"><a href="{prefix}sets/{s["id"]}/" class="collection-link"><div class="card-top"><span class="theme">{e(s["theme"])}</span>{icon(s["icon"])}</div><h3>{e(s["title"])}</h3><div class="tags">{tags(s)}</div><div class="mini-books" aria-label="選んだ3冊">{''.join(mini_book(BOOK[x[0]],prefix) for x in s["books"])}</div><span class="card-action">この3冊を見る <span aria-hidden="true">→</span></span></a></article>'''
 def book_meta(b):
     return " ・ ".join(filter(None, (
         f"{b['pages']}ページ" if b.get("pages") else b.get("page_format", ""),
@@ -77,7 +80,7 @@ def main():
     OUT.mkdir(); shutil.copytree(ROOT/"assets", OUT/"assets")
     intro='年齢や好きなこと、今日の気分から絵本を3冊。親子で読む時間や贈りものに、次の一冊を見つける選書室です。'
     hero='''<section class="hero wrap"><div class="hero-text"><span class="eyebrow"><i></i> えほんの選書室</span><h1>きょう読む絵本を、<br>いっしょに選ぼう。</h1><p>ねるまえ。おでかけのまえ。<br class="mobile">ちょっと泣きたい日。<br>その子の今日に寄り添う絵本を、3冊ずつ。</p><a class="primary" href="#find">絵本を探す <span aria-hidden="true">↓</span></a></div><div class="hero-art"><img src="./assets/hero.svg" alt="" width="520" height="310"><span class="art-label">いっしょに、ページをめくる時間。</span></div></section>'''
-    controls=f'''<section id="find" class="wrap find"><div class="section-head"><span class="eyebrow">FIND YOUR THREE</span><h2>どんな絵本を探している？</h2><p>年齢は選書の目安。気になるテーマから自由に。</p></div><div class="filters" id="filters" hidden><div class="filter-group"><span class="filter-label">年齢</span><div class="chips" role="group" aria-label="年齢で絞り込む">{''.join(f'<button type="button" data-age="{e(a)}" aria-pressed="{str(a=="すべて").lower()}">{e(a)}</button>' for a in ["すべて"]+AGES)}</div></div><div class="filter-group"><span class="filter-label">テーマ</span><div class="chips" role="group" aria-label="テーマで絞り込む">{''.join(f'<button type="button" data-cat="{e(c)}" aria-pressed="{str(c=="すべて").lower()}">{e(c)}</button>' for c in ["すべて"]+CATS)}</div></div><label class="search-label">キーワード<input id="query" type="search" placeholder="絵本名・作家・テーマ"></label></div><p class="result-count" id="result-count" aria-live="polite">{len(SETS)}テーマ</p><div class="collections">{''.join(card(s) for s in SETS)}</div><p id="empty" hidden>当てはまるテーマが見つかりませんでした。年齢やキーワードを変えてみてください。</p></section>'''
+    controls=f'''<section id="find" class="wrap find"><div class="section-head"><span class="eyebrow">FIND YOUR THREE</span><h2>どんな絵本を探している？</h2><p>年齢は選書の目安。気になるテーマから自由に。</p></div><div class="filters" id="filters" hidden><div class="filter-group"><span class="filter-label">年齢</span><div class="chips" role="group" aria-label="年齢で絞り込む">{''.join(f'<button type="button" data-age="{e(a)}" aria-pressed="{str(a=="すべて").lower()}">{e(a)}</button>' for a in ["すべて"]+AGES)}</div></div><div class="filter-group"><span class="filter-label">テーマ</span><div class="chips" role="group" aria-label="テーマで絞り込む">{''.join(f'<button type="button" data-cat="{e(c)}" aria-pressed="{str(c=="すべて").lower()}">{e(c)}</button>' for c in ["すべて"]+CATS)}</div></div><div id="subcategory-group" class="filter-group subcategory-group" hidden><span class="filter-label">もう少し絞る</span><div class="chips subcategory-chips" id="subcategory-chips" role="group" aria-label="小分類で絞り込む"></div></div><label class="search-label">キーワード<input id="query" type="search" placeholder="絵本名・作家・テーマ"></label></div><p class="result-count" id="result-count" aria-live="polite">{len(SETS)}テーマ</p><div class="collections">{''.join(card(s) for s in SETS)}</div><p id="empty" hidden>当てはまるテーマが見つかりませんでした。年齢やテーマ、キーワードを変えてみてください。</p></section>'''
     write("", page("",intro,"",hero+controls+'<section class="wrap closing"><h2>絵本は、何度読んでもいい。</h2><p>年齢はあくまで目安。お気に入りとの出会いを大切に。</p></section>'))
     for s in SETS:
         prefix="../../"

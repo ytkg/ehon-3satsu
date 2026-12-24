@@ -8,10 +8,11 @@ dist=root/'docs'
 books=json.loads((root/'data/books.json').read_text())
 sets=json.loads((root/'data/collections.json').read_text())
 class Parser(HTMLParser):
-    def __init__(self): super().__init__(); self.links=[];self.h1=0
+    def __init__(self): super().__init__(); self.links=[];self.h1=0;self.collections=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag=='h1':self.h1+=1
+        if tag=='article' and 'collection' in a.get('class','').split():self.collections.append(a)
         for name in ('href','src'):
             if name in a:self.links.append(a[name])
 pages=list(dist.rglob('index.html'))
@@ -24,6 +25,9 @@ for p in pages:
         target=p.parent/unquote(u.path)
         if target.is_dir():target=target/'index.html'
         assert target.is_file(),(p,link)
+home=Parser();home.feed((dist/'index.html').read_text())
+assert len(home.collections)==len(sets)
+assert [(c['data-category'],c['data-subcategory']) for c in home.collections]==[(s['category'],s['subcategory']) for s in sets]
 for b in books:
     page=(dist/'books'/b['id']/'index.html').read_text()
     if b.get('pages'):
