@@ -8,10 +8,12 @@ dist=root/'docs'
 books=json.loads((root/'data/books.json').read_text())
 sets=json.loads((root/'data/collections.json').read_text())
 class Parser(HTMLParser):
-    def __init__(self): super().__init__(); self.links=[];self.h1=0;self.collections=[];self.amazon=[];self.has_affiliate_note=False;self.footer_disclosure=False
+    def __init__(self): super().__init__(); self.links=[];self.h1=0;self.collections=[];self.amazon=[];self.has_affiliate_note=False;self.footer_disclosure=False;self.canonical=[];self.ld=[];self.in_ld=False
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag=='h1':self.h1+=1
+        if tag=='link' and a.get('rel')=='canonical':self.canonical.append(a['href'])
+        if tag=='script' and a.get('type')=='application/ld+json':self.in_ld=True
         if tag=='a' and urlsplit(a.get('href','')).hostname=='www.amazon.co.jp':
             assert tag=='a' and a.get('target')=='_blank' and 'sponsored' in a.get('rel','').split()
             assert parse_qs(urlsplit(a['href']).query)=={'tag':['ytkg04-22']}, a
@@ -22,6 +24,10 @@ class Parser(HTMLParser):
         if tag=='article' and 'collection' in a.get('class','').split():self.collections.append(a)
         for name in ('href','src'):
             if name in a:self.links.append(a[name])
+    def handle_endtag(self,tag):
+        if tag=='script':self.in_ld=False
+    def handle_data(self,data):
+        if self.in_ld:self.ld.append(data)
 def expected_amazon(b):
     if b['publisher']=='ポプラ社' or not b.get('isbn13'):return None
     isbn=b['isbn13']
@@ -43,12 +49,38 @@ for p in pages:
         assert parser.has_affiliate_note and '紹介料が入ることがあります。' in text,p
     rel=p.relative_to(dist).parts
     expected=[]
+    path='/'.join(rel[:-1])
+    canonical='https://ehon.3satsu.com/'+(path+'/' if path else '')
+    assert parser.canonical==[canonical],p
+    assert len(parser.ld)==1,p
+    ld=json.loads(parser.ld[0])
+    assert ld['@context']=='https://schema.org',p
+    graph={node['@type']:node for node in ld['@graph']}
+    if path:
+        bc=graph['BreadcrumbList']['itemListElement']
+        assert bc[0]['item']=='https://ehon.3satsu.com/' and bc[-1]['item']==canonical,p
+        assert [x['position'] for x in bc]==list(range(1,len(bc)+1)),p
+    else:
+        assert graph['WebSite']['url']==canonical,p
     if len(rel)==3 and rel[0]=='books':
         b=book_by_id[rel[1]]; expected=[expected_amazon(b)]
         assert b['source'] in text.replace('&amp;','&'),p
+        book=graph['Book']
+        assert book['url']==canonical and book['@id']==canonical+'#book',p
+        for k,v in [('name',b['title']),('creditText',b['credit']),('isbn',b['isbn13']),('sameAs',b['source'])]:
+            assert book[k]==v,p
+        assert book['publisher']['name']==b['publisher'] and book.get('numberOfPages')==b.get('pages'),p
+        assert 'ISBN：'+b['isbn13'] in text and f'datetime="{b["metadata_checked"]}"' in text,p
+        if b.get('pages_source'):assert b['pages_source'] in text.replace('&amp;','&'),p
     elif len(rel)==3 and rel[0]=='sets':
         t=next(t for t in sets if t['id']==rel[1]);expected=[expected_amazon(book_by_id[x[0]]) for x in t['books']]
         for x in t['books']:assert book_by_id[x[0]]['source'] in text.replace('&amp;','&'),p
+        item_list=graph['ItemList']
+        assert item_list['name']==t['title'] and item_list['description']==t['intro'] and item_list['numberOfItems']==3,p
+        for i,(item,(bid,_,why)) in enumerate(zip(item_list['itemListElement'],t['books']),1):
+            assert item['position']==i and item['description']==why and item['item']['name']==book_by_id[bid]['title'],p
+            assert item['item']['url']=='https://ehon.3satsu.com/books/'+bid+'/',p
+        assert len(item_list['itemListElement'])==3,p
     assert parser.amazon==[u for u in expected if u],(p,parser.amazon,expected)
     count+=len(parser.amazon)
     for link in parser.links:
@@ -70,5 +102,6 @@ for b in books:
 for s in sets:
     page=(dist/'sets'/s['id']/'index.html').read_text()
     assert page.count('class="pick"')==3 and page.count('class="credit book-meta"')==3,s['id']
-assert len(ET.parse(dist/'sitemap.xml').getroot())==len(pages)
-print(f"Verified {len(pages)} pages, internal links, sitemap, exactly three books per collection, {count} affiliate links and disclosures.")
+assert {x[0].text for x in ET.parse(dist/'sitemap.xml').getroot()}=={'https://ehon.3satsu.com/'+('/'.join(p.relative_to(dist).parts[:-1])+'/' if p.parent!=dist else '') for p in pages}
+assert (dist/'robots.txt').read_text()=='User-agent: *\nAllow: /\nSitemap: https://ehon.3satsu.com/sitemap.xml\n'
+print(f"Verified {len(pages)} pages, canonical URLs, JSON-LD, crawl permissions, internal links, sitemap, exactly three books per collection, {count} affiliate links and disclosures.")
