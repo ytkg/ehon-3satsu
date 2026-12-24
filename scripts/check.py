@@ -1,7 +1,7 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote, parse_qs
-import json, xml.etree.ElementTree as ET
+import json, struct, xml.etree.ElementTree as ET
 
 root=Path(__file__).resolve().parents[1]
 dist=root/'docs'
@@ -39,6 +39,9 @@ def expected_amazon(b):
 book_by_id={b['id']:b for b in books}
 assert all(b['publisher']!='ポプラ社' for b in books)
 assert len({tuple(sorted(x[0] for x in t['books'])) for t in sets})==len(sets)
+favicon=(dist/'assets/favicon.png').read_bytes()
+assert favicon== (root/'assets/favicon.png').read_bytes()
+assert favicon[:8]==b'\x89PNG\r\n\x1a\n' and favicon[12:16]==b'IHDR' and struct.unpack('>II',favicon[16:24])==(64,64)
 pages=list(dist.rglob('index.html'))
 count=0
 assert len(pages)==len(sets)+len(books)+3
@@ -54,6 +57,8 @@ for p in pages:
     if parser.amazon:
         assert parser.has_affiliate_note and '紹介料が入ることがあります。' in text,p
     rel=p.relative_to(dist).parts
+    prefix='../'*(len(rel)-1) or './'
+    assert text.count(f'<link rel="icon" type="image/png" sizes="64x64" href="{prefix}assets/favicon.png">')==1,p
     expected=[]
     path='/'.join(rel[:-1])
     canonical='https://ehon.3satsu.com/'+(path+'/' if path else '')
