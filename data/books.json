@@ -11,7 +11,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1024,
     "cover_height": 1024,
-    "cover_sha256": "5bd191fe8feefb442a39a22d6f26ed0d7ee7b900e0f90a0a50e3768a25353996"
+    "cover_sha256": "5bd191fe8feefb442a39a22d6f26ed0d7ee7b900e0f90a0a50e3768a25353996",
+    "price_yen": 935,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "kuttsuita",
@@ -25,7 +28,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1000,
     "cover_height": 917,
-    "cover_sha256": "b03ecbcb0b8467a2365bee025d05a5b7fec409bc34cbda160f9fb14773ab0172"
+    "cover_sha256": "b03ecbcb0b8467a2365bee025d05a5b7fec409bc34cbda160f9fb14773ab0172",
+    "price_yen": 880,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "daruma",
@@ -39,7 +45,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1024,
     "cover_height": 1024,
-    "cover_sha256": "2be55622aabadabd7f0137b361d9507cfee63b269562e1c721958210b3c5e313"
+    "cover_sha256": "2be55622aabadabd7f0137b361d9507cfee63b269562e1c721958210b3c5e313",
+    "price_yen": 935,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "nugenai",
@@ -53,7 +62,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1024,
     "cover_height": 820,
-    "cover_sha256": "bbfc170bba17023dbde5bb1dd696c8ed5836687eafbf4243f82ee977c8481678"
+    "cover_sha256": "bbfc170bba17023dbde5bb1dd696c8ed5836687eafbf4243f82ee977c8481678",
+    "price_yen": 1078,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "pants",
@@ -67,7 +79,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 640,
     "cover_height": 1024,
-    "cover_sha256": "1ba1349a86c529eb62f3d7bb742597ae2b5bc850b57c0b4f4cfa0381c93499c1"
+    "cover_sha256": "1ba1349a86c529eb62f3d7bb742597ae2b5bc850b57c0b4f4cfa0381c93499c1",
+    "price_yen": 1760,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "heart",
@@ -81,7 +96,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 936,
     "cover_height": 1024,
-    "cover_sha256": "6e39b60207161e4dd7c6896be8b69ff072ea63075b78b52c25dce7a5c07102a8"
+    "cover_sha256": "6e39b60207161e4dd7c6896be8b69ff072ea63075b78b52c25dce7a5c07102a8",
+    "price_yen": 880,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "hotcake",
@@ -95,7 +113,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 800,
     "cover_height": 739,
-    "cover_sha256": "767f922e9df9e9466d90ca668d1673d56621a67117c9290b63eb90d9f19c2cc5"
+    "cover_sha256": "767f922e9df9e9466d90ca668d1673d56621a67117c9290b63eb90d9f19c2cc5",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "ringo",
@@ -109,7 +130,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 817,
     "cover_height": 1024,
-    "cover_sha256": "0c7d51a6bada8f8897bc0f82efb2b4da86edd30fe63987a4b058d1d79fefcf46"
+    "cover_sha256": "0c7d51a6bada8f8897bc0f82efb2b4da86edd30fe63987a4b058d1d79fefcf46",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "inai",
@@ -123,7 +147,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1500,
     "cover_height": 1679,
-    "cover_sha256": "9974f59844326339f900e178e89df56b45e1776e47ccae40603c89af99019051"
+    "cover_sha256": "9974f59844326339f900e178e89df56b45e1776e47ccae40603c89af99019051",
+    "price_yen": 880,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "nenne",
@@ -137,7 +164,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1500,
     "cover_height": 1696,
-    "cover_sha256": "9c972111a66c4d4465a980b16d3d783e4310b26a125c169abd88238943982825"
+    "cover_sha256": "9c972111a66c4d4465a980b16d3d783e4310b26a125c169abd88238943982825",
+    "price_yen": 880,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon",
@@ -151,7 +181,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1500,
     "cover_height": 1711,
-    "cover_sha256": "29339a18bc3c93800848ba1110439d1732dec1dbd3dd37d43818d1c525075441"
+    "cover_sha256": "29339a18bc3c93800848ba1110439d1732dec1dbd3dd37d43818d1c525075441",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "saru",
@@ -165,7 +198,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 500,
     "cover_height": 500,
-    "cover_sha256": "26739be592377c94edf096b6043ee384868e22e69455349478d50cd4f1c1bd84"
+    "cover_sha256": "26739be592377c94edf096b6043ee384868e22e69455349478d50cd4f1c1bd84",
+    "price_yen": 880,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "wanpiece",
@@ -179,7 +215,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1000,
     "cover_height": 948,
-    "cover_sha256": "c5c3f6746707f34f5466b4cb5a4b47bbcf75b44974e822cc1d8b1a3407c245fc"
+    "cover_sha256": "c5c3f6746707f34f5466b4cb5a4b47bbcf75b44974e822cc1d8b1a3407c245fc",
+    "price_yen": 1210,
+    "pages": 44,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "nezumi",
@@ -193,7 +232,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 616,
     "cover_height": 1024,
-    "cover_sha256": "df3dd459099e3abc12f2da2a9c40baea1193af12c305928b835187df8f587611"
+    "cover_sha256": "df3dd459099e3abc12f2da2a9c40baea1193af12c305928b835187df8f587611",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "udon",
@@ -207,7 +249,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1024,
     "cover_height": 833,
-    "cover_sha256": "73b9a06a8fb557c14d20a4ca855e6eec4ee94b67519164d6f8cdf9c79983c743"
+    "cover_sha256": "73b9a06a8fb557c14d20a4ca855e6eec4ee94b67519164d6f8cdf9c79983c743",
+    "price_yen": 1078,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "chikuwa",
@@ -221,7 +266,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1024,
     "cover_height": 833,
-    "cover_sha256": "2ad462517c267c4cfdf05cf87075fe8eb99319586b28bb3b2515bf55f0af6805"
+    "cover_sha256": "2ad462517c267c4cfdf05cf87075fe8eb99319586b28bb3b2515bf55f0af6805",
+    "price_yen": 1078,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "konete",
@@ -235,7 +283,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1024,
     "cover_height": 825,
-    "cover_sha256": "136f613f6545c70bc8d17f9db90918481cc3106f6a6d32bb1695fa0f88560750"
+    "cover_sha256": "136f613f6545c70bc8d17f9db90918481cc3106f6a6d32bb1695fa0f88560750",
+    "price_yen": 1078,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "oshiire",
@@ -249,7 +300,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1500,
     "cover_height": 2076,
-    "cover_sha256": "e8c13e94885beaa7abe3e638be5d42c303af730d6d5b1a7816ed000999ea5b23"
+    "cover_sha256": "e8c13e94885beaa7abe3e638be5d42c303af730d6d5b1a7816ed000999ea5b23",
+    "price_yen": 1540,
+    "pages": 80,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "neko",
@@ -263,7 +317,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 654,
     "cover_height": 918,
-    "cover_sha256": "e932d801c1c95c82b0d2f83257394c57fecb5fd7fe3d77f01404728106fc1ad8"
+    "cover_sha256": "e932d801c1c95c82b0d2f83257394c57fecb5fd7fe3d77f01404728106fc1ad8",
+    "price_yen": 1320,
+    "pages": 40,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "tomo",
@@ -277,7 +334,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 790,
     "cover_height": 1024,
-    "cover_sha256": "8d8f849591cc00b1f7510f2070cfe6851e4f32eabac5794b89db2d6e47151715"
+    "cover_sha256": "8d8f849591cc00b1f7510f2070cfe6851e4f32eabac5794b89db2d6e47151715",
+    "price_yen": 1870,
+    "pages": 56,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "norimono",
@@ -291,7 +351,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1100,
     "cover_height": 1017,
-    "cover_sha256": "6b8ef107ed3ea60ab53b406215f9fb181a634e83ea4c0c7290465ac0cac54050"
+    "cover_sha256": "6b8ef107ed3ea60ab53b406215f9fb181a634e83ea4c0c7290465ac0cac54050",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "bus",
@@ -305,7 +368,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1024,
     "cover_height": 1024,
-    "cover_sha256": "65c098efb0c868c83492cc5184deb9f6919f98ba8551ce2d8b47b6029bc92ff0"
+    "cover_sha256": "65c098efb0c868c83492cc5184deb9f6919f98ba8551ce2d8b47b6029bc92ff0",
+    "price_yen": 935,
+    "pages": 26,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "gatagoto",
@@ -319,7 +385,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1500,
     "cover_height": 1076,
-    "cover_sha256": "ce9590c56f27491dc74dfa88184f118f92a6fe27d44c7907fead6dd6a0c219b7"
+    "cover_sha256": "ce9590c56f27491dc74dfa88184f118f92a6fe27d44c7907fead6dd6a0c219b7",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "panda",
@@ -333,7 +402,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 500,
     "cover_height": 500,
-    "cover_sha256": "ad6f92a5a7b2723fbf2592d8600473148edfb15dece9b4c0e2a4bb11926aee33"
+    "cover_sha256": "ad6f92a5a7b2723fbf2592d8600473148edfb15dece9b4c0e2a4bb11926aee33",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "daruma-no",
@@ -347,7 +419,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1024,
     "cover_height": 1024,
-    "cover_sha256": "d5a4d0a0f0aad64ca146cd50ae5dacd4e95343230e2db00c731599ddac8f5e62"
+    "cover_sha256": "d5a4d0a0f0aad64ca146cd50ae5dacd4e95343230e2db00c731599ddac8f5e62",
+    "price_yen": 935,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "daruma-to",
@@ -361,7 +436,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1024,
     "cover_height": 1024,
-    "cover_sha256": "6887038fc87a58e099788b377caa016ccb516945bc5f6b0d05016f3b3341282c"
+    "cover_sha256": "6887038fc87a58e099788b377caa016ccb516945bc5f6b0d05016f3b3341282c",
+    "price_yen": 935,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "umasou",
@@ -375,7 +453,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 820,
     "cover_height": 1000,
-    "cover_sha256": "00b8c4c99f2024c7b3f9b60c50b230e3b7055caf69ef1a27ff01ea9e1369f199"
+    "cover_sha256": "00b8c4c99f2024c7b3f9b60c50b230e3b7055caf69ef1a27ff01ea9e1369f199",
+    "price_yen": 1540,
+    "pages": 40,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "tenpura",
@@ -389,7 +470,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 255,
     "cover_height": 300,
-    "cover_sha256": "ef42327891fee82e97bbaa3e123213701b1d302eb65f0550026730df789ca374"
+    "cover_sha256": "ef42327891fee82e97bbaa3e123213701b1d302eb65f0550026730df789ca374",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "masudakun",
@@ -403,7 +487,10 @@
     "cover_checked": "2026-12-24",
     "cover_width": 1000,
     "cover_height": 999,
-    "cover_sha256": "34cb76919bff8bfac2ef723408e93743ac57cc5dddb1a0ad96597a1639df7911"
+    "cover_sha256": "34cb76919bff8bfac2ef723408e93743ac57cc5dddb1a0ad96597a1639df7911",
+    "price_yen": 1540,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "buranko",
@@ -418,7 +505,10 @@
     "cover_width": 500,
     "cover_height": 500,
     "cover_sha256": "78f61fb6fc76ea2fdaea3598aa858405f77ce400cca0ce297f184d4b5a7123c7",
-    "published": "2026年11月"
+    "published": "2026年11月",
+    "price_yen": 1760,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "makkakka",
@@ -433,7 +523,10 @@
     "cover_width": 500,
     "cover_height": 500,
     "cover_sha256": "6ec65909c44b301a03a385f41b30be886de8edc2b45e05e34d4bb25b7656dc59",
-    "published": "2026年10月"
+    "published": "2026年10月",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "fruit",
@@ -448,7 +541,10 @@
     "cover_width": 500,
     "cover_height": 500,
     "cover_sha256": "3a1507a6f8c782837de907fb05c0d212dda2194e529a2666118b64001f034ffc",
-    "published": "2026年9月"
+    "published": "2026年9月",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "mole",
@@ -463,7 +559,10 @@
     "cover_width": 1500,
     "cover_height": 2089,
     "cover_sha256": "4bd339ef50e508d6170f50d44480496a86148959972e19fa8b49eaae046dc58b",
-    "published": "2026年10月26日"
+    "published": "2026年10月26日",
+    "price_yen": 1760,
+    "pages": 40,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "baby",
@@ -478,7 +577,10 @@
     "cover_height": 998,
     "cover_sha256": "a29ab16e28759f86c49f79fe0a941fcc90fd80bdc415f98f3658894887fd46fa",
     "published": "2016/3",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1320,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "pitatto",
@@ -493,7 +595,10 @@
     "cover_height": 1024,
     "cover_sha256": "0c899b8575de112ebaf5f5fafea1f38958d2c24ad7ef23e343a3d741ec1e4494",
     "published": "2012/1",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 880,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "babykiss",
@@ -508,7 +613,10 @@
     "cover_height": 1024,
     "cover_sha256": "bafd849656b60bf004726eb185bfce6a6e896e119cac1c00ae0628dddc4a2b3f",
     "published": "2009/8",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 880,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "spoon",
@@ -523,7 +631,10 @@
     "cover_height": 1024,
     "cover_sha256": "424061315ea0633c4ec48a5681924a8c3d3485b987f1071418e41f38bd145017",
     "published": "2003/8",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 935,
+    "pages": 26,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "cup",
@@ -538,7 +649,10 @@
     "cover_height": 1024,
     "cover_sha256": "4dec9e30450869302b5a99b79aa15f40288215a4584b3cf0dd89a0f0ee21a052",
     "published": "2003/8",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 935,
+    "pages": 26,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "socks",
@@ -553,7 +667,10 @@
     "cover_height": 1024,
     "cover_sha256": "f42066ece008e0d08f714ea610f5a6fcfc3dd6786e2c2e8abb74a79ddac04437",
     "published": "2003/8",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 935,
+    "pages": 26,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "oshikura",
@@ -568,7 +685,10 @@
     "cover_height": 832,
     "cover_sha256": "32e613f8e1424ac527834f4193831e1f5e0d6464e3dd90d1972aadf1f0c67c9d",
     "published": "2009/5",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1078,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "firstmeet",
@@ -583,7 +703,10 @@
     "cover_height": 1024,
     "cover_sha256": "b4963ecf1734bcf810f64b6396b6a5c23c80f602e78b92b150d544cd05490510",
     "published": "2010/1",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "apple-roll",
@@ -598,7 +721,10 @@
     "cover_height": 1024,
     "cover_sha256": "b6d76906d2cd32f0c519f7d3a7a4a52c97f3e0f34cbbde26a26cd974eda4a897",
     "published": "2009/2",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 935,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "oshaberi",
@@ -613,7 +739,10 @@
     "cover_height": 988,
     "cover_sha256": "56056cfa4cf75e097b5a7399e88f9578d0dfd28e4a60e728b557c1ac7714e04c",
     "published": "2010/9",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1320,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "round",
@@ -628,7 +757,10 @@
     "cover_height": 1024,
     "cover_sha256": "5f3f56b0b824f87cbb5b6f1d3ad9b35f8577b24fa0efbc0f6f8c3c607dd213fc",
     "published": "2005/8",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1320,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "animal-match",
@@ -643,7 +775,10 @@
     "cover_height": 941,
     "cover_sha256": "9a7f000426e2e6f9a11fbbe0fcaab61ac305f976eb642f726a613d8d24ff6686",
     "published": "2014/7",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "linedup",
@@ -658,7 +793,10 @@
     "cover_height": 1024,
     "cover_sha256": "5afbce2db9c0053009b06432b29743bc4570efed35d3ef43d0afcdcb20659df0",
     "published": "2013/6",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "pileup",
@@ -673,7 +811,10 @@
     "cover_height": 1024,
     "cover_sha256": "214078a7b04f55f4f5a9a85da08f4aeaacdbc2567334eea00a27afaf550d94f9",
     "published": "2022/4",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "rabbit-jump",
@@ -688,7 +829,10 @@
     "cover_height": 1018,
     "cover_sha256": "117155d07ec35c5c989ce4a29810c3af565fcd09eb83c44160f4f40b4899cf47",
     "published": "2021/3",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 935,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "rabbit-sleep",
@@ -703,7 +847,10 @@
     "cover_height": 1018,
     "cover_sha256": "763180e1d01123c6b65aa417e63bceb3fa0f6c4d1159355eb914cd94bf74e316",
     "published": "2021/3",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 935,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "holdme",
@@ -718,7 +865,10 @@
     "cover_height": 1024,
     "cover_sha256": "5fce8d5ff566eba9320d9d69a92df8f1958db53b1d837cf151647a33b98ff525",
     "published": "2024/9",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1210,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "bath",
@@ -733,7 +883,10 @@
     "cover_height": 1024,
     "cover_sha256": "2dd6d0f7a638d7ab1a256010a00cb68cd49156e4d401a592cbf42d608a22534c",
     "published": "2024/12",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "wait",
@@ -748,7 +901,10 @@
     "cover_height": 728,
     "cover_sha256": "47087a727a24b1cb7b232733ac113c696d70e8cefb51dd3ea4c2314640c3ec94",
     "published": "2025/3",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "nap-hair",
@@ -763,7 +919,10 @@
     "cover_height": 820,
     "cover_sha256": "487befa99c382002fd6ffdcd158a5e93e278ff6e07f9041c72d1bde19263bfe9",
     "published": "2020/7",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1078,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "angry",
@@ -778,7 +937,10 @@
     "cover_height": 1024,
     "cover_sha256": "7d2471398b8b558d92032a9e80863ee5ce231a152b34184fd85b9ceeeae5fafc",
     "published": "2019/6",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "fake",
@@ -793,7 +955,10 @@
     "cover_height": 1024,
     "cover_sha256": "2b03cf803c779f7e9cfbede57badab78d8ddf3285234a7c021ae9eb0e2504c46",
     "published": "2014/9",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "after",
@@ -808,7 +973,10 @@
     "cover_height": 1024,
     "cover_sha256": "73cb8b6c1785af0e65d603a293fd77c2dac5212698bc76fb1556b5257b53185c",
     "published": "2016/4",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "sorry",
@@ -823,7 +991,10 @@
     "cover_height": 1024,
     "cover_sha256": "2d546d76ac165b80c5354065c2192a340a097bf9f1d2ae0f5e8a8444387a5bf2",
     "published": "2011/1",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1650,
+    "pages": 26,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "friends",
@@ -838,7 +1009,10 @@
     "cover_height": 1024,
     "cover_sha256": "f2fa8733903e98783f73c0f8a27283403c2b7a95e5cf39121f12c626ffc9bf81",
     "published": "2005/4",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 847,
+    "pages": 18,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "treasure",
@@ -853,7 +1027,10 @@
     "cover_height": 1024,
     "cover_sha256": "72bda3d6c020511c2f3476713268a20fc87ba5d11ba49c0bb6d138fdf2b52cc9",
     "published": "2019/4",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "candy",
@@ -868,7 +1045,10 @@
     "cover_height": 1024,
     "cover_sha256": "8c9c59d41518ca2f5f0a4ac8610e98bc4bd3c535cd8e5a7922c8a7c185de4af3",
     "published": "2018/8",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1760,
+    "pages": 48,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "whale",
@@ -883,7 +1063,10 @@
     "cover_height": 902,
     "cover_sha256": "7216fbc94619799b1cc132c380778543cd8c031ae0445704ff07cb5a3f0cb645",
     "published": "2014/1",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 26,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "life-rabbit",
@@ -898,7 +1081,10 @@
     "cover_height": 1024,
     "cover_sha256": "9631b687f011347f4e01c55ee8e6715f59ed5138f53717f5fb6281a8d56e60bb",
     "published": "2007/4",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1650,
+    "pages": 36,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "spring-sound",
@@ -913,7 +1099,10 @@
     "cover_height": 1024,
     "cover_sha256": "480817fc4757d2a2c5dd1193e46c110509da9814229ec0a694d8b583441f6d3b",
     "published": "2015/2",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "spring-dress",
@@ -928,7 +1117,10 @@
     "cover_height": 1024,
     "cover_sha256": "83c2d642a64c38ffc04bc5c63306ba74bdde22e5fbfcecb22cce17a146248f30",
     "published": "2018/2",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "summer-match",
@@ -943,7 +1135,10 @@
     "cover_height": 1024,
     "cover_sha256": "35483f5f69b3c8211f279aa288a02d6b254d929e7b8f6b10ffdb419d9b1e3f0c",
     "published": "2024/5",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "autumn-sweater",
@@ -958,7 +1153,10 @@
     "cover_height": 1024,
     "cover_sha256": "7d18c75825366a73318e34987529f8d0de5adf8eb671bd8b31ea64e3449b55ab",
     "published": "2019/9",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "winter-coat",
@@ -973,7 +1171,10 @@
     "cover_height": 1024,
     "cover_sha256": "350a16c144916b0d7331bb73a32e6db9f18deb41621c4e0732636360d678541f",
     "published": "2022/10",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "snow",
@@ -988,7 +1189,10 @@
     "cover_height": 1024,
     "cover_sha256": "9fcef1b446c1833fe4d41b12914569f1cb6a8bb4fee378ec6228d26d0fa742da",
     "published": "2013/10",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "leaf-market",
@@ -1003,7 +1207,10 @@
     "cover_height": 1024,
     "cover_sha256": "8631924d565a5722e40a772ea65ea3a21477c68a6216267028361af08841494a",
     "published": "2011/8",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "clover",
@@ -1018,7 +1225,10 @@
     "cover_height": 1024,
     "cover_sha256": "2cb105520b34061a6070309f1f1dac0b894fa020c41f4cbbe9b3bd6f061957f5",
     "published": "2024/3",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "seeds",
@@ -1033,7 +1243,10 @@
     "cover_height": 1024,
     "cover_sha256": "90a42601aa761f223618b63413670b52913d20dd83a2b091c3587d4e4f6dbb8e",
     "published": "2025/10",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "winterbuds",
@@ -1048,7 +1261,10 @@
     "cover_height": 1024,
     "cover_sha256": "a39afeb7cc8b20aa816c947cc7a8884ef4da4e279089ead08bcbc0baa848f607",
     "published": "2026/10",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1760,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "garden",
@@ -1063,7 +1279,10 @@
     "cover_height": 1024,
     "cover_sha256": "0f3851c2b1d3eb698b9daea75f7adb4f151decfaea9a368bd7f350466f018462",
     "published": "2010/1",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "treehouse",
@@ -1078,7 +1297,10 @@
     "cover_height": 1024,
     "cover_sha256": "0c420af05def3f6ab5857f3cf36df46634877e7eb10269d5e610ce99c9f361f5",
     "published": "2018/4",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "bear-winter",
@@ -1093,7 +1315,10 @@
     "cover_height": 1024,
     "cover_sha256": "f5e52104f6b9d9a4249b16906440a5c9eef6b6e3c4c27c33d912db94ebc9fb90",
     "published": "2025/9",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1760,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "sweetpotato",
@@ -1108,7 +1333,10 @@
     "cover_height": 835,
     "cover_sha256": "a64e6a15c1a100c2f588966235627980f29f6fbcc3ffc4032030cf3cca191f2a",
     "published": "2021/11",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1078,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "riceball",
@@ -1123,7 +1351,10 @@
     "cover_height": 1024,
     "cover_sha256": "4c672f5c72a204d03f7cb422b8b3f6b4797f310476dbfb9712eb0680cc4e22d0",
     "published": "2020/1",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1320,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "misosoup",
@@ -1138,7 +1369,10 @@
     "cover_height": 1024,
     "cover_sha256": "6792169168e0e05c8ce3b81d5c8d04213b36cd44a60f5ca1d5c3a6f6bca329fa",
     "published": "2020/11",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1320,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "kombu",
@@ -1153,7 +1387,10 @@
     "cover_height": 833,
     "cover_sha256": "52a075852aa069b3c7fadefec3890379eee6e49527974287f55320653f2c7a24",
     "published": "2013/3",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1078,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "ketchup",
@@ -1168,7 +1405,10 @@
     "cover_height": 821,
     "cover_sha256": "626d4def730fe7b3a8203c51bc7c896b870fc305ae602447cedd6d8e8c17be92",
     "published": "2015/11",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1078,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "mayo",
@@ -1183,7 +1423,10 @@
     "cover_height": 820,
     "cover_sha256": "693e17a9494c7798c1084d45e1f4de859883c5ff05a5097913b036f48aeb0e90",
     "published": "2026/7",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1210,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "birthday-cake",
@@ -1198,7 +1441,10 @@
     "cover_height": 1024,
     "cover_sha256": "4a64f4aff2350b7c7ecf8a342b242388aea1bb760c56be9dd1d85b6806719694",
     "published": "2017/5",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "sushi",
@@ -1213,7 +1459,10 @@
     "cover_height": 1024,
     "cover_sha256": "d02e54f3f5c3d156baec61313f6e78cba1ba73e1d55769bc3d9074fa57a703b7",
     "published": "2012/3",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "bear-school",
@@ -1228,7 +1477,10 @@
     "cover_height": 901,
     "cover_sha256": "b5013047f288b4dc361d8c933d826fb8cca6687baa8164372feb7da6fbfaaf16",
     "published": "2002/8",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 36,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "jackie-birthday",
@@ -1243,7 +1495,10 @@
     "cover_height": 901,
     "cover_sha256": "1a4ec91df7cf73ab2693e449b46d453116e361344b1b50e0452e7648247170bd",
     "published": "2005/7",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 36,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "jackie-bread",
@@ -1258,7 +1513,10 @@
     "cover_height": 907,
     "cover_sha256": "740f68c105675c56532412c94af44018dcb572d6b7429d8430baa40816abe62a",
     "published": "2003/2",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 36,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "jackie-tomato",
@@ -1273,7 +1531,10 @@
     "cover_height": 897,
     "cover_sha256": "275fb18dcf386727f132668a06dc74673dbf882f8c411425c3eafa994603ff15",
     "published": "2008/2",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 36,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "jackie-sister",
@@ -1288,7 +1549,10 @@
     "cover_height": 899,
     "cover_sha256": "b0e1254e1d4b060b99dd7be348556ce607054af60ebc1fef8a7ec9ae33adf70d",
     "published": "2007/2",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 36,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "jackie-sports",
@@ -1303,7 +1567,10 @@
     "cover_height": 897,
     "cover_sha256": "da8f79b587fea6952b2273a8b94bd1ca48ee29804e3cbe2ec84cc4465e6010aa",
     "published": "2006/8",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 36,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "jackie-wash",
@@ -1318,7 +1585,10 @@
     "cover_height": 900,
     "cover_sha256": "c62c09d5910468acbc39ad4bb1d1ff1e7d0db713d1aa32ed15deb71f72b1f6d0",
     "published": "2004/2",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 36,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "jackie-xmas",
@@ -1333,7 +1603,10 @@
     "cover_height": 901,
     "cover_sha256": "53378d44e707ef286d1f343cf4dbcf1ff187188b5560cad94d936fc28cf8240d",
     "published": "2012/11",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 36,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "penguin-train",
@@ -1348,7 +1621,10 @@
     "cover_height": 901,
     "cover_sha256": "601bf73922dfdf7057efed1959db84eff4a95dc13f88323a52bce0f3454b3963",
     "published": "2007/5",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "penguin-ship",
@@ -1363,7 +1639,10 @@
     "cover_height": 897,
     "cover_sha256": "513564076e958761fad3d1a1da03e031c98efa1fb39b1cbc86bc5fa42a3a9a40",
     "published": "2011/6",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "penguin-plane",
@@ -1378,7 +1657,10 @@
     "cover_height": 896,
     "cover_sha256": "33da1057eff391ac3da6402e5f59b7d7bb45dd870552d0cfbf0c8e8b74be427d",
     "published": "2012/10",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "penguin-bus",
@@ -1393,7 +1675,10 @@
     "cover_height": 896,
     "cover_sha256": "b43d09ffa94ec1fd6f83d4d2f0b747a89d502bc83f88f7722c2f2b41d24cf756",
     "published": "2015/1",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "ship",
@@ -1408,7 +1693,10 @@
     "cover_height": 1024,
     "cover_sha256": "af77311b01dcac6bf81d20f6ab1a11132ecab96a29540fea379209c5a4ee3599",
     "published": "2004/9",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 935,
+    "pages": 26,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "jobs",
@@ -1423,7 +1711,10 @@
     "cover_height": 1024,
     "cover_sha256": "425c1275d75f05b174a59ac0a14a7b70cfcdcd19e0499624273da74aaa1dee4b",
     "published": "2009/3",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1870,
+    "pages": 40,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "ninja",
@@ -1438,7 +1729,10 @@
     "cover_height": 1024,
     "cover_sha256": "5ef026e385cd14fa95ce985b1b9978901b901af8f0cd4bdeba460eda177feda0",
     "published": "2008/2",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "book-dance",
@@ -1453,7 +1747,10 @@
     "cover_height": 1024,
     "cover_sha256": "f47a9ebef3a6a93f168aa3186d5c74689af1866dd00d021e740d61757d054940",
     "published": "2021/4",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "doctor",
@@ -1468,7 +1765,10 @@
     "cover_height": 1024,
     "cover_sha256": "b10b3785443031099f7c843c413fb97573d78bbd0206b8cc034dd01dc7f39002",
     "published": "2026/1",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1760,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "animal-zoo",
@@ -1483,7 +1783,10 @@
     "cover_height": 1024,
     "cover_sha256": "0d8f4330127d0d5f38950968739899eba4fb54cef7a710bef2a276aeb4380489",
     "published": "2025/12",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1320,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "watermelon-seed",
@@ -1498,7 +1801,10 @@
     "cover_height": 1024,
     "cover_sha256": "bc023ddc57bc581fa4f9c2f8449e9ee8ad58183a00070fb0df4764602d6268af",
     "published": "2025/6",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "ant-sister",
@@ -1513,7 +1819,10 @@
     "cover_height": 764,
     "cover_sha256": "f88f10e1b4872538d4b4b31fa159f48cda9bb8863bcb85af5809e01b8fd6f80c",
     "published": "2026/5",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "cat-museum",
@@ -1528,7 +1837,10 @@
     "cover_height": 1024,
     "cover_sha256": "2832086eee03dbc1092eea8944527580fa7c3d913a43ac7c8f946f9944524d78",
     "published": "2024/8",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 2640,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "egg",
@@ -1543,7 +1855,10 @@
     "cover_height": 1024,
     "cover_sha256": "29178ea3ac71e3e0155980b751be1567c5180ddb233ffd348e871d6dfd3520d1",
     "published": "2021/2",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 48,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "egg-new",
@@ -1558,7 +1873,10 @@
     "cover_height": 1024,
     "cover_sha256": "2228fa70c5870baa63d20855b52fdcd7209b1baccd54a8b14b8276290cd1bd2d",
     "published": "2026/6",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 48,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "drum",
@@ -1573,7 +1891,10 @@
     "cover_height": 938,
     "cover_sha256": "c6a8b70e557bdf0b7cfb7a18b395b6feca704c7150e5cb792fdacc7f4bd3b539",
     "published": "2025/1",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "my-hair",
@@ -1588,7 +1909,10 @@
     "cover_height": 1024,
     "cover_sha256": "a6b0825e82a7be0e189469a92e9b2526e3b0ad9fd02c0f08ff101aad2f823f04",
     "published": "2021/6",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "alike",
@@ -1603,7 +1927,10 @@
     "cover_height": 1013,
     "cover_sha256": "9fa188ec3db1021bfb5d0e275cdad470e8a53f2a5ec7b29d2930b04c39e8ff09",
     "published": "2021/1",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "hello",
@@ -1618,7 +1945,10 @@
     "cover_height": 962,
     "cover_sha256": "ebcd12de09c178966ccdd23e147b7cbafbf847484af19619a8ca2ee8b93a4c17",
     "published": "2010/3",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "k-begin",
@@ -1633,7 +1963,10 @@
     "cover_height": 744,
     "cover_sha256": "a742072255b15ecb0628d7d69426cc1b7d59bab84fa9ddb95a84d6c363bf170f",
     "published": "1970年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "k-ball",
@@ -1648,7 +1981,10 @@
     "cover_height": 690,
     "cover_sha256": "1fdee21fd427bbf9eb885a9f04f457265926683ada2c49bffb8b72b010dd4cce",
     "published": "1970年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "k-zoo",
@@ -1663,7 +1999,10 @@
     "cover_height": 745,
     "cover_sha256": "b751b49ec0b1725831e77c5938bfbbc93f2fc1ad0a48aef4f9bb029ea54a0b23",
     "published": "1970年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "k-driver",
@@ -1678,7 +2017,10 @@
     "cover_height": 740,
     "cover_sha256": "96fe7389bc724764f436bd9b130a5cb11aff8ed38ff82803585bfdddecfe3a19",
     "published": "1971年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "k-hurt",
@@ -1693,7 +2035,10 @@
     "cover_height": 733,
     "cover_sha256": "2fcc863124739371bb64f02f2d25975beab21d86a61d9a8f52b3d8f4f8e94856",
     "published": "1971年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "k-thanks",
@@ -1708,7 +2053,10 @@
     "cover_height": 690,
     "cover_sha256": "502b213e6f068457187f16704f05f91d604714cd87788d54dc8e2a370a4d292c",
     "published": "1972年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "k-balloon",
@@ -1723,7 +2071,10 @@
     "cover_height": 693,
     "cover_sha256": "5bddb214a658a292bf1fe7f08c14f3837bb8ee61d10623059a52693ed4f97f0f",
     "published": "1972年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "k-mud",
@@ -1738,7 +2089,10 @@
     "cover_height": 732,
     "cover_sha256": "bfaef96672236cb63c862c29be60e720afc892ad2d520b052233af0e74912ff1",
     "published": "1973年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "k-bread",
@@ -1753,7 +2107,10 @@
     "cover_height": 690,
     "cover_sha256": "feaaf7ef5cf4a73294b0b5b27a52ce803d815d7a7a8615aa5471b1910d3e2623",
     "published": "1973年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "k-sleep",
@@ -1768,7 +2125,10 @@
     "cover_height": 743,
     "cover_sha256": "caabd6e849ba91bffc32258bbeb95c9d81bf6eb4d8a4ee5e6e4e9bbe06a9274c",
     "published": "1973年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "triangle",
@@ -1783,7 +2143,10 @@
     "cover_height": 747,
     "cover_sha256": "7e4b6a74fe828a2b9594afa98dd365a39a3fb8c20f6ca565890b525315f14c79",
     "published": "1977年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "face",
@@ -1798,7 +2161,10 @@
     "cover_height": 1009,
     "cover_sha256": "f44d3503c977791be28ff77b22bda889f16328bd8d0449d60da1ee021dbf37c4",
     "published": "1988年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 880,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "sunlaugh",
@@ -1813,7 +2179,10 @@
     "cover_height": 693,
     "cover_sha256": "bba7f3c13d55a09901644f0f3745fac9dcf7663af8f7a756a42b5d9d098ef879",
     "published": "1989年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 880,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "lined",
@@ -1828,7 +2197,10 @@
     "cover_height": 918,
     "cover_sha256": "08cf0085677dd2ad9e4acb09cfc3736f413b4479890d21b742891fbe4906df5d",
     "published": "2006年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 880,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "mine",
@@ -1843,7 +2215,10 @@
     "cover_height": 920,
     "cover_sha256": "f843033a257d34a6fa1a0d822fc328138f6d987c8d5d0a39c2c310a44e55d4cb",
     "published": "2007年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 880,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "vegetable",
@@ -1858,7 +2233,10 @@
     "cover_height": 1025,
     "cover_sha256": "9a6c8d85bb553a96aa06d6eac09d6cd1809d5a0dc13a542c9a0254cd22780917",
     "published": "2004年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "butterfly",
@@ -1873,7 +2251,10 @@
     "cover_height": 357,
     "cover_sha256": "80b312a7c5b6bff4d41890d2bb43ac49e1d157107edc877de028ab1e5663de6c",
     "published": "2008年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "crying",
@@ -1888,7 +2269,10 @@
     "cover_height": 1001,
     "cover_sha256": "0ecd37da1806da563d4d59e66b198ac217d1194afdb606017a38acc74edd9efa",
     "published": "1995年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1320,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "piggyback",
@@ -1903,7 +2287,10 @@
     "cover_height": 1000,
     "cover_sha256": "9e95668fc673b28a9e6454a289ca8b5749db7647c22bb5a99e2e50a3380134f0",
     "published": "2009年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1320,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "gorilladad",
@@ -1918,7 +2305,10 @@
     "cover_height": 827,
     "cover_sha256": "1b4a48dd5b0d32b254c3b151a556900e6b2e3c7a9a71ce627b2fdc3b07e4ec73",
     "published": "2015年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "bulldozer",
@@ -1933,7 +2323,10 @@
     "cover_height": 912,
     "cover_sha256": "22b1ae6a8abd14fca7d46bbb31be45e4df9c46005e55c8f30351d106319319c1",
     "published": "2011年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1320,
+    "pages": 36,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "beetle",
@@ -1948,7 +2341,10 @@
     "cover_height": 929,
     "cover_sha256": "b864595579eae8f2ac05ce063022fb67a3f14f890d23ad6406bc1e740e93862e",
     "published": "1999年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1430,
+    "pages": 40,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "mantis",
@@ -1963,7 +2359,10 @@
     "cover_height": 930,
     "cover_sha256": "1688ea4a1c9e979e684834c45848f582e451b31e14d3d31bf566c8731cdb3597",
     "published": "2002年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1540,
+    "pages": 40,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "neko-bird",
@@ -1978,7 +2377,10 @@
     "cover_height": 931,
     "cover_sha256": "08658894ba656ad5f9e68ddd150b5afccca2db1857cc2bc5922c460cc62e81c8",
     "published": "1972年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1320,
+    "pages": 40,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "neko-pig",
@@ -1993,7 +2395,10 @@
     "cover_height": 929,
     "cover_sha256": "25c978b4cb5aed8bc2ae66213a6cfae2b9f25f6bb2ea99d7de195e700355d248",
     "published": "1976年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1320,
+    "pages": 44,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "neko-bag",
@@ -2008,7 +2413,10 @@
     "cover_height": 934,
     "cover_sha256": "f62c27d1c041557279477603c605d3384c381a2092a0bcf1b89bc2de1d559f38",
     "published": "1982年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1320,
+    "pages": 44,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "neko-stranger",
@@ -2023,7 +2431,10 @@
     "cover_height": 932,
     "cover_sha256": "a33721278ca1849144dede12399aaea3dc4969b1ec588323929b67bec5ad6437",
     "published": "1989年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1320,
+    "pages": 40,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "neko-mud",
@@ -2038,7 +2449,10 @@
     "cover_height": 932,
     "cover_sha256": "f11326cab09284fbd3837f9fcdd7e9e60268ca14814f69564cfe50cec68b7586",
     "published": "1996年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1320,
+    "pages": 40,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "same",
@@ -2053,7 +2467,10 @@
     "cover_height": 852,
     "cover_sha256": "c751c2b1a47352851c20578bae07cc2072f5b972e87ed962a21619366f15b027",
     "published": "1968年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1320,
+    "pages": 30,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "share",
@@ -2068,7 +2485,10 @@
     "cover_height": 995,
     "cover_sha256": "5ace394cb7993c58685d57ef217b9bb48a8d609b363a1a787baafbad9adbfd3e",
     "published": "2020年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1210,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "longbread",
@@ -2083,7 +2503,10 @@
     "cover_height": 910,
     "cover_sha256": "a3ccf02766cc2d536a3268dba83e70811f9346bf045d0dc74865f16c67748e0c",
     "published": "2000年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "shopping",
@@ -2098,7 +2521,10 @@
     "cover_height": 750,
     "cover_sha256": "896ac1283af69d4f72bc1a9a13ece34da9e49014dc1dbc7484f1bbf3766b79a8",
     "published": "2010年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "compare",
@@ -2113,7 +2539,10 @@
     "cover_height": 738,
     "cover_sha256": "d87eed64d97a0969b504bae56e9473b6c24205979a14cd93b206fb1c40edbc69",
     "published": "2016年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "crocodile",
@@ -2128,7 +2557,10 @@
     "cover_height": 629,
     "cover_sha256": "1a0957edc3525fb56e9a3faebc97e0dea82fcd18ca9817915fa66cb44b4a8de8",
     "published": "1977年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1320,
+    "pages": 40,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "button-land",
@@ -2143,7 +2575,10 @@
     "cover_height": 699,
     "cover_sha256": "9e172fb4f2aa29417fb4557f8ca3c8d9fe84ebdeb71794b52af0b46a4eb49ae7",
     "published": "1967年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1650,
+    "pages": 42,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "birthday-mako",
@@ -2158,7 +2593,10 @@
     "cover_height": 699,
     "cover_sha256": "1f9b114446ab4bf46f6d41f37bb83c81ab05b264475fc5234505464594ebacd8",
     "published": "1968年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1430,
+    "pages": 30,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "goldfish",
@@ -2173,7 +2611,10 @@
     "cover_height": 700,
     "cover_sha256": "04a22d6da7c228425a0cf65e07bbf5cc5c2434d4383e967d9d61436c4f11e08a",
     "published": "1970年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1540,
+    "pages": 30,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "abc",
@@ -2188,7 +2629,10 @@
     "cover_height": 926,
     "cover_sha256": "07ff418253ab58cb236c1e3f5c2b757101c52e4ed722925d3c167d4723c86dca",
     "published": "2003年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "daycare",
@@ -2203,7 +2647,10 @@
     "cover_height": 1002,
     "cover_sha256": "aca38d07b5a144127261e8ee40fc4dd53cdb5455f579d3623fdacfe288b9eb96",
     "published": "2024年",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1320,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "blackcat",
@@ -2218,7 +2665,10 @@
     "cover_height": 1575,
     "cover_sha256": "aceaa73e830261117a5fc4d537b58743111ab9b22f205745b52541e16003efb7",
     "published": "2026年",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "santa-song",
@@ -2233,7 +2683,10 @@
     "cover_height": 997,
     "cover_sha256": "7f143cbff31bf1b2d29a928e7893cd6fd28887ae537e4b44196ce04ab6ea121f",
     "published": "2026年",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1540,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "oscar",
@@ -2248,7 +2701,10 @@
     "cover_height": 997,
     "cover_sha256": "445616aef55da6671dd1e4d4e5b3373f00e90878eb50793fc541e99adb57547c",
     "published": "2026年",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1430,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "grandma-cat",
@@ -2263,7 +2719,10 @@
     "cover_height": 1007,
     "cover_sha256": "cf63b7dd6bc17e8cadf4505bce76192beddafad180673dac7e6846913b40f69b",
     "published": "2026年",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "flipfrog",
@@ -2278,7 +2737,10 @@
     "cover_height": 730,
     "cover_sha256": "b13ba5a3e4b1497653fc1a9fa754b85ac6f129811ae8724838915bf41956c93f",
     "published": "2025年",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1100,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "potato",
@@ -2293,7 +2755,10 @@
     "cover_height": 796,
     "cover_sha256": "d3d4081a28ca304395850ebd23f0d55efb2118d7da75bfb7041862bc17273317",
     "published": "2024年",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1100,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "crossing",
@@ -2308,7 +2773,10 @@
     "cover_height": 1010,
     "cover_sha256": "7f9c5f892f243c3b8055c661a22f25fcc8d51856c3b0a8c9d5b565694d2376e5",
     "published": "2025年",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1100,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "toothbrush",
@@ -2323,7 +2791,10 @@
     "cover_height": 1387,
     "cover_sha256": "9a8255b07232c748aca9a3a8d0f49a5860c7654b2786b3fd041e026ff23dd352",
     "published": "2026年4月24日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "yokai",
@@ -2338,7 +2809,11 @@
     "cover_height": 2036,
     "cover_sha256": "3e82874457d1ff39c024d87f6c2a2b75e2c8fb3e40c3fd9278885fa25fbfb4c0",
     "published": "2026年6月10日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1760,
+    "pages": 32,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784494023554",
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "christmas-present",
@@ -2353,7 +2828,10 @@
     "cover_height": 1336,
     "cover_sha256": "3218ad2663b2964e11a483a580d2d02bd7038212c458c3aa79b46f4fcf7977f3",
     "published": "2026年10月10日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1320,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "veggie-grow",
@@ -2368,7 +2846,10 @@
     "cover_height": 1691,
     "cover_sha256": "02f8b2b87cbf38a4fe47787d35e5ab373953f4e45e4d91d52356ca3f391729ae",
     "published": "2026年4月6日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1210,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "noodles",
@@ -2383,7 +2864,10 @@
     "cover_height": 1321,
     "cover_sha256": "fa8de299aaa12348799a177a22e44203b049c8dc2cb847a0891a782d6f6088d4",
     "published": "2026年10月1日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1100,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "castella",
@@ -2398,7 +2882,10 @@
     "cover_height": 1500,
     "cover_sha256": "ee25f7ec4369db83c312aa418e44bc3985a0a232cac1baa5f94eeae33414d5a0",
     "published": "2026年10月1日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "inari",
@@ -2413,7 +2900,10 @@
     "cover_height": 1398,
     "cover_sha256": "081be0095cd91956020ccf4416d0abcb44b79dd4533a0580f76de7a44b84867c",
     "published": "2026年9月10日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1650,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "newfriend",
@@ -2428,7 +2918,10 @@
     "cover_height": 1663,
     "cover_sha256": "e6a181894715ac9883b2eada855488712a36b45fdc368fa36b1072d8de5d4ee4",
     "published": "2026年8月3日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 2090,
+    "pages": 29,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "sleepover",
@@ -2443,7 +2936,11 @@
     "cover_height": 1826,
     "cover_sha256": "678f9cd1458a07f688ecac636546dbcaff2afffcaacad429b51027bb6bc9e299",
     "published": "2026年6月10日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1870,
+    "pages": 32,
+    "pages_source": "https://www.kinokuniya.co.jp/f/dsg-01-9784494023417",
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "grass-mail",
@@ -2458,7 +2955,10 @@
     "cover_height": 1399,
     "cover_sha256": "1af7b12c144e9b75fd36b982c9eeb28b66534c77a3f4e11bce27564031bc10d8",
     "published": "2026年4月20日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "cicada",
@@ -2473,7 +2973,10 @@
     "cover_height": 500,
     "cover_sha256": "d5fc648b47939587da985ac16c82a58a81d78e42e01821cd8e5c689fb5729394",
     "published": "2026年7月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "wordplay",
@@ -2488,7 +2991,10 @@
     "cover_height": 500,
     "cover_sha256": "8886031994b16016ce4cc19770bf147c959d8ce832badf84e4eabd76835728a3",
     "published": "2026年4月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "queen-ant",
@@ -2503,7 +3009,10 @@
     "cover_height": 1398,
     "cover_sha256": "54f35dd54bbfc91b3332f5e86460080b3dbcd6f4e1434d6e3e12d50d87ad4d51",
     "published": "2026年5月5日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1540,
+    "pages": 29,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "animals-oh",
@@ -2518,7 +3027,10 @@
     "cover_height": 500,
     "cover_sha256": "b429d106243a2408f1ff3273d9eb42207e4e9dbbf7a30226d8f8de286750539c",
     "published": "2025年8月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-roll",
@@ -2533,7 +3045,10 @@
     "cover_height": 1696,
     "cover_sha256": "5ada9febca108345b9a481b4b36967a278a8e2095af3d9799c12724184a6ed6c",
     "published": "2026年3月5日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "noisy-elephant",
@@ -2548,7 +3063,10 @@
     "cover_height": 500,
     "cover_sha256": "9aec88da240d8a07bf2c178755bbcb0f2dc36e76a4bdac34768198591b35ce15",
     "published": "2026年6月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "play-sounds",
@@ -2563,7 +3081,10 @@
     "cover_height": 500,
     "cover_sha256": "bf2b2717b513af75b4f6e57476cd6dda41e87e0e24b750f8cf8f88a63c9fd3cd",
     "published": "2025年6月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "sumo",
@@ -2578,7 +3099,10 @@
     "cover_height": 500,
     "cover_sha256": "81774fa79eb8e277a09f9c632c6904401b12ed222cccb0fbe4df86d257f0aa7a",
     "published": "2025年9月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "todoland",
@@ -2593,7 +3117,10 @@
     "cover_height": 500,
     "cover_sha256": "884284520d3a1da597f6aeef12b1de8211eb926e35cd512f8f5ac3bb57cad610",
     "published": "2025年7月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "carrots",
@@ -2608,7 +3135,10 @@
     "cover_height": 500,
     "cover_sha256": "a359ecb40fd454f1a2f262da2626ddb9720bf7bd4a79706fbd78c3353549aeb8",
     "published": "2025年4月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "palindrome",
@@ -2623,7 +3153,10 @@
     "cover_height": 500,
     "cover_sha256": "0d9ad121af18c44719491c8607fb2f1d806dca346bfcb58f4089074da7e65b38",
     "published": "2022年12月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "crayons-new",
@@ -2638,7 +3171,10 @@
     "cover_height": 1077,
     "cover_sha256": "2db1d04360333a317194e0bdcf743aabedda5902206ca6c246341fd758d0840b",
     "published": "2026年2月28日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "sports-yokai",
@@ -2653,7 +3189,10 @@
     "cover_height": 500,
     "cover_sha256": "c0e26f377c171ffa3afff1d721c1b331f7b715669198f8aceee17d1419ae4b06",
     "published": "2022年2月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "hamburger",
@@ -2668,7 +3207,10 @@
     "cover_height": 500,
     "cover_sha256": "12932d29b205013475151202993955549aa90f8766802a58a6cb2be9f8dc998f",
     "published": "2024年12月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "trampoline",
@@ -2683,7 +3225,10 @@
     "cover_height": 500,
     "cover_sha256": "0f18258f7654193899d71b1a7c673d21dfc410cbe05d13d80b52fa076fee7f90",
     "published": "2024年11月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "riddles",
@@ -2698,7 +3243,10 @@
     "cover_height": 500,
     "cover_sha256": "93643c01f6488ccef4c4094fc0eadd377ce837c8abc38a36d07a545f8757ac71",
     "published": "2021年12月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1650,
+    "pages": 64,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "remove-ko",
@@ -2713,7 +3261,10 @@
     "cover_height": 500,
     "cover_sha256": "e6a5bd7fb7d64813c1bb5ed0161cc8f9bf61a87001b1c1e3eccb4c3f3925d7b5",
     "published": "2021年8月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "yokai-town",
@@ -2728,7 +3279,10 @@
     "cover_height": 500,
     "cover_sha256": "6cb9cdc29e1e1cda19ad41ed4f4ca621fd00fee8924a53eefdd92ecdc668675c",
     "published": "2025年7月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1650,
+    "pages": 28,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "gorilla",
@@ -2743,7 +3297,10 @@
     "cover_height": 500,
     "cover_sha256": "d4573780cccf732fa0736068cfe7bee367f43ee8e54bd7c16c33a6971d9014ea",
     "published": "2022年10月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1540,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "amelia",
@@ -2758,7 +3315,10 @@
     "cover_height": 1024,
     "cover_sha256": "cba7827d0b7611d0deb41cfc5be1be8572cdd8ed094241f0fdb9169fc2858962",
     "published": "2025/5",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 2970,
+    "pages": 120,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "lindbergh",
@@ -2773,7 +3333,10 @@
     "cover_height": 1024,
     "cover_sha256": "98d8630ae8e5338f174ac7d41f8f960fdd9b04ee6699eea7029bbd2adda93efc",
     "published": "2015/4",
-    "cover_rights": "https://www.bronze.co.jp/copyright/"
+    "cover_rights": "https://www.bronze.co.jp/copyright/",
+    "price_yen": 2420,
+    "pages": 96,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "dino-scroll",
@@ -2788,7 +3351,10 @@
     "cover_height": 925,
     "cover_sha256": "f084ea12c08473da1e64c8745ccbe890061de43cb2173cd1eeaae8e619cb2179",
     "published": "2008年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 2970,
+    "page_format": "アコーディオン式・全長2.8m",
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "crayon-vehicles",
@@ -2803,7 +3369,10 @@
     "cover_height": 1123,
     "cover_sha256": "1d3e35b55b4258e045f5fa9c1904e7fc7aa27f60518697c459742490948816d2",
     "published": "2004年8月23日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "crayon-classic",
@@ -2818,7 +3387,10 @@
     "cover_height": 1077,
     "cover_sha256": "1b34e6681e53d1f9f2d23b64d5a7d96c08edfcb4b84b28bc507ad54c3c2dd161",
     "published": "2001年10月15日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "dog-walk",
@@ -2833,7 +3405,10 @@
     "cover_height": 500,
     "cover_sha256": "9d746756f897f85065a61f2a5bde320ded237541329d214d000fe54f9ed37380",
     "published": "2025年12月",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/"
+    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
+    "price_yen": 1650,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "k-water",
@@ -2848,7 +3423,10 @@
     "cover_height": 693,
     "cover_sha256": "72db8043357c67bdaf2680dd327c356cf8c1b7ec71296f9be664f135a636d963",
     "published": "1971年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "pop-pyon",
@@ -2863,7 +3441,10 @@
     "cover_height": 984,
     "cover_sha256": "06f92d3d0a9dfc5eefb41b0f1372ac652b586ec515f285bfdc0080a39cb086ca",
     "published": "2000年6月",
-    "cover_rights": "https://www.poplar.co.jp/copyright/"
+    "cover_rights": "https://www.poplar.co.jp/copyright/",
+    "price_yen": 858,
+    "pages": 36,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "pop-animal-hide",
@@ -2878,7 +3459,10 @@
     "cover_height": 1000,
     "cover_sha256": "eb2205f0d732d97774e1c8420bef4912c267417f6aa6edebdc6419607e58bc15",
     "published": "2006年",
-    "cover_rights": "https://www.poplar.co.jp/copyright/"
+    "cover_rights": "https://www.poplar.co.jp/copyright/",
+    "price_yen": 1210,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "pop-vest",
@@ -2893,7 +3477,10 @@
     "cover_height": 1000,
     "cover_sha256": "4b4a50069254fa5a351b957c827a8566ccceac4a5ce38c73086f758a6a25bf6a",
     "published": "1974年8月",
-    "cover_rights": "https://www.poplar.co.jp/copyright/"
+    "cover_rights": "https://www.poplar.co.jp/copyright/",
+    "price_yen": 1430,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "baby-song",
@@ -2908,7 +3495,10 @@
     "cover_height": 1680,
     "cover_sha256": "08ceb5b89fcfa303d2a4a4646fcd82d0f73676c72b2db59ee680d8396049e181",
     "published": "1971年8月20日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 880,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "bath-splash",
@@ -2923,7 +3513,10 @@
     "cover_height": 1684,
     "cover_sha256": "c05417dc17b0c5459bb53d9cf23062ca83d01866105cb933314bf0ea15c3c86b",
     "published": "1970年5月5日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 880,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "birthday-bear",
@@ -2938,7 +3531,10 @@
     "cover_height": 739,
     "cover_sha256": "6950172c0a82b37d3cfb404c407112ddd0fa479705737b44a7fab3e844b47c91",
     "published": "1977年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "board-animal",
@@ -2953,7 +3549,10 @@
     "cover_height": 456,
     "cover_sha256": "6e37253349125a87ed7c4355002f3b51ea2a9abb23cf7b6bb2bbf9999ea382a1",
     "published": "1994年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 605,
+    "pages": 12,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "board-car",
@@ -2968,7 +3567,10 @@
     "cover_height": 465,
     "cover_sha256": "54914538e26775c53d8201419e11539a38434ff4687b8abc78f8e4b688d384bb",
     "published": "1994年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 605,
+    "pages": 12,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "board-day",
@@ -2983,7 +3585,10 @@
     "cover_height": 461,
     "cover_sha256": "f16aad8864480df19fe27716be5cd680b1504cffc8a15eb8f1436cd4b3ff8c92",
     "published": "1994年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 605,
+    "pages": 12,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "curl-lines",
@@ -2998,7 +3603,10 @@
     "cover_height": 1685,
     "cover_sha256": "d77515133c2a674fdd6286379b5cf4fe8c5c459eb4e1797e3f141b1016f2321e",
     "published": "2026年1月7日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1320,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "dream-smile",
@@ -3013,7 +3621,10 @@
     "cover_height": 1016,
     "cover_sha256": "c2638e5e30a4af97204cb9a08f965982771de9a6837152d200ffb945978a05a9",
     "published": "1998年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "egg-pocket",
@@ -3028,7 +3639,10 @@
     "cover_height": 1355,
     "cover_sha256": "cd562300d9d166136781f8022a052412e80fb16ea73e77e46f0e877eab237d6f",
     "published": "2026年9月20日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 1210,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "elephant",
@@ -3043,7 +3657,10 @@
     "cover_height": 631,
     "cover_sha256": "8ee5c16d28b6ec2bb13afbfde0058b20fd8da365ce6fa5910619428dea5b1f3c",
     "published": "2016年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "good-face",
@@ -3058,7 +3675,10 @@
     "cover_height": 1706,
     "cover_sha256": "fa5778e518133bc44bb2a3d0a09fdb467a7127d87aab3e50e0fa704362ccd19e",
     "published": "1967年4月15日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 880,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "home-friends",
@@ -3073,7 +3693,10 @@
     "cover_height": 1004,
     "cover_sha256": "59b27e0d7a3c6021460437490ded2e3c4ad03da63ff4b51e20287fccf00d4868",
     "published": "2006年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "little-spoon",
@@ -3088,7 +3711,10 @@
     "cover_height": 1681,
     "cover_sha256": "5d4964113c11beb3dd7cd9da4d4810185c5bd2e5d62532d53f7ebd7882188ead",
     "published": "1969年8月31日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 880,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-back",
@@ -3103,7 +3729,10 @@
     "cover_height": 842,
     "cover_sha256": "e5eeef2aa1ce0b2bd4ef662e8b619a8517c19792fcc20988ca91d4f6662bcf40",
     "published": "2019年3月1日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-bath",
@@ -3118,7 +3747,10 @@
     "cover_height": 1720,
     "cover_sha256": "31c23bdc00d70b9d0d82431e6340f78d75a106ca7f605022c2151400cffc0a1c",
     "published": "2004年4月10日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-cry",
@@ -3133,7 +3765,10 @@
     "cover_height": 1640,
     "cover_sha256": "e72bfb95150db50853ce1cfabd585db6310fee38bd274d480c7c3e4999f8d131",
     "published": "2005年4月20日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-eat",
@@ -3148,7 +3783,10 @@
     "cover_height": 1678,
     "cover_sha256": "4902a9c0c7cadb54838e367eb6781410118bec5ba47e835537a9c55963b2aa83",
     "published": "2007年4月20日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-flap",
@@ -3163,7 +3801,10 @@
     "cover_height": 1633,
     "cover_sha256": "65a87506e42976379c70105744358be370dbde202a71fffa8121f8aced38ac66",
     "published": "2012年3月15日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-hide",
@@ -3178,7 +3819,10 @@
     "cover_height": 1670,
     "cover_sha256": "44dab587c969ae242d1e85c53546eee5d86c64ce8c01261e3e884c1cfc784c98",
     "published": "2003年4月30日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-knock",
@@ -3193,7 +3837,10 @@
     "cover_height": 1701,
     "cover_sha256": "c900440db88c44a58bd9207c2873ca349c5e27bf05c67f2d0ac3b28c4f908f2e",
     "published": "2024年3月5日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-pat",
@@ -3208,7 +3855,10 @@
     "cover_height": 1698,
     "cover_sha256": "e3b7a5ad3dcd44aaf3ccdc46b75c1883db91d18dc574c207d534a5a5bffbc991",
     "published": "2016年3月1日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-puff",
@@ -3223,7 +3873,10 @@
     "cover_height": 1685,
     "cover_sha256": "49362913385c061f53aec71bb6e415e9ad7d48024d44eb5048666b79aaedadbe",
     "published": "2025年3月5日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-suri",
@@ -3238,7 +3891,10 @@
     "cover_height": 1632,
     "cover_sha256": "691787cfc6d9f0bb3e77de6c57021a5e49e54d8ab9ec878ebccdbb5dc9fbc61f",
     "published": "2002年5月10日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-sway",
@@ -3253,7 +3909,10 @@
     "cover_height": 1697,
     "cover_sha256": "864abf8dc08ae18652c5c0a610de67c73e5e1a997b728f076daf158917ea89ba",
     "published": "2008年4月20日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-tickle",
@@ -3268,7 +3927,10 @@
     "cover_height": 1647,
     "cover_sha256": "459d2fbdd9c9e19f4e1da8ea138ef114569475fd60679fc165580a2284f6dd1a",
     "published": "2010年3月20日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "momon-train",
@@ -3283,7 +3945,10 @@
     "cover_height": 1693,
     "cover_sha256": "c77880c3ae72d1393d1817c8b01c440bf2cbd21f8a68b391be3b607c455e38eb",
     "published": "2006年4月25日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 990,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "murmurs",
@@ -3298,7 +3963,10 @@
     "cover_height": 1002,
     "cover_sha256": "205974e368538f4103a044c35b20e0c831fd18c2fc0497a3b3c1090f646fa42f",
     "published": "2009年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1100,
+    "pages": 24,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "opens",
@@ -3313,7 +3981,10 @@
     "cover_height": 736,
     "cover_sha256": "d454e3c9a1a7ee2f27cdb5ef00a83db759f65b977bb03a365e3c6efd23b3d1f6",
     "published": "1977年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 990,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "please-hug",
@@ -3328,7 +3999,10 @@
     "cover_height": 999,
     "cover_sha256": "939258ac9e34bb29def573bd8962582bb2dad26f6d94793fbc6b10a548c39b01",
     "published": "1995年発行",
-    "cover_rights": "https://www.kogumasha.co.jp/copyright"
+    "cover_rights": "https://www.kogumasha.co.jp/copyright",
+    "price_yen": 1320,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "pop-baby-hi",
@@ -3342,7 +4016,10 @@
     "cover_width": 986,
     "cover_height": 1000,
     "cover_sha256": "29afb7edd8180c5cd9d575f8c04a2da8e359b50c39d8b1d69cb569756c6d112d",
-    "cover_rights": "https://www.poplar.co.jp/copyright/"
+    "cover_rights": "https://www.poplar.co.jp/copyright/",
+    "price_yen": 1078,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "pop-baby-smile",
@@ -3356,7 +4033,10 @@
     "cover_width": 979,
     "cover_height": 1000,
     "cover_sha256": "9a560157af81191449648e4ddbfbf757635739276cd932fd71ab73bbf312e4d9",
-    "cover_rights": "https://www.poplar.co.jp/copyright/"
+    "cover_rights": "https://www.poplar.co.jp/copyright/",
+    "price_yen": 1078,
+    "pages": 22,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "pop-car-hide",
@@ -3370,7 +4050,10 @@
     "cover_width": 300,
     "cover_height": 300,
     "cover_sha256": "b7f8ececa5a7a086312af2d0a09aaea21746a87d277f3e04f280e42488d986da",
-    "cover_rights": "https://www.poplar.co.jp/copyright/"
+    "cover_rights": "https://www.poplar.co.jp/copyright/",
+    "price_yen": 1210,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "pop-dog-hide",
@@ -3384,7 +4067,10 @@
     "cover_width": 1000,
     "cover_height": 1000,
     "cover_sha256": "a2adc7d10d1db2ce39d287dec9553c56728471ec37708f7aa4504ca5e0fc8967",
-    "cover_rights": "https://www.poplar.co.jp/copyright/"
+    "cover_rights": "https://www.poplar.co.jp/copyright/",
+    "price_yen": 1210,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "pop-fruit-hide",
@@ -3398,7 +4084,10 @@
     "cover_width": 997,
     "cover_height": 1000,
     "cover_sha256": "f30d1885225fe496faec7bdb597c84d5ee067a7df685caf743052daae1db880f",
-    "cover_rights": "https://www.poplar.co.jp/copyright/"
+    "cover_rights": "https://www.poplar.co.jp/copyright/",
+    "price_yen": 1210,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "pop-shape-hide",
@@ -3412,7 +4101,10 @@
     "cover_width": 1000,
     "cover_height": 996,
     "cover_sha256": "183d92421c3db6b2d818cb1ad270d74119137ebe931c41c33338741ed18d0f1d",
-    "cover_rights": "https://www.poplar.co.jp/copyright/"
+    "cover_rights": "https://www.poplar.co.jp/copyright/",
+    "price_yen": 1210,
+    "pages": 32,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "ride-on",
@@ -3427,7 +4119,10 @@
     "cover_height": 1698,
     "cover_sha256": "28612ca47583f404e7afed985fe0d57c052cf2296d0e44c5213364c5cd6b0f8c",
     "published": "1969年7月5日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 880,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "telephone",
@@ -3442,7 +4137,10 @@
     "cover_height": 1670,
     "cover_sha256": "b3951698f70a6a7c775bc58d41452e409d81c3b6ac6a7d24761e464de269dfe7",
     "published": "1970年5月5日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 880,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   },
   {
     "id": "who-are-you",
@@ -3457,6 +4155,9 @@
     "cover_height": 1687,
     "cover_sha256": "8f9e13c7102d89c16ee9a64a455a73d8412651468e2a44729f01405c9a0dc456",
     "published": "1968年1月15日",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/"
+    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
+    "price_yen": 880,
+    "pages": 20,
+    "metadata_checked": "2026-12-24"
   }
 ]

@@ -28,3 +28,5 @@
 .detail-header h1,.collection h3{text-wrap:balance}
 @media(max-width:560px){.detail-header:has(>svg){position:relative}.detail-header:has(>svg)>div{width:100%}.detail-header:has(>svg)>svg{position:absolute;right:17px;top:15px;width:35px;height:32px}.detail-header:has(>svg) .eyebrow{padding-right:45px}}
 @media(max-width:560px){.hero-text>.primary{display:flex;width:fit-content;margin-inline:auto}}
+
+.detail-header p.book-meta{font-size:13px;line-height:1.65;margin-top:7px}.pick p.book-meta{margin-top:-4px}

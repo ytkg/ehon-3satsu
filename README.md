@@ -10,7 +10,7 @@ python3 scripts/check.py
 python3 -m http.server 8789 --directory docs
 ```
 
-- `data/books.json`: 実在と書誌情報を出版社で確認した絵本。出版社ページへのリンクを保持。
+- `data/books.json`: 実在と書誌情報を出版社で確認した絵本。出版社ページへのリンク、税込定価（price_yen）、ページ数（pages、特殊な判型はpage_format）、書誌情報確認日（metadata_checked）を保持。出版社に記載がないページ数はpages_sourceに確認元を記録。
 - `data/collections.json`: テーマ・年齢の目安・3冊の選書理由。必ず異なる3冊。
 - `assets/`: 独自のデザイン・SVG。書影は掲載を明示的に認めている出版社に限定し、data/cover-policy.json の根拠、各書籍の公式取得元URL・画像SHA256・確認日を必須とする。表紙画像をトリミング・加工せず、出典を近接表示。本文・中面は対象外。アフィリエイト開始前に営利サイトでの書影利用条件を再確認し、必要な掲載物・URLの通知等を行う。
 - 年齢は各テーマの選書目安であり、一律の発達評価ではない。

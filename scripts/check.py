@@ -24,7 +24,15 @@ for p in pages:
         target=p.parent/unquote(u.path)
         if target.is_dir():target=target/'index.html'
         assert target.is_file(),(p,link)
+for b in books:
+    page=(dist/'books'/b['id']/'index.html').read_text()
+    if b.get('pages'):
+        assert f"{b['pages']}ページ" in page,b['id']
+    else:
+        assert b['page_format'] in page,b['id']
+    assert f"定価 {b['price_yen']:,}円（税込）" in page,b['id']
 for s in sets:
-    assert (dist/'sets'/s['id']/'index.html').read_text().count('class="pick"')==3,s['id']
+    page=(dist/'sets'/s['id']/'index.html').read_text()
+    assert page.count('class="pick"')==3 and page.count('class="credit book-meta"')==3,s['id']
 assert len(ET.parse(dist/'sitemap.xml').getroot())==len(pages)
 print(f"Verified {len(pages)} pages, internal links, sitemap, exactly three books per collection.")
