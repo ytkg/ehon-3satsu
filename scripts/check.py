@@ -44,6 +44,12 @@ count=0
 assert len(pages)==len(sets)+len(books)+3
 for p in pages:
     parser=Parser(); text=p.read_text();parser.feed(text);assert parser.h1==1,p
+    assert '<header class="header mast">' in text and 'assets/mast-scroll.js"></script>' in text,p
+    footer=text.split('<footer class="site-footer">',1)[1].split('</footer>',1)[0]
+    assert footer.count('class="footer-top"')==1 and footer.count('class="footer-bottom"')==1,p
+    assert footer.count('href="https://3satsu.com/"')==1 and footer.count('href="https://nayami.3satsu.com/"')==1,p
+    assert footer.index('href="https://3satsu.com/"') < footer.index('href="https://nayami.3satsu.com/"'),p
+    assert 'aria-label="姉妹サイト"' in footer and 'このサイトについて</a>' in footer,p
     assert parser.footer_disclosure and 'Amazonのアソシエイトとして、「その子に、3冊。」は適格販売により収入を得ています。' in text,p
     if parser.amazon:
         assert parser.has_affiliate_note and '紹介料が入ることがあります。' in text,p
@@ -89,6 +95,9 @@ for p in pages:
         target=p.parent/unquote(u.path)
         if target.is_dir():target=target/'index.html'
         assert target.is_file(),(p,link)
+about=(dist/'about/index.html').read_text().split('<main id="main">',1)[1].split('</main>',1)[0]
+assert [about.index(f'<h2>{title}</h2>') for title in ('選書について','書誌・書影について','アフィリエイトについて','姉妹サイト')]==sorted(about.index(f'<h2>{title}</h2>') for title in ('選書について','書誌・書影について','アフィリエイトについて','姉妹サイト'))
+assert about.count('href="https://3satsu.com/"')==1 and about.count('href="https://nayami.3satsu.com/"')==1
 home=Parser();home.feed((dist/'index.html').read_text())
 assert len(home.collections)==len(sets)
 assert [(c['data-category'],c['data-subcategory']) for c in home.collections]==[(s['category'],s['subcategory']) for s in sets]
