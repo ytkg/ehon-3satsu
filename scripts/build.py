@@ -70,13 +70,30 @@ ICONS = {
 }
 def icon(key): return '<svg viewBox="0 0 86 74" aria-hidden="true" focusable="false">'+ICONS[key]+'</svg>'
 def nav(prefix): return f'<header class="header"><div class="wrap head-inner"><a class="brand" href="{prefix}"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>その子に、<b>3冊。</b><small>えほんの選書室</small></span></a><nav aria-label="サイト内"><a href="{prefix}#find">絵本を探す</a><a href="{prefix}books/">絵本の一覧</a></nav></div></header>'
-def page(title, description, path, body, depth=0):
+def book_schema(b):
+    url=SITE+"/books/"+b["id"]+"/"
+    book={"@type":"Book","@id":url+"#book","url":url,"name":b["title"],"creditText":b["credit"],
+          "publisher":{"@type":"Organization","name":b["publisher"]},"image":SITE+"/assets/"+b["cover"],
+          "sameAs":b["source"]}
+    if b.get("isbn13"): book["isbn"]=b["isbn13"]
+    if b.get("pages"): book["numberOfPages"]=b["pages"]
+    return book
+def breadcrumb(path, title):
+    entries=[(NAME,SITE+"/")]
+    if path.startswith("books/") and path!="books/": entries.append(("絵本の一覧",SITE+"/books/"))
+    entries.append((title.removesuffix("｜絵本3冊"),SITE+"/"+path))
+    return {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i,"name":name,"item":url} for i,(name,url) in enumerate(entries,1)]}
+def page(title, description, path, body, depth=0, main_entity=None):
+    # The graph describes the same visible content, not additional claims.
+    graph=[{"@type":"WebSite","@id":SITE+"/#website","url":SITE+"/","name":NAME,"inLanguage":"ja"}] if not path else [breadcrumb(path,title)]
+    if main_entity: graph.append(main_entity)
+    ld=json.dumps({"@context":"https://schema.org","@graph":graph},ensure_ascii=False).replace("<","\\u003c")
     prefix="../"*depth or "./"
     canonical=SITE+"/"+path
     full = NAME if not title else title+"｜"+NAME
     return f'''<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(full)}</title><meta name="description" content="{e(description)}"><link rel="canonical" href="{e(canonical)}">
-<meta property="og:title" content="{e(full)}"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website"><meta property="og:url" content="{e(canonical)}"><meta property="og:site_name" content="{NAME}"><meta name="theme-color" content="#fff9ec"><link rel="icon" href="{prefix}assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="{prefix}assets/style.css"><script defer src="{prefix}assets/filter.js"></script></head>
+<meta property="og:title" content="{e(full)}"><meta property="og:description" content="{e(description)}"><meta property="og:type" content="website"><meta property="og:url" content="{e(canonical)}"><meta property="og:site_name" content="{NAME}"><meta name="theme-color" content="#fff9ec"><link rel="icon" href="{prefix}assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="{prefix}assets/style.css"><script defer src="{prefix}assets/filter.js"></script><script type="application/ld+json">{ld}</script></head>
 <body><a class="skip" href="#main">本文へ</a>{nav(prefix)}<main id="main">{body}</main><footer><div class="wrap footer"><div><a class="brand" href="{prefix}">その子に、<b>3冊。</b></a><p>絵本を通して、今日の小さな時間を。</p><p class="affiliate-disclosure">{e(AMAZON_DISCLOSURE)}</p></div><div><a href="{prefix}about/">このサイトについて</a><a href="https://3satsu.com/">姉妹サイト「その問いに、3冊。」↗</a></div></div></footer></body></html>'''
 def write(path, doc):
     p=OUT/path/"index.html";p.parent.mkdir(parents=True,exist_ok=True);p.write_text(doc)
@@ -113,14 +130,22 @@ def main():
             rows+=f'''<article class="pick"><div class="pick-cover"><span class="pick-number" aria-label="{i}冊目">0{i}</span>{cover(b,prefix)}</div><div class="pick-body"><span class="pick-role">{e(role)}</span><h2>{book_link(b,prefix)}</h2><p class="credit">{e(b["credit"])} ／ {e(b["publisher"])}</p><p class="credit book-meta">{e(book_meta(b))}</p><p>{e(why)}</p>{purchase_links(b)}</div></article>'''
         related=[t for t in SETS if t!=s and (t["category"]==s["category"] or set(t["ages"])&set(s["ages"]))][:3]
         body=f'''<div class="wrap detail"><a class="back" href="../../#find">← テーマ一覧へ</a><div class="detail-header {s["color"]}"><div><span class="eyebrow">{e(s["theme"])}</span><h1>{e(s["title"])}</h1><div class="tags">{tags(s)}</div><p>{e(s["intro"])}</p></div>{icon(s["icon"])}</div><section aria-label="選んだ3冊" class="picks">{rows}</section><div class="note">年齢はこの選書の目安です。子どもの好みや読書経験に合わせて楽しんでください。</div><h2 class="related-heading">こんな3冊も</h2><div class="collections">{''.join(card(t,prefix) for t in related)}</div></div>'''
-        write("sets/"+s["id"],page(s["title"]+"｜絵本3冊",s["intro"],"sets/"+s["id"]+"/",body,2))
+        item_list={"@type":"ItemList","name":s["title"],"description":s["intro"],
+                   "itemListOrder":"https://schema.org/ItemListUnordered","numberOfItems":3,
+                   "itemListElement":[{"@type":"ListItem","position":i,"item":{"@type":"Book","name":BOOK[id]["title"],"url":SITE+"/books/"+id+"/","@id":SITE+"/books/"+id+"/#book"},"description":why}
+                                      for i,(id,role,why) in enumerate(s["books"],1)]}
+        description=f'{s["theme"]}に合わせた絵本3冊（{"、".join(s["ages"])}向けの目安）：'+"、".join(BOOK[x[0]]["title"] for x in s["books"])+"。"+s["intro"]
+        write("sets/"+s["id"],page(s["title"]+"｜絵本3冊",description,"sets/"+s["id"]+"/",body,2,item_list))
     index_rows="".join(f'<li><a href="./{b["id"]}/">{cover(b,"../")}<div><b>{e(b["title"])}</b><small>{e(b["credit"])} ／ {e(b["publisher"])}</small></div><span aria-hidden="true">→</span></a></li>' for b in BOOKS)
     write("books",page("絵本の一覧","紹介した絵本を本の名前から探す。","books/",f'<div class="wrap detail"><a class="back" href="../#find">← テーマ一覧へ</a><h1>絵本の一覧</h1><p>掲載している{len(BOOKS)}冊の絵本から、気になる一冊を探せます。</p><ul class="book-index">{index_rows}</ul></div>',1))
     for b in BOOKS:
         related=[s for s in SETS if any(x[0]==b["id"] for x in s["books"])]
-        body=f'''<div class="wrap detail"><a class="back" href="../">← 絵本の一覧</a><div class="detail-header mint"><div><span class="eyebrow">絵本</span><h1>{e(b["title"])}</h1><p>{e(b["credit"])}<br>{e(b["publisher"])}</p><p class="credit book-meta">{e(book_meta(b))}</p>{purchase_links(b,True)}</div>{cover(b,"../../","detail-cover")}</div><h2 class="related-heading">この絵本を紹介しているテーマ</h2><div class="collections">{''.join(card(s,"../../") for s in related)}</div></div>'''
-        write("books/"+b["id"],page(b["title"],f'{b["title"]}（{b["credit"]}・{b["publisher"]}）を紹介しているテーマと、一緒に読みたい絵本を紹介します。',"books/"+b["id"]+"/",body,2))
-    write("about",page("このサイトについて","絵本を3冊ずつ選ぶ小さな選書室。","about/",'<div class="wrap detail prose"><h1>このサイトについて</h1><p>「その子に、3冊。」は、毎日の小さな場面や好きなもの、気持ちを入口に、絵本を3冊ずつ選ぶ個人運営のサイトです。</p><h2>選書について</h2><p>3冊は順位ではなく、それぞれ違う楽しみ方ができるように組み合わせています。年齢表示は選書の目安であり、すべての子どもに同じ本が合うという意味ではありません。書名・著者・出版社・ページ数・税込定価は各出版社の公開情報（ページ数の記載がない場合は書誌情報）を確認しています。定価は確認時点の情報で、販売価格や最新の価格は出版社・書店でご確認ください。</p><h2>書影について</h2><p>各作品の書影は、表紙の紹介掲載を認めている出版社の公式ページから取得し、書名・著者・出版社を併記して無加工で掲載しています。書影は各出版社・著作権者に帰属します。表紙以外のイラスト・本文は転載していません。サイトの装飾イラストは独自のものです。</p><h2>アフィリエイトについて</h2><p>Amazonの紹介リンクを掲載する場合があります。リンクを経由して商品を購入されると、当サイトが紹介料を受け取ることがあります。掲載定価は出版社の公開情報に基づくもので、Amazonの実際の販売価格ではありません。</p><h2>姉妹サイト</h2><p><a href="https://3satsu.com/">その問いに、3冊。</a></p></div>',1))
+        details=f'ISBN：{e(b["isbn13"])}<br>' if b.get("isbn13") else ""
+        details+=f'書誌情報の確認日：<time datetime="{e(b["metadata_checked"])}">{e(b["metadata_checked"])}</time>'
+        if b.get("pages_source"): details+=f' ・ <a class="source-link" href="{e(b["pages_source"])}" target="_blank" rel="noopener noreferrer">ページ数の出典</a>'
+        body=f'''<div class="wrap detail"><a class="back" href="../">← 絵本の一覧</a><div class="detail-header mint"><div><span class="eyebrow">絵本</span><h1>{e(b["title"])}</h1><p>{e(b["credit"])}<br>{e(b["publisher"])}</p><p class="credit book-meta">{e(book_meta(b))}</p><p class="credit book-meta">{details}</p>{purchase_links(b,True)}</div>{cover(b,"../../","detail-cover")}</div><h2 class="related-heading">この絵本を紹介しているテーマ</h2><div class="collections">{''.join(card(s,"../../") for s in related)}</div></div>'''
+        write("books/"+b["id"],page(b["title"],f'{b["title"]}（{b["credit"]}・{b["publisher"]}）を紹介しているテーマと、一緒に読みたい絵本を紹介します。',"books/"+b["id"]+"/",body,2,book_schema(b)))
+    write("about",page("このサイトについて","絵本を3冊ずつ選ぶ小さな選書室。","about/",'<div class="wrap detail prose"><h1>このサイトについて</h1><p>「その子に、3冊。」は、毎日の小さな場面や好きなもの、気持ちを入口に、絵本を3冊ずつ選ぶ個人運営のサイトです。</p><h2>選書について</h2><p>3冊は順位ではなく、それぞれ違う楽しみ方ができるように組み合わせています。年齢表示は選書の目安であり、すべての子どもに同じ本が合うという意味ではありません。書名・著者・出版社・ISBN・ページ数・税込定価は各出版社の公開情報（ページ数の記載がない場合は書誌情報）を確認しています。個別の絵本ページではISBNと書誌情報の確認日、公式の出版社ページを確認できます。定価は確認時点の情報で、販売価格や最新の価格は出版社・書店でご確認ください。</p><h2>書影について</h2><p>各作品の書影は、表紙の紹介掲載を認めている出版社の公式ページから取得し、書名・著者・出版社を併記して無加工で掲載しています。書影は各出版社・著作権者に帰属します。表紙以外のイラスト・本文は転載していません。サイトの装飾イラストは独自のものです。</p><h2>アフィリエイトについて</h2><p>Amazonの紹介リンクを掲載する場合があります。リンクを経由して商品を購入されると、当サイトが紹介料を受け取ることがあります。掲載定価は出版社の公開情報に基づくもので、Amazonの実際の販売価格ではありません。</p><h2>姉妹サイト</h2><p><a href="https://3satsu.com/">その問いに、3冊。</a></p></div>',1))
     paths=["","books/","about/"]+[f"sets/{s['id']}/" for s in SETS]+[f"books/{b['id']}/" for b in BOOKS]
     (OUT/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{e(SITE+"/"+p)}</loc></url>' for p in paths)+'</urlset>\n')
     (OUT/"robots.txt").write_text(f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n')
