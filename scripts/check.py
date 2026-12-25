@@ -1,3 +1,4 @@
+import hashlib
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote, parse_qs
@@ -58,7 +59,7 @@ for p in pages:
         assert parser.has_affiliate_note and '紹介料が入ることがあります。' in text,p
     rel=p.relative_to(dist).parts
     prefix='../'*(len(rel)-1) or './'
-    assert text.count(f'<link rel="icon" type="image/png" sizes="64x64" href="{prefix}assets/favicon.png">')==1,p
+    assert text.count(f'<link rel="icon" type="image/png" sizes="64x64" href="{prefix}assets/favicon.png?v={hashlib.sha256(favicon).hexdigest()[:12]}">')==1,p
     expected=[]
     path='/'.join(rel[:-1])
     canonical='https://ehon.3satsu.com/'+(path+'/' if path else '')
