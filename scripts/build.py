@@ -30,7 +30,8 @@ def amazon_url(b):
     asin = stem + ("X" if digit==10 else str(digit))
     return f"https://www.amazon.co.jp/dp/{asin}?tag={AMAZON_TAG}"
 def purchase_links(b, detail=False):
-    publisher = f'<a class="{"source-link" if amazon_url(b) or not detail else "primary"}" href="{e(b["source"])}" target="_blank" rel="noopener noreferrer">出版社で詳細を見る ↗</a>'
+    source_label = "版元ドットコムで詳細を見る" if b["source"].startswith("https://www.hanmoto.com/") else "出版社で詳細を見る"
+    publisher = f'<a class="{"source-link" if amazon_url(b) or not detail else "primary"}" href="{e(b["source"])}" target="_blank" rel="noopener noreferrer">{source_label} ↗</a>'
     url = amazon_url(b)
     if not url: return publisher
     return f'<div class="purchase-links"><a class="amazon-link" href="{e(url)}" target="_blank" rel="noopener sponsored" aria-label="{e(b["title"])}をAmazonで見る（別タブ）">Amazonで見る ↗</a>{publisher}<p class="affiliate-note">Amazonの紹介リンクから購入されると、当サイトに紹介料が入ることがあります。</p></div>'
