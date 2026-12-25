@@ -14,5 +14,20 @@
   "絵本館": {
     "url": "https://ehonkan.co.jp/company/copyright/",
     "scope": "ホームページへの掲載は、表紙画像のみ、トリミング・加工なし、タイトル・著者名・出版社名明記で申請不要。"
+  },
+  "偕成社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "あすなろ書房": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "あかね書房": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
   }
 }

@@ -43,6 +43,9 @@ def validate():
             isbn=b["isbn13"]
             assert re.fullmatch(r"978[0-9]{10}", isbn) and sum(int(c)*(1 if i%2==0 else 3) for i,c in enumerate(isbn))%10==0 and b.get("isbn_checked"), b["id"]
         assert b["publisher"] in RIGHTS and b["cover_rights"] == RIGHTS[b["publisher"]]["url"]
+        if b["cover_rights"] == "https://www.hanmoto.com/use_bibliographic_information":
+            assert b.get("cover_evidence") == "https://www.hanmoto.com/bd/isbn/" + b["isbn13"]
+            assert b["cover_source"].startswith("https://img.hanmoto.com/") or b["cover_source"].startswith("https://cover.openbd.jp/")
         assert b["cover_source"].startswith("https://") and b["cover_checked"] and b["cover_width"] > 0 and b["cover_height"] > 0
         assert isinstance(b.get("price_yen"), int) and b["price_yen"] > 0 and b.get("metadata_checked"), b["id"]
         assert (isinstance(b.get("pages"), int) and b["pages"] > 0) or b.get("page_format"), b["id"]
@@ -149,7 +152,7 @@ def main():
 <h1>このサイトについて</h1>
 <p class="about-intro">「その子に、3冊。」は、毎日の小さな場面や好きなもの、気持ちを入口に、絵本を3冊ずつ選ぶ個人運営のサイトです。</p>
 <section><h2>選書について</h2><p>3冊は順位ではなく、それぞれ違う楽しみ方ができるように組み合わせています。年齢表示は選書の目安であり、すべての子どもに同じ本が合うという意味ではありません。</p></section>
-<section><h2>書誌・書影について</h2><p>書名・著者・出版社・ISBN・ページ数・税込定価は各出版社の公開情報（ページ数の記載がない場合は書誌情報）を確認しています。個別の絵本ページではISBNと書誌情報の確認日、公式の出版社ページを確認できます。定価は確認時点の情報で、販売価格や最新の価格は出版社・書店でご確認ください。</p><p>各作品の書影は、表紙の紹介掲載を認めている出版社の公式ページから取得し、書名・著者・出版社を併記して無加工で掲載しています。書影は各出版社・著作権者に帰属します。表紙以外のイラスト・本文は転載していません。サイトの装飾イラストは独自のものです。</p></section>
+<section><h2>書誌・書影について</h2><p>書名・著者・出版社・ISBN・ページ数・税込定価は各出版社の公開情報（ページ数の記載がない場合は書誌情報）を確認しています。個別の絵本ページではISBNと書誌情報の確認日、公式の出版社ページを確認できます。定価は確認時点の情報で、販売価格や最新の価格は出版社・書店でご確認ください。</p><p>各作品の書影は、版元ドットコムで書影の利用が認められているもの、または紹介掲載を認めている出版社の公式ページから取得し、書名・著者・出版社を併記して無加工で掲載しています。書影は各出版社・著作権者に帰属します。表紙以外のイラスト・本文は転載していません。サイトの装飾イラストは独自のものです。</p></section>
 <section><h2>アフィリエイトについて</h2><p>Amazonの紹介リンクを掲載する場合があります。リンクを経由して商品を購入されると、当サイトが紹介料を受け取ることがあります。掲載定価は出版社の公開情報に基づくもので、Amazonの実際の販売価格ではありません。</p></section>
 <section><h2>姉妹サイト</h2><ul class="about-sisters"><li><a href="https://3satsu.com/">その問いに、3冊。</a><p>日々の問いをきっかけに、異なる視点から本を3冊選ぶサイトです。</p></li><li><a href="https://nayami.3satsu.com/">その悩みに、3冊。</a><p>悩みや今の気持ちに合わせ、目的別に本を3冊紹介するサイトです。</p></li></ul></section>
 </div>"""

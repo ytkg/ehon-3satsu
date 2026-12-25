@@ -1,0 +1,137 @@
+{
+  "sounds": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "daruma",
+      "momon",
+      "saru"
+    ],
+    "selected": [
+      "daruma",
+      "momon",
+      "isbn-9784031024402"
+    ],
+    "decision": "だるまさんのリズムと太鼓のような声の響きを残し、身近な物の擬音を新たに加える。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031024402"
+  },
+  "together": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "tomo",
+      "neko",
+      "oshiire"
+    ],
+    "selected": [
+      "tomo",
+      "isbn-9784251099839",
+      "oshiire"
+    ],
+    "decision": "友だちとの会話・協力する冒険・それぞれの得意なことをつなぐ動物の物語にする。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251099839"
+  },
+  "new-friends": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "buranko",
+      "newfriend",
+      "tomo"
+    ],
+    "selected": [
+      "buranko",
+      "newfriend",
+      "isbn-9784751532225"
+    ],
+    "decision": "共通の遊び、相手を少しずつ知る物語と、手話による別のコミュニケーションを選ぶ。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751532225"
+  },
+  "bath-time": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "bath",
+      "panda",
+      "k-water"
+    ],
+    "selected": [
+      "bath",
+      "panda",
+      "isbn-9784751530962"
+    ],
+    "decision": "お風呂という場所、ユーモアのある銭湯、実際の入浴手順の3視点で、より直接的にテーマに合わせる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751530962"
+  },
+  "help-cooking": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "hotcake",
+      "riceball",
+      "castella"
+    ],
+    "selected": [
+      "hotcake",
+      "riceball",
+      "isbn-9784032062106"
+    ],
+    "decision": "実際に混ぜて焼く・握る2冊と、味を工夫して人に届ける物語を組み合わせる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032062106"
+  },
+  "dinosaurs": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "k-dino-valley",
+      "neko-mud",
+      "dino-scroll"
+    ],
+    "selected": [
+      "k-dino-valley",
+      "isbn-9784032213508",
+      "dino-scroll"
+    ],
+    "decision": "親子の物語・恐竜時代の絵巻・草食恐竜の日常という異なる視点にする。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032213508"
+  },
+  "baby-board-books": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "board-day",
+      "board-car",
+      "board-animal"
+    ],
+    "selected": [
+      "isbn-9784032371109",
+      "board-car",
+      "board-animal"
+    ],
+    "decision": "乗り物と動物の身近な図鑑を残し、しかけのある物語でめくる楽しさを広げる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032371109"
+  },
+  "gift-second-birthday": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "rabbit-jump",
+      "e068",
+      "e160"
+    ],
+    "selected": [
+      "rabbit-jump",
+      "e068",
+      "isbn-9784251100009"
+    ],
+    "decision": "跳ねる楽しさと走る掛け声に、言葉が生まれる楽しさを加え、声を出す異なる遊びを揃える。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251100009"
+  },
+  "gift-school-entry": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "newfriend",
+      "d015542",
+      "e161"
+    ],
+    "selected": [
+      "newfriend",
+      "d015542",
+      "isbn-9784251099594"
+    ],
+    "decision": "新しい教室の友情とちがいの物語を残し、本人が聞かれたいことを尊重する具体的な学校の場面を加える。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251099594"
+  }
+}
