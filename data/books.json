@@ -8920,5 +8920,26 @@
     "metadata_checked": "2026-12-26",
     "isbn13": "9784911386088",
     "isbn_checked": "2026-12-26"
+  },
+  {
+    "id": "isbn-9784991262050",
+    "title": "ミオのコンパス",
+    "credit": "わだてるこ 文・絵",
+    "publisher": "逆旅出版",
+    "source": "https://www.hanmoto.com/bd/isbn/9784991262050",
+    "cover": "covers/isbn-9784991262050.jpg",
+    "cover_source": "https://img.hanmoto.com/bd/img/9784991262050_600.jpg?lastupdated=2026-01-18T05%3A01%3A04%2B09%3A00",
+    "cover_rights": "https://www.hanmoto.com/use_bibliographic_information",
+    "cover_evidence": "https://www.hanmoto.com/bd/isbn/9784991262050",
+    "cover_checked": "2026-12-26",
+    "cover_width": 600,
+    "cover_height": 600,
+    "cover_sha256": "925c9bfecb048f77a1f6bc4a66a4a255a10d9c5ff3263cb2938b4484bcebaaa1",
+    "price_yen": 1980,
+    "pages": 38,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784991262050",
+    "metadata_checked": "2026-12-26",
+    "isbn13": "9784991262050",
+    "isbn_checked": "2026-12-26"
   }
 ]

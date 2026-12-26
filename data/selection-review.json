@@ -1513,5 +1513,110 @@
     ],
     "decision": "既存の2冊のテーマへの適合性を見直して残し、ももんちゃん あっぷっぷっと比較しておたんじょうび ふーを選定。動物たちの誕生日ケーキのろうそくを吹き消すまねをする絵本。大人と一緒に無理のない範囲でふーっと息をはく遊びができる。",
     "source": "https://www.hanmoto.com/bd/isbn/9784909044402"
+  },
+  "map-world": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b97163",
+      "b95817",
+      "b90904"
+    ],
+    "selected": [
+      "b97163",
+      "isbn-9784991262050",
+      "b90904"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、わたしのいえと比較してミオのコンパスを選定。小さなオオカミのミオがひとりで峠へ向かう物語。見返しの地図を指でたどりながら、山や森をどんな順番で通ったか話し、自分の冒険の地図も描いてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784991262050"
+  },
+  "spring": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "spring-sound",
+      "spring-dress",
+      "butterfly"
+    ],
+    "selected": [
+      "spring-sound",
+      "isbn-9784910387178",
+      "butterfly"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、はるのワンピースをつくりにと比較して3月のあかちゃんを選定。花が咲き鳥が呼んでも眠っている赤ちゃんの絵本。春の散歩で聞こえた鳥の声や、あたたかな日差しを思い出しながら読める。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910387178"
+  },
+  "playful-repetition": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b95695",
+      "e093",
+      "momon-suri"
+    ],
+    "selected": [
+      "b95695",
+      "e093",
+      "isbn-9784251100009"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、すりすり ももんちゃんと比較してあめめを選定。子どもが目にした景色に向かって音を発していく絵本。気に入った音を大人が繰り返し、赤ちゃんが返してくれるのを待ってみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251100009"
+  },
+  "baby-comfort-friend": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "momon-cry",
+      "momon-pat",
+      "momon-knock"
+    ],
+    "selected": [
+      "momon-cry",
+      "isbn-9784904188880",
+      "momon-knock"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、なでなで ももんちゃんと比較してボードブック にこにこばあを選定。絵の具が泣いたり笑ったり眠ったりするボードブック。泣いた顔を一緒に眺めながら、静かに寄り添う時間にも使える。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188880"
+  },
+  "animal-faces": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "animals-oh",
+      "face",
+      "noisy-elephant"
+    ],
+    "selected": [
+      "animals-oh",
+      "face",
+      "isbn-9784907542924"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、うるさいぞう！と比較していないいない だーれだ？を選定。ページをめくるたびに動物の顔が少しずつ見えてくる。どんな動物か当ててから、その顔や鳴き声を一緒にまねしてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "greetings": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "firstmeet",
+      "hello",
+      "friends"
+    ],
+    "selected": [
+      "firstmeet",
+      "hello",
+      "isbn-9784751532225"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ともだちと比較してともだちを選定。紙ひこうきで出会った二人が手話で会話する。4〜6歳では、声をかけることだけでなく手を振るなどのあいさつにも目を向けられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751532225"
+  },
+  "first-race": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "e068",
+      "e160",
+      "jackie-sports"
+    ],
+    "selected": [
+      "e068",
+      "e160",
+      "isbn-9784911226261"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ジャッキーのうんどうかいと比較してゆっくりポックを選定。のんびりしたポックにも危険が迫ると力がわいてくる。走って遊ぶうちに速さを比べたくなっても、一人ひとりのペースがあることを感じられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911226261"
   }
 }
