@@ -1153,5 +1153,125 @@
     ],
     "decision": "既存の2冊のテーマへの適合性を見直して残し、ころべばいいのにと比較してじぶんのきもち みんなのきもちを選定。転校生に向けた質問から、クラスの一人ひとりが自分の気持ちを伝え始める。友だちと違う思いを持っていても、相手の話を聞くきっかけになる。",
     "source": "https://www.hanmoto.com/bd/isbn/9784251099594"
+  },
+  "dance-music": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "drum",
+      "play-sounds",
+      "oshaberi"
+    ],
+    "selected": [
+      "drum",
+      "play-sounds",
+      "isbn-9784990917692"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、コロボックルのことばえほん おとがいっぱいと比較してちいさなてのおおきなうたを選定。補聴器を着けたふみちゃんが友だちと手話で歌を表現する。太鼓や音の絵本と一緒に、耳だけでなく目や手でも歌を楽しめることを知る。4〜6歳ごろの読み聞かせに。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784990917692"
+  },
+  "baby-splash-time": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "bath-splash",
+      "momon-bath",
+      "board-day"
+    ],
+    "selected": [
+      "bath-splash",
+      "momon-bath",
+      "isbn-9784751530962"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、たのしい いちにちと比較しておふろにちゃっぽーん！を選定。くーたんが服を脱いでお風呂に入る。入浴前に服を脱ぐ姿を見せ、湯船に入る場面を楽しみにできる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751530962"
+  },
+  "baby-car-watching": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "board-car",
+      "d008360",
+      "ride-on"
+    ],
+    "selected": [
+      "board-car",
+      "isbn-9784031024402",
+      "ride-on"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、りくののりものえほんと比較してじゃあじゃあびりびりを選定。身近な車や水、犬の音が鮮やかな色と短い言葉で描かれている。散歩で聞いた車の音を、大人がまねして聞かせてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031024402"
+  },
+  "baby-animal-voices": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "who-are-you",
+      "board-animal",
+      "d008414"
+    ],
+    "selected": [
+      "who-are-you",
+      "board-animal",
+      "isbn-9784907542924"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、おはようのえほんと比較していないいない だーれだ？を選定。三角形のページをめくって動物の顔を少しずつ見つける。顔が現れる前に鳴き声をまねして、赤ちゃんが絵に気づくのを待ってみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "baby-trace-colors": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "curl-lines",
+      "murmurs",
+      "round"
+    ],
+    "selected": [
+      "curl-lines",
+      "isbn-9784904188866",
+      "round"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、むにゃむにゃ きゃっきゃっと比較してボードブック いろいろばあを選定。絵の具が混ざって色や形が変わる。短い言葉を添えながら、赤ちゃんが指を伸ばした形の輪郭を一緒になぞって楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188866"
+  },
+  "jealous": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "fake",
+      "compare",
+      "ketchup"
+    ],
+    "selected": [
+      "fake",
+      "compare",
+      "isbn-9784864121163"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ケチャップマンと比較してレッド あかくてあおいクレヨンのはなしを選定。赤いラベルなのに青い色しか描けないクレヨンのレッドが、友だちの言葉をきっかけに自分の色を生かせるようになる。他の子をうらやましく思ったとき、自分の得意なことにも目を向けられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784864121163"
+  },
+  "gentle-yokai": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "yokai",
+      "e059",
+      "momon-roll"
+    ],
+    "selected": [
+      "yokai",
+      "e059",
+      "isbn-9784867610077"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ももんちゃん ころんと比較してあいうえおばけのおまつりだを選定。あいうえおのリズムでさまざまな妖怪に出会う。次にどんなおばけが出てくるか声に出しながら楽しみ、怖いだけではない姿を見つけられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784867610077"
+  },
+  "baby-phone-play": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "telephone",
+      "d008414",
+      "baby"
+    ],
+    "selected": [
+      "telephone",
+      "isbn-9784911143032",
+      "baby"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、おはようのえほんと比較してあーぱぁーを選定。鮮やかな絵と短い音の響きで、大人が声を出すと赤ちゃんも声で応えてくれるかもしれない。電話を持つまねをしながら、言葉になる前の声のやりとりを楽しもう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911143032"
   }
 }
