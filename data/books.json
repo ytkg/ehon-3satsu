@@ -8962,5 +8962,26 @@
     "metadata_checked": "2026-12-27",
     "isbn13": "9784867320112",
     "isbn_checked": "2026-12-27"
+  },
+  {
+    "id": "isbn-9784033486109",
+    "title": "エリック・カールの えいごがいっぱい どうぶつ あつまれ！",
+    "credit": "エリック・カール 絵",
+    "publisher": "偕成社",
+    "source": "https://www.hanmoto.com/bd/isbn/9784033486109",
+    "cover": "covers/isbn-9784033486109.jpg",
+    "cover_source": "https://img.hanmoto.com/bd/img/9784033486109_600.jpg?lastupdated=2024-03-28T18%3A37%3A01%2B09%3A00",
+    "cover_rights": "https://www.hanmoto.com/use_bibliographic_information",
+    "cover_evidence": "https://www.hanmoto.com/bd/isbn/9784033486109",
+    "cover_checked": "2026-12-27",
+    "cover_width": 600,
+    "cover_height": 831,
+    "cover_sha256": "81a73113b027f18d9f0116afcc79a8d8bd5145d1f48144e0f2be033286a8bd52",
+    "price_yen": 1980,
+    "pages": 63,
+    "pages_source": "https://www.kaiseisha.co.jp/books/9784033486109",
+    "metadata_checked": "2026-12-27",
+    "isbn13": "9784033486109",
+    "isbn_checked": "2026-12-27"
   }
 ]
