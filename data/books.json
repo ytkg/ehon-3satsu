@@ -8941,5 +8941,26 @@
     "metadata_checked": "2026-12-26",
     "isbn13": "9784991262050",
     "isbn_checked": "2026-12-26"
+  },
+  {
+    "id": "isbn-9784867320112",
+    "title": "ぞうのマメパオ",
+    "credit": "藤岡拓太郎 著",
+    "publisher": "ナナロク社",
+    "source": "https://www.hanmoto.com/bd/isbn/9784867320112",
+    "cover": "covers/isbn-9784867320112.jpg",
+    "cover_source": "https://img.hanmoto.com/bd/img/9784867320112_600.jpg?lastupdated=2025-01-22T16%3A01%3A40%2B09%3A00",
+    "cover_rights": "https://www.hanmoto.com/use_bibliographic_information",
+    "cover_evidence": "https://www.hanmoto.com/bd/isbn/9784867320112",
+    "cover_checked": "2026-12-27",
+    "cover_width": 600,
+    "cover_height": 600,
+    "cover_sha256": "1c2de09142018aa9d69b8f99610d81b8ba8655c35e7df4d4f02c33eec863fc87",
+    "price_yen": 1760,
+    "pages": 196,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784867320112",
+    "metadata_checked": "2026-12-27",
+    "isbn13": "9784867320112",
+    "isbn_checked": "2026-12-27"
   }
 ]
