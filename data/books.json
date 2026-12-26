@@ -8899,5 +8899,26 @@
     "metadata_checked": "2026-12-26",
     "isbn13": "9784911429310",
     "isbn_checked": "2026-12-26"
+  },
+  {
+    "id": "isbn-9784911386088",
+    "title": "あるきどりやのチワワ",
+    "credit": "ローラ・レストレーポ、パトリシア・レストレーポ 著／アシュリー・ベセラ 絵／まゆか 訳",
+    "publisher": "ハレル舎",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911386088",
+    "cover": "covers/isbn-9784911386088.jpg",
+    "cover_source": "https://img.hanmoto.com/bd/img/9784911386088_600.jpg?lastupdated=2026-12-16T10%3A47%3A56%2B09%3A00",
+    "cover_rights": "https://www.hanmoto.com/use_bibliographic_information",
+    "cover_evidence": "https://www.hanmoto.com/bd/isbn/9784911386088",
+    "cover_checked": "2026-12-26",
+    "cover_width": 600,
+    "cover_height": 587,
+    "cover_sha256": "adcb274fe4a1dea293cb7d2f13de27b45ae00f34955a6580f9210bacd9448357",
+    "price_yen": 2420,
+    "pages": 56,
+    "pages_source": "https://www.hanmoto.com/bd/isbn/9784911386088",
+    "metadata_checked": "2026-12-26",
+    "isbn13": "9784911386088",
+    "isbn_checked": "2026-12-26"
   }
 ]
