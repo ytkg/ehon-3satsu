@@ -1813,5 +1813,125 @@
     ],
     "decision": "既存の2冊のテーマへの適合性を見直して残し、めとめが あったらと比較してボードブック にこにこばあを選定。絵の具たちが笑ったり泣いたり眠ったりするボードブック。帰省先でも祖父母と赤ちゃんが顔を見合わせて、表情のまねを楽しめる。",
     "source": "https://www.hanmoto.com/bd/isbn/9784904188880"
+  },
+  "jobs": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "jobs",
+      "doctor",
+      "jackie-bread"
+    ],
+    "selected": [
+      "jobs",
+      "doctor",
+      "isbn-9784032325607"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ジャッキーのパンやさんと比較してワタナベさんを選定。なべひとつで料理をつくる名人が、思いがけずナポリタンの注文を受けるお話。お客さんの注文にどう応えるか、料理の仕事ならではの工夫とおもしろさを味わえる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032325607"
+  },
+  "grocery": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "k-bread",
+      "shopping",
+      "vegetable"
+    ],
+    "selected": [
+      "isbn-9784032062106",
+      "shopping",
+      "vegetable"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、しろくまちゃん ぱんかいにと比較してからすのおかしやさんを選定。からすたちが店を開き、いろいろなお菓子を考えて売る物語。買い物に行く前に、どんなお菓子なら選びたいか、店の人が何を準備しているかを話せる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032062106"
+  },
+  "splash-sounds": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d003440",
+      "k-water",
+      "bath-splash"
+    ],
+    "selected": [
+      "d003440",
+      "isbn-9784031024402",
+      "bath-splash"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、こぐまちゃんのみずあそびと比較してじゃあじゃあびりびりを選定。身近な物の音をはっきりした色とことばで表す赤ちゃん絵本。水の音を聞いたら絵本の音をまねして、声と実際の音の響きを比べて遊べる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031024402"
+  },
+  "family-faces": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "b93295",
+      "b96074",
+      "kuttsuita"
+    ],
+    "selected": [
+      "b93295",
+      "isbn-9784904188880",
+      "kuttsuita"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、めとめが あったらと比較してボードブック にこにこばあを選定。色のついた絵の具たちが笑ったり泣いたり眠ったりするボードブック。家族と顔を見合わせて同じ表情をつくり、絵と自分の顔を見比べる遊びに。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188880"
+  },
+  "baby-tickle-play": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "momon-tickle",
+      "momon-suri",
+      "baby-song"
+    ],
+    "selected": [
+      "momon-tickle",
+      "momon-suri",
+      "isbn-9784911143032"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、あかちゃんのうたと比較してあーぱぁーを選定。鮮やかな絵と声に出したくなる響きが続く絵本。触れ合い遊びの合間に赤ちゃんが出した声に応え、大人も一緒に声を出して楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911143032"
+  },
+  "baby-gift": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "baby",
+      "pitatto",
+      "inai"
+    ],
+    "selected": [
+      "baby",
+      "pitatto",
+      "isbn-9784907542924"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、いないいないばあと比較していないいない だーれだ？を選定。かくれている動物を絵の一部から想像してページをめくる絵本。まだ言葉が出ない赤ちゃんとも、大人が顔を隠したり見せたりする遊びを楽しめる贈りもの。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "daruma-series": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "daruma",
+      "daruma-no",
+      "daruma-to"
+    ],
+    "selected": [
+      "daruma",
+      "daruma-no",
+      "daruma-to"
+    ],
+    "decision": "他出版社の声・動き遊び絵本や新しいボードブックも検討したが、だるまさんシリーズの「が・の・と」で動き、からだ、友だちとの遊びを比べるテーマには、この独立3作品が最適。3冊とも正確な紙版ISBN・新品購入ボタンを再確認し公式書影の利用根拠とハッシュを保持。",
+    "source": "https://www.bronze.co.jp/copyright/"
+  },
+  "cat-series": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "neko-bird",
+      "neko-pig",
+      "neko-stranger"
+    ],
+    "selected": [
+      "neko-bird",
+      "neko-pig",
+      "neko-stranger"
+    ],
+    "decision": "同シリーズのどろんこ、ふくろのなかも候補にしたが、コロッケ屋、旅先の家、水玉模様のふしぎなねこと異なる場面がそろうこの3作品を維持。他出版社のねこ絵本ではシリーズの続きというテーマに合わない。3冊とも正確な紙版ISBN・新品購入ボタンを再確認し公式書影の利用根拠とハッシュを保持。",
+    "source": "https://www.kogumasha.co.jp/copyright"
   }
 }

@@ -8983,5 +8983,26 @@
     "metadata_checked": "2026-12-27",
     "isbn13": "9784033486109",
     "isbn_checked": "2026-12-27"
+  },
+  {
+    "id": "isbn-9784032325607",
+    "title": "ワタナベさん",
+    "credit": "北村直子 作・絵",
+    "publisher": "偕成社",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032325607",
+    "cover": "covers/isbn-9784032325607.jpg",
+    "cover_source": "https://img.hanmoto.com/bd/img/9784032325607_600.jpg?lastupdated=2024-03-28T18%3A37%3A07%2B09%3A00",
+    "cover_rights": "https://www.hanmoto.com/use_bibliographic_information",
+    "cover_evidence": "https://www.hanmoto.com/bd/isbn/9784032325607",
+    "cover_checked": "2026-12-27",
+    "cover_width": 390,
+    "cover_height": 500,
+    "cover_sha256": "b23ca0aca2ffd4dbfeb37780953c7f0133fd2286b65ed89c2d916d99be30ebaf",
+    "price_yen": 1320,
+    "pages": 32,
+    "pages_source": "https://www.kaiseisha.co.jp/books/9784032325607",
+    "metadata_checked": "2026-12-27",
+    "isbn13": "9784032325607",
+    "isbn_checked": "2026-12-27"
   }
 ]
