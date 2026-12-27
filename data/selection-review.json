@@ -2008,5 +2008,50 @@
     ],
     "decision": "既存の2冊のテーマへの適合性を見直して残し、おたんじょうびケーキと比較してゆっくりポックを選定。のんびり屋のポックが、ここぞというときに思いがけない力を発揮するお話。すぐに進まないことにも意味があると感じられ、急ぎたい気持ちと違うペースを一緒に考えられる。",
     "source": "https://www.hanmoto.com/bd/isbn/9784911226261"
+  },
+  "touch": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "kuttsuita",
+      "konete",
+      "momon"
+    ],
+    "selected": [
+      "pitatto",
+      "konete",
+      "momon"
+    ],
+    "decision": "既存の2冊の適合性を見直して残し、くっついたと比較してあかちゃんが ぴたっを選定。歩き始めた赤ちゃんたちが大好きな人にぴたりとくっつく。ページをめくるたびに子どもと体を寄せ合い、短い言葉と動きをまねして遊べる。",
+    "source": "https://www.bronze.co.jp/copyright/"
+  },
+  "bread-time": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "k-bread",
+      "longbread",
+      "jackie-bread"
+    ],
+    "selected": [
+      "k-bread",
+      "longbread",
+      "d015528"
+    ],
+    "decision": "既存の2冊の適合性を見直して残し、ジャッキーのパンやさんと比較してかぶきやパンを選定。まだお客さんのいないパン屋で、パンたちが動き始めるお話。買い物の絵本やパンを運ぶお話と違い、お店が開く前の想像を楽しめる。",
+    "source": "https://www.doshinsha.co.jp/copyright/"
+  },
+  "rail-station": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d015382",
+      "d022601",
+      "penguin-train"
+    ],
+    "selected": [
+      "d015382",
+      "d022601",
+      "gatagoto"
+    ],
+    "decision": "既存の2冊の適合性を見直して残し、ペンギンきょうだい れっしゃのたびと比較してがたごと がたごとを選定。電車に乗り込んだ人たちが、到着する駅ごとに思いがけない姿に変わる。列車の音をまねしたり、次に降りてくる乗客を予想したりして待つ時間を楽しめる。",
+    "source": "https://www.doshinsha.co.jp/copyright/"
   }
 }
