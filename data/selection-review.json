@@ -1933,5 +1933,80 @@
     ],
     "decision": "同シリーズのどろんこ、ふくろのなかも候補にしたが、コロッケ屋、旅先の家、水玉模様のふしぎなねこと異なる場面がそろうこの3作品を維持。他出版社のねこ絵本ではシリーズの続きというテーマに合わない。3冊とも正確な紙版ISBN・新品購入ボタンを再確認し公式書影の利用根拠とハッシュを保持。",
     "source": "https://www.kogumasha.co.jp/copyright"
+  },
+  "working-vehicles": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "mole",
+      "norimono",
+      "bus"
+    ],
+    "selected": [
+      "mole",
+      "bulldozer",
+      "bus"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、のりもの いっぱいと比較してぼくはブルドーザー！を選定。砂場で遊ぶ男の子が、ブルドーザーやショベルカーなどになりきって城を作る。車の姿を眺めるだけでなく、働く車の動きを自分の体でまねして楽しめる。",
+    "source": "https://www.kogumasha.co.jp/copyright"
+  },
+  "gift-train-lover": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d015382",
+      "d025442",
+      "penguin-train"
+    ],
+    "selected": [
+      "d015382",
+      "d025442",
+      "gatagoto"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ペンギンきょうだい れっしゃのたびと比較してがたごと がたごとを選定。電車が進むにつれて乗客や景色が思いがけない姿へ変わっていくお話。走る音をまねしながら、駅に着くごとに絵の変化を見つけられる。",
+    "source": "https://www.doshinsha.co.jp/copyright/"
+  },
+  "baby-want-a-hug": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "please-hug",
+      "momon-back",
+      "kuttsuita"
+    ],
+    "selected": [
+      "please-hug",
+      "momon-back",
+      "holdme"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、くっついたと比較してねぇだっこを選定。野菜や果物が抱っこをせがみ、抱っこしてもらって笑顔になる写真絵本。繰り返される短い言葉を声に出して、赤ちゃんを抱きながらゆったり読める。",
+    "source": "https://www.bronze.co.jp/copyright/"
+  },
+  "baby-birthday-one": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "birthday-bear",
+      "board-day",
+      "pitatto"
+    ],
+    "selected": [
+      "isbn-9784909044402",
+      "board-day",
+      "pitatto"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、たんじょうび おめでとうと比較しておたんじょうび ふーを選定。いろんな動物の誕生日ケーキが登場する絵本。ろうそくの火を吹き消すまねをしながら、お祝いの日だけでなく、その後も遊びとして繰り返し楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909044402"
+  },
+  "waiting": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "wait",
+      "birthday-cake",
+      "castella"
+    ],
+    "selected": [
+      "wait",
+      "isbn-9784911226261",
+      "castella"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、おたんじょうびケーキと比較してゆっくりポックを選定。のんびり屋のポックが、ここぞというときに思いがけない力を発揮するお話。すぐに進まないことにも意味があると感じられ、急ぎたい気持ちと違うペースを一緒に考えられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911226261"
   }
 }
