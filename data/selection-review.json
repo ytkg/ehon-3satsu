@@ -3703,5 +3703,49 @@
     ],
     "decision": "渡りをするツバメ、草原の鳥の子育て、渡り鳥が旅を語る物語の3冊は異なる視点。現行選書を保持し、きじは同日の前回直販証跡も再検証。",
     "source": "https://www.bronze.co.jp/books/9784893094407/"
+  },
+  "library-discovery": {
+    "reviewed": "2026-12-28",
+    "previous": [],
+    "selected": [
+      "isbn-9784251099976",
+      "isbn-9784001127195",
+      "isbn-9784909809704"
+    ],
+    "decision": "既存の本棚ごっこ（play-house-first）とは異なり、自分で本を選ぶ公共の図書館体験を主題に新設。許諾不明の「たぬはらさんのどこでもとしょかん」、直販条件未確認の「あいぼうはどこへ？」は除外。新刊2冊と既存許諾済み1冊を比較して採用。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251099976"
+  },
+  "coastal-life-observation": {
+    "reviewed": "2026-12-28",
+    "previous": [],
+    "selected": [
+      "isbn-9784773502961",
+      "isbn-9784903175935",
+      "isbn-9784251099518"
+    ],
+    "decision": "既存の「海の底には何があるんだろう」（sea-depth）は深海の探検であり、今回は藻場・サンゴ・沿岸の産卵場所の観察をテーマに新設。写真中心で親と楽しむ年長向け、3社の未掲載ISBNを採用。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784773502961"
+  },
+  "different-ways-to-communicate": {
+    "reviewed": "2026-12-28",
+    "previous": [],
+    "selected": [
+      "isbn-9784034253700",
+      "isbn-9784751532232",
+      "isbn-9784909809643"
+    ],
+    "decision": "既存「言葉にならない気持ちを聞く」（listening）は気持ちへの共感が主題。今回は吃音・目で見る手話・聞こえ方という多様なコミュニケーションを中心に、3社3冊を新規採用。6歳頃に大人と読む。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784034253700"
+  },
+  "food-and-body": {
+    "reviewed": "2026-12-28",
+    "previous": [],
+    "selected": [
+      "isbn-9784494009220",
+      "isbn-9784251002525",
+      "isbn-9784990951627"
+    ],
+    "decision": "既存の朝ごはん・偏食・料理テーマに対し、食事が体の中を通って成長を支えるしくみを中心に新設。「りっぱなうんち」は今回紙版直販在庫未確認なので含めず、科学絵本2冊と食事を通じた成長の物語を選んだ。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494009220"
   }
 }
