@@ -4537,25 +4537,6 @@
     "isbn_checked": "2026-12-24"
   },
   {
-    "id": "b93288",
-    "title": "おでかけジャッキー",
-    "credit": "あだちなみ 絵 あいはらひろゆき 文",
-    "publisher": "ブロンズ新社",
-    "source": "https://www.bronze.co.jp/books/9784893093288/",
-    "cover": "covers/b93288.jpg",
-    "cover_source": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893093288-1024x912.jpg",
-    "cover_rights": "https://www.bronze.co.jp/copyright/",
-    "cover_checked": "2026-12-24",
-    "cover_width": 1024,
-    "cover_height": 912,
-    "cover_sha256": "f9369437b0f6f69e39ec5d21146b1cec2259c4650898ea8046d949abb64a8401",
-    "price_yen": 935,
-    "pages": 24,
-    "metadata_checked": "2026-12-24",
-    "isbn13": "9784893093288",
-    "isbn_checked": "2026-12-24"
-  },
-  {
     "id": "b93301",
     "title": "さあ おでかけ",
     "credit": "やまだうたこ",
@@ -4610,25 +4591,6 @@
     "pages": 28,
     "metadata_checked": "2026-12-24",
     "isbn13": "9784494008414",
-    "isbn_checked": "2026-12-24"
-  },
-  {
-    "id": "d007851",
-    "title": "まくらちゃんです。",
-    "credit": "とよたかずひこ さく・え",
-    "publisher": "童心社",
-    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494007851",
-    "cover": "covers/d007851.jpg",
-    "cover_source": "https://www.doshinsha.co.jp/book_imgs/9784494007851.jpg",
-    "cover_rights": "https://www.doshinsha.co.jp/copyright/",
-    "cover_checked": "2026-12-24",
-    "cover_width": 1500,
-    "cover_height": 1498,
-    "cover_sha256": "df9676346184bfea26b4e39ef13ae869d2fc8ce3f3de62dd5fafadb492621780",
-    "price_yen": 990,
-    "pages": 24,
-    "metadata_checked": "2026-12-24",
-    "isbn13": "9784494007851",
     "isbn_checked": "2026-12-24"
   },
   {
@@ -9451,6 +9413,26 @@
     "pages": 20,
     "metadata_checked": "2026-12-28",
     "isbn13": "9784031031004",
+    "isbn_checked": "2026-12-28"
+  },
+  {
+    "id": "isbn-9784911326015",
+    "title": "ひつじ と け",
+    "credit": "セサミスペース 作・写真",
+    "publisher": "Ｒｉｇｈｔ，　ｔｈｅｒｅ　ｉｓ　ｎｏｔｈｉｎｇ．",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911326015",
+    "cover": "covers/isbn-9784911326015.jpg",
+    "cover_source": "https://cover.openbd.jp/9784911326015.jpg",
+    "cover_rights": "https://www.hanmoto.com/use_bibliographic_information",
+    "cover_evidence": "https://www.hanmoto.com/bd/isbn/9784911326015",
+    "cover_checked": "2026-12-28",
+    "cover_width": 200,
+    "cover_height": 200,
+    "cover_sha256": "888c713dbc117123b98895aca2c85c37990529aa5c709782f8a0facbc484b2df",
+    "price_yen": 1650,
+    "pages": 24,
+    "metadata_checked": "2026-12-28",
+    "isbn13": "9784911326015",
     "isbn_checked": "2026-12-28"
   }
 ]
