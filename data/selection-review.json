@@ -3923,5 +3923,60 @@
     ],
     "decision": "既存の野菜の成長や食材加工ではなく、植物の葉・地下茎・果実という食べる部位の違いを主題にする。三冊とも栽培を図で扱うため6歳頃に大人と関連する頁を開いて読む。",
     "source": "https://www.hanmoto.com/bd/isbn/9784540071164"
+  },
+  "rice-field-seasons": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784251098740",
+      "isbn-9784908683299",
+      "isbn-9784540251061"
+    ],
+    "decision": "既存のごはん調理・和食テーマと区別し、稲作の季節変化と田んぼの役割に焦点を当てる。",
+    "source": "https://www.akaneshobo.co.jp/search/info.php?isbn=9784251098740"
+  },
+  "rakugo-punchline": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784867610404",
+      "isbn-9784867610138",
+      "isbn-9784867610107"
+    ],
+    "decision": "既存のだじゃれ・なぞなぞ・昔話とは異なる口演芸能。語りとオチの構造を味わう3つの落語絵本。",
+    "source": "https://www.rokurin.jp/sp-rakugo"
+  },
+  "dream-story-night": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784434274541",
+      "isbn-9784864122290",
+      "isbn-9784867610343"
+    ],
+    "decision": "寝かしつけ・夜の動物ではなく、眠りの中で見る夢そのものを物語にした選書。怖い夢・夢の贈り物・夢を語るユーモアの3方向。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784864122290"
+  },
+  "miyazawa-kenji-woodcut": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784901330756",
+      "isbn-9784864120975",
+      "isbn-9784901330763"
+    ],
+    "decision": "昔話一般ではなく、宮沢賢治の異なる童話3編を同じ版画作家の画風で味わう。6歳頃に大人が一緒に読む。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784901330756"
+  },
+  "satoyama-neighbors": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784866001203",
+      "isbn-9784860697846",
+      "isbn-9784251098740"
+    ],
+    "decision": "散歩・一般的な自然観察・稲作のテーマと異なり、人の生活圏と多様な生き物の共存に絞る。103頁の画文集は6歳頃に絵を見ながら抜粋して読む。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784866001203"
   }
 }
