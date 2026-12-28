@@ -3978,5 +3978,38 @@
     ],
     "decision": "散歩・一般的な自然観察・稲作のテーマと異なり、人の生活圏と多様な生き物の共存に絞る。103頁の画文集は6歳頃に絵を見ながら抜粋して読む。",
     "source": "https://www.hanmoto.com/bd/isbn/9784866001203"
+  },
+  "ocean-to-table": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784773503050",
+      "isbn-9784251099518",
+      "isbn-9784910592350"
+    ],
+    "decision": "既存の海辺観察や水の遊びとは異なり、身近な食べものの海での生態と人の食卓をつなげる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784773503050"
+  },
+  "adults-living-alone": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784910592350",
+      "isbn-9784769205111",
+      "isbn-9784902385472"
+    ],
+    "decision": "子ども自身の寂しさや祖父母との交流ではなく、異なる大人の暮らし方と日常への理解を広げる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784769205111"
+  },
+  "helping-living-things": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784909809520",
+      "isbn-9784751531242",
+      "isbn-9784910543192"
+    ],
+    "decision": "生き物の観察や病院の一般的な紹介とは別に、困っている生き物を助ける気持ちと行動に焦点を当てる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751531242"
   }
 }
