@@ -3463,5 +3463,245 @@
     ],
     "decision": "既存の重機と工事の2冊を残し、木の上の建物を作る「ツリーハウスがほしいなら」と比べ、砂場の土を積む・崩す遊びから自然の山の変化を考える本に変更。4〜6歳なら絵を一緒に眺めながら科学への興味につなげられる。山を高くする力や、雨や風などが山の形を変えていく様子を絵で知る科学絵本。砂場で山を作ったり崩したりする遊びから、身近な形の変化と本物の山の違いを親子で考えられる。",
     "source": "https://www.hanmoto.com/bd/isbn/9784540231605"
+  },
+  "laundry": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "jackie-wash",
+      "socks",
+      "wanpiece"
+    ],
+    "selected": [
+      "jackie-wash",
+      "socks",
+      "wanpiece"
+    ],
+    "decision": "「せんたくかあちゃん」は個別書影利用可否不明。現行3冊の洗濯の物語、ペア探し、布の模様という異なる視点を維持。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784834008975"
+  },
+  "mud": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "k-mud",
+      "bulldozer",
+      "neko-mud"
+    ],
+    "selected": [
+      "k-mud",
+      "d001460",
+      "neko-mud"
+    ],
+    "decision": "「どろんこ！どろんこ！」は個別利用可否不明。砂場の重機よりも雨上がりの泥という題材に直接合う童心社のももんちゃんを選択。年少の子から年長まで楽しめる。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001460"
+  },
+  "bear-family": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "bear-school",
+      "k-begin",
+      "bear-winter"
+    ],
+    "selected": [
+      "bear-school",
+      "k-begin",
+      "bear-winter"
+    ],
+    "decision": "「くまのこポーロ」は個別許諾不明、「くまとかきのみ」は災害と支え合いを主題とする。現行3冊は集団生活、幼児の日常、野生の母子と視点が異なりテーマに適する。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784074564095"
+  },
+  "baby-sing-together": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "baby-song",
+      "elephant",
+      "opens"
+    ],
+    "selected": [
+      "baby-song",
+      "elephant",
+      "opens"
+    ],
+    "decision": "歌の絵本を比較。実際に親が歌える童謡・子守唄・わらべうたという視点を維持し、0〜1歳でも声と動きを楽しめる理由へ具体化。",
+    "source": "https://www.kogumasha.co.jp/product/216/"
+  },
+  "turn-wind": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d003457",
+      "oshaberi",
+      "d007875"
+    ],
+    "selected": [
+      "d003457",
+      "oshaberi",
+      "d007875"
+    ],
+    "decision": "亜紀書房「かぜ」は長い物語を読む年齢層向けであり、このテーマでは風の力、身近な音、傘の形を短い繰返しで楽しめる現行3冊を保持。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494003457"
+  },
+  "flowers-first": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d008438",
+      "b94551",
+      "butterfly"
+    ],
+    "selected": [
+      "d008438",
+      "b94551",
+      "butterfly"
+    ],
+    "decision": "花を開くしかけ、実際の虫の写真、ちょうちょうの動きという異なる表現で0〜1歳が楽しめる。散歩で花を見つけるきっかけを具体化し維持。",
+    "source": "https://www.bronze.co.jp/books/9784893094551/"
+  },
+  "winter-white": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d015573",
+      "snow",
+      "d003457"
+    ],
+    "selected": [
+      "d015573",
+      "snow",
+      "d003457"
+    ],
+    "decision": "雪を題材にした絵本と比較し、雪玉の形、舞い落ちる白い雪、季節の風の違いを選んだ。長めの「ゆきがふる」は0〜1歳には絵と音を中心に読むと明記。",
+    "source": "https://www.bronze.co.jp/books/9784893095749/"
+  },
+  "play-house-first": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b93325",
+      "board-day",
+      "home-friends"
+    ],
+    "selected": [
+      "b93325",
+      "isbn-9784031028608",
+      "home-friends"
+    ],
+    "decision": "一日の道具を見る絵本よりも、実際に絵本を呼び出す見立て遊びができる赤ちゃん向け「ほんだな」を新規採用。偕成社の個別許諾・連絡不要、同版の新品入手可能を確認。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031028608"
+  },
+  "fireworks-light": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d001774",
+      "round",
+      "makkakka"
+    ],
+    "selected": [
+      "d001774",
+      "round",
+      "makkakka"
+    ],
+    "decision": "長い夜の物語よりも花火、丸い輪郭、鮮明な色の三つの視覚的観点は0〜1歳向き。短い言葉と色で楽しむ現行選書を維持。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001774"
+  },
+  "stack-and-build": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b93882",
+      "pileup",
+      "d015573"
+    ],
+    "selected": [
+      "b93882",
+      "pileup",
+      "d015573"
+    ],
+    "decision": "金の星社「つみき」の個別利用可否不明。形を見立てる、ページを重ねる、雪玉で遊ぶ現行絵本を短い読み聞かせ向けに具体化。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784323039039"
+  },
+  "nursery-reluctance": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d007585",
+      "d015412",
+      "daycare"
+    ],
+    "selected": [
+      "d007585",
+      "d015412",
+      "daycare"
+    ],
+    "decision": "登園前の不安、先生との遊び、園の一日の具体像という三つの役割から現行3冊を維持。「ばななせんせい」は今回取得不完全のため同日の前回同版直販証跡を再検証。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494007585"
+  },
+  "watermelon-cut": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d001866",
+      "e188",
+      "watermelon-seed"
+    ],
+    "selected": [
+      "d001866",
+      "e188",
+      "watermelon-seed"
+    ],
+    "decision": "すいかを切る行為、食べものの旅、切った後の種探しと異なる楽しみがあり、特に新しい「すいかのたね」は絵探しに適するため維持。",
+    "source": "https://www.bronze.co.jp/books/9784893097446/"
+  },
+  "pattern-stripes": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b93806",
+      "b93875",
+      "wanpiece"
+    ],
+    "selected": [
+      "b93806",
+      "b93875",
+      "wanpiece"
+    ],
+    "decision": "新刊「ナマケモノテーラー」は仕立ての物語で模様探しそのものが中心ではない。しまの観察、色の識別、服の模様の変化が手軽な現行3冊を選定。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749246"
+  },
+  "night-sounds": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b96906",
+      "d015603",
+      "e539"
+    ],
+    "selected": [
+      "b96906",
+      "d015603",
+      "isbn-9784001112443"
+    ],
+    "decision": "「ねすがたはいけん」と比較して、動物の実際の眠り方を知る岩波書店の許諾済み絵本を採用。空の不思議、風と夢、動物観察の異なる視点に整理。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784001112443"
+  },
+  "funny-pants": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "e144",
+      "pants",
+      "nezumi"
+    ],
+    "selected": [
+      "e144",
+      "pants",
+      "nezumi"
+    ],
+    "decision": "同じ作者のしかけ絵本2冊は仕掛けと絵柄の発見が異なり、身近な家族のパンツを描く絵本館の作品と合わせて着替えの遊びに直結する。現行3冊を維持。",
+    "source": "https://www.bronze.co.jp/books/9784893097101/"
+  },
+  "bird-migration": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d010004",
+      "d001972",
+      "b94407"
+    ],
+    "selected": [
+      "d010004",
+      "d001972",
+      "b94407"
+    ],
+    "decision": "渡りをするツバメ、草原の鳥の子育て、渡り鳥が旅を語る物語の3冊は異なる視点。現行選書を保持し、きじは同日の前回直販証跡も再検証。",
+    "source": "https://www.bronze.co.jp/books/9784893094407/"
   }
 }

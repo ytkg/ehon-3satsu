@@ -5561,26 +5561,6 @@
     "isbn_checked": "2026-12-24"
   },
   {
-    "id": "e539",
-    "title": "ねすがたはいけん",
-    "credit": "本田亮・作",
-    "publisher": "絵本館",
-    "source": "https://ehonkan.co.jp/ehon/539/",
-    "cover": "covers/e539.png",
-    "cover_source": "https://ehonkan.co.jp/wp/wp-content/uploads/2026/07/539.png",
-    "cover_rights": "https://ehonkan.co.jp/company/copyright/",
-    "cover_checked": "2026-12-24",
-    "cover_width": 500,
-    "cover_height": 500,
-    "cover_sha256": "f6262efa093ee0650c8fcc825fd2562fa0544b8958dcc5abf99e10c2d20896cc",
-    "price_yen": 1760,
-    "pages": 32,
-    "metadata_checked": "2026-12-24",
-    "published": "2026年8月",
-    "isbn13": "9784871105392",
-    "isbn_checked": "2026-12-24"
-  },
-  {
     "id": "e069",
     "title": "その気になった！",
     "credit": "五味太郎・作",
@@ -9354,6 +9334,26 @@
     "pages": 34,
     "metadata_checked": "2026-12-28",
     "isbn13": "9784866001050",
+    "isbn_checked": "2026-12-28"
+  },
+  {
+    "id": "isbn-9784031028608",
+    "title": "ほんだな",
+    "credit": "新井洋行 作・絵",
+    "publisher": "偕成社",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031028608",
+    "cover": "covers/isbn-9784031028608.jpg",
+    "cover_source": "https://img.hanmoto.com/bd/img/9784031028608_600.jpg?lastupdated=2024-03-28T18%3A37%3A05%2B09%3A00",
+    "cover_rights": "https://www.hanmoto.com/use_bibliographic_information",
+    "cover_evidence": "https://www.hanmoto.com/bd/isbn/9784031028608",
+    "cover_checked": "2026-12-28",
+    "cover_width": 600,
+    "cover_height": 854,
+    "cover_sha256": "21a174a66ce53310805929776d0b1d495161e84abe41ec9730658e9ab3f48701",
+    "price_yen": 660,
+    "pages": 19,
+    "metadata_checked": "2026-12-28",
+    "isbn13": "9784031028608",
     "isbn_checked": "2026-12-28"
   }
 ]
