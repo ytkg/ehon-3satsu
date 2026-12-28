@@ -9432,5 +9432,25 @@
     "metadata_checked": "2026-12-28",
     "isbn13": "9784903908748",
     "isbn_checked": "2026-12-28"
+  },
+  {
+    "id": "isbn-9784031031004",
+    "title": "ぐにゃぐにゃ わんわん",
+    "credit": "ナカオマサトシ 文／fancomi 絵",
+    "publisher": "偕成社",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031031004",
+    "cover": "covers/isbn-9784031031004.jpg",
+    "cover_source": "https://img.hanmoto.com/bd/img/9784031031004_600.jpg?lastupdated=2024-03-28T18%3A36%3A59%2B09%3A00",
+    "cover_rights": "https://www.hanmoto.com/use_bibliographic_information",
+    "cover_evidence": "https://www.hanmoto.com/bd/isbn/9784031031004",
+    "cover_checked": "2026-12-28",
+    "cover_width": 600,
+    "cover_height": 814,
+    "cover_sha256": "d731f2068f98e38832137786cc878ddfe524a2ce8e0be536397d8cbe54e2e60b",
+    "price_yen": 880,
+    "pages": 20,
+    "metadata_checked": "2026-12-28",
+    "isbn13": "9784031031004",
+    "isbn_checked": "2026-12-28"
   }
 ]
