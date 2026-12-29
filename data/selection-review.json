@@ -4077,5 +4077,38 @@
     ],
     "decision": "既存のきょうだいの誕生テーマは上の子の心理、出産祝いは赤ちゃん向け。このテーマは子どもの誕生によって大人の呼び名や立場が変わることを、同シリーズの3冊で比較する。",
     "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494008971"
+  },
+  "not-ready-for-bed": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784909809667",
+      "isbn-9784910543000",
+      "isbn-9784904933077"
+    ],
+    "decision": "既存のねるまえは乳幼児の静かな読み聞かせ、夢は夢の中の物語。本テーマは寝たくない子の理由を聞き、眠りに入ることへの期待や安心をつくる読書へ焦点を限定する。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909809667"
+  },
+  "not-trying-to-please-everyone": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784251011015",
+      "isbn-9784251011060",
+      "isbn-9784910188362"
+    ],
+    "decision": "既存の個性・嫉妬・友だちテーマは違いや比較、仲良くなる場面。ここでは好かれたい・喜ばせたいあまり自分の希望を見失う経験に焦点を置く。あかね書房の2冊は63頁の絵童話なので6歳頃の大人との部分読みに明記する。",
+    "source": "https://www.akaneshobo.co.jp/search/info.php?isbn=9784251011060"
+  },
+  "moon-phase-versus-eclipse": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784032324501",
+      "isbn-9784864120517",
+      "isbn-9784864120524"
+    ],
+    "decision": "既存の月の満ち欠けテーマは日々の観察が中心。ここは満月の通常像を基準に、普通の月相と特別な天体現象を区別する問いで、日食・月食の科学絵本を核に据える。6歳頃からの部分読みと太陽直視しない注意を明記。",
+    "source": "https://www.comirai.jp/view/item/000000000035"
   }
 }
