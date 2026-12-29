@@ -4011,5 +4011,38 @@
     ],
     "decision": "生き物の観察や病院の一般的な紹介とは別に、困っている生き物を助ける気持ちと行動に焦点を当てる。",
     "source": "https://www.hanmoto.com/bd/isbn/9784751531242"
+  },
+  "old-fashioned-making": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784540191695",
+      "isbn-9784540212314",
+      "isbn-9784540051975"
+    ],
+    "decision": "既存の食べものの加工テーマとは異なり、食以外ののりや台所の道具も含め、昔の生活技術と現代の暮らしを見比べる。6歳頃からの大人との部分読みを想定。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784540212314"
+  },
+  "wanting-too-much": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784907474065",
+      "isbn-9784867610480",
+      "isbn-9784867610473"
+    ],
+    "decision": "既存の分け合い・嫉妬・落語のオチとは異なり、手に入れる量や勝ち負けへの執着が招くことを主題にする。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907474065"
+  },
+  "artists-eyes": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784910029023",
+      "isbn-9784910956039",
+      "isbn-9784773815030"
+    ],
+    "decision": "美術館の訪問や色の知識そのものとは別に、表現者が日常や自分の人生・場所を作品にする方法の違いに焦点を置く。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784773815030"
   }
 }
